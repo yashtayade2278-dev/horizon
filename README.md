@@ -2,6 +2,12 @@
 
 A subscription-independent professional intelligence utility for an Indian CA Final student preparing for November 2027. This version requires no ChatGPT account or paid AI API. Python's standard library collects RSS metadata, ranks and deduplicates signals, writes a durable archive and renders a mobile-friendly static dashboard. GitHub Actions schedules the process.
 
+## v1.1 — Intelligent filtering
+
+Python now deduplicates and shortlists up to 32 items per run, including selected same-day legacy or fallback entries when appropriate. One optional Gemini evaluation batch uses five 0–10 scores weighted 30/25/20/15/10 for CA career relevance, long-term significance, practical applicability, industry impact and novelty. Python calculates the final score and enforces the classification: Must Know (concrete development, score >=75); Worth Preserving (other eligible items, background requires >=60); Noise (explicit noise or below thresholds). Only Must Know appears in AI-ranked daily brief, up to five; up to 24 new eligible entries enter the archive per run. New noise is excluded and its ID cached for 30 days; previously archived noise is retained in JSON and saved bookmarks, not standard dashboard views. A malformed, missing or failed AI response causes an atomic rule-based fallback, not deletion. The existing Gemini transient retry is retained. If there are no new or pending candidates, the dashboard may show no AI assessment for that run while preserving previously selected same-day items.
+
+Scoring is based on headlines and available RSS metadata only, not verified article content. Counts refer to the latest run; archive may include historical or rule-based entries. Costs/quotas depend on the selected model and account. No additional secrets or services required.
+
 ## 1. Deploy from iPad / phone (GitHub Codespaces)
 
 1. Create a new repository named `horizon` at https://github.com/new. Select **Private** initially and tick **Add a README file**. Do not add any secrets to a file.
