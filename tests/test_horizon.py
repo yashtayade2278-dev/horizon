@@ -104,4 +104,21 @@ class TestHorizon(unittest.TestCase):
             self.assertEqual(request.call_count,1)
     def test_zero_limit(self):
         self.assertEqual(h.rank([{}],0),[])
+    def test_structured_evaluation_schema_and_normalization(self):
+        row=h.parse_feed(self.feed,self.source,self.date,7)[0]
+        response=self.ai_row(row,kind=' Development ',scores=[9.0,8.0,7.0,8.0,9.0],category='finance & accounting')
+        with patch.dict(h.os.environ,{'GEMINI_API_KEY':'test-secret'}),patch.object(h,'gemini_request',return_value=self.ai_response([response])) as request:
+            self.assertEqual(h.evaluate([row]),'used')
+        schema=request.call_args.args[2]['generationConfig']['responseSchema']
+        self.assertEqual(schema['items']['properties']['scores']['minItems'],5)
+        self.assertEqual(row['classification'],'Must Know')
+        self.assertEqual(row['score_breakdown'],[9,8,7,8,9])
+        self.assertEqual(row['category'],h.CATS[1])
+    def test_invalid_score_diagnostic(self):
+        row=h.parse_feed(self.feed,self.source,self.date,7)[0]
+        response=self.ai_row(row,scores=[9,11,7,8,9])
+        before=dict(row)
+        with patch.dict(h.os.environ,{'GEMINI_API_KEY':'test-secret'}),patch.object(h,'gemini_request',return_value=self.ai_response([response])):
+            self.assertEqual(h.evaluate([row]),'fallback: invalid AI score value')
+        self.assertEqual(row,before)
 if __name__=='__main__': unittest.main()
