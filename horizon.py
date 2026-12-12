@@ -122,10 +122,6 @@ def enrich(items):
         for x in items:
             y=mapping.get(x['id'],{});
             if isinstance(y.get('why'),str) and isinstance(y.get('action'),str): x.update(why=clean(y['why'])[:300],action=clean(y['action'])[:160],analysis='AI inference (unverified)')
-            x['source_safeguard']=protected
-            x.pop('reported_update',None)
-            if x.get('_evidence_text') and isinstance(y.get('update'),str) and clean(y['update']):
-                x['reported_update']=clean(y['update'])[:400]
         return 'used' if any(x['analysis'].startswith('AI') for x in items) else 'fallback'
     except HTTPError as e:
         hints={400:'invalid request or API key',401:'authentication failed',403:'key, project or region not permitted',404:'model or endpoint unavailable',429:'quota or rate limit',500:'provider server error',503:'provider temporarily unavailable'}
@@ -216,6 +212,10 @@ def evaluate(items):
                      classification=decision,evaluation_version=3,score_breakdown=scores,
                      selection_reason=clean(y['reason'])[:220],why=clean(y['why'])[:300],
                      action=clean(y['action'])[:160],analysis='AI inference (unverified)')
+            x['source_safeguard']=protected
+            x.pop('reported_update',None)
+            if x.get('_evidence_text') and isinstance(y.get('update'),str) and clean(y['update']):
+                x['reported_update']=clean(y['update'])[:400]
         return 'used'
     except HTTPError as e:
         return f'fallback: HTTP {e.code}; model={model}'
