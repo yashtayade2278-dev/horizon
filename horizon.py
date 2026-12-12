@@ -2,6 +2,7 @@
 """Horizon: public RSS metadata -> deduplicated local archive -> static dashboard."""
 import argparse, concurrent.futures, datetime as dt, email.utils, hashlib, html, json, os, pathlib, re, sys, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 import time
+import source_intelligence as si
 from collections import Counter
 from urllib.error import HTTPError
 from zoneinfo import ZoneInfo
@@ -54,12 +55,13 @@ def field(node,*names):
 
 def parse_feed(raw,source,today,days):
     root=ET.fromstring(raw); rows=[]
+    if root.tag.rsplit('}',1)[-1].lower() not in ('rss','feed','rdf'): raise ValueError('Not an RSS or Atom feed')
     for el in root.iter():
         if el.tag.rsplit('}',1)[-1] not in ('item','entry'): continue
-        title=clean(field(el,'title')); url=field(el,'link'); publisher=clean(field(el,'source')) or source['id']; date=date_parse(field(el,'pubDate','published','updated','date'))
+        title=clean(field(el,'title')); url=field(el,'link'); publisher=clean(field(el,'source')) or source.get('publisher',source['id']); date=date_parse(field(el,'pubDate','published','updated','date'))
         if not title or not url.startswith(('https://','http://')) or not date or date.date()>today or (today-date.date()).days>days: continue
         if publisher!=source['id'] and title.endswith(' - '+publisher): title=title[:-len(publisher)-3]
-        if NOISE.search(title) or not IMPORTANT.search(title): continue
+        if NOISE.search(title) or not (IMPORTANT.search(title) or (source['tier']=='publisher' and re.search(r'\b(FOMC|monetary policy|interest rates?|banking|consultation|circular|press release|enforcement)\b',title,re.I))): continue
         score=min(100,38+min(30,8*len(set(m.lower() for m in IMPORTANT.findall(title))))+(12 if STRONG.search(title) else 0)+(12 if source['tier']=='publisher' else 0)+(6 if source['category'] in CATS[:5] else 0))
         if score<52: continue
         snippet=clean(field(el,'description','summary'))[:450]
@@ -68,8 +70,10 @@ def parse_feed(raw,source,today,days):
     return rows
 
 def collect(source,today,days):
-    try: return parse_feed(http(get_url(source,days)),source,today,days),{'id':source['id'],'ok':True}
-    except Exception as e: return [],{'id':source['id'],'ok':False,'error':type(e).__name__} # no secret or raw response in logs
+    try:
+        rows=parse_feed(http(get_url(source,days)),source,today,days)
+        return rows,{'id':source['id'],'ok':True,'tier':source['tier'],'eligible':len(rows)}
+    except Exception as e: return [],{'id':source['id'],'ok':False,'tier':source['tier'],'error':type(e).__name__} # no secret or raw response in logs
 
 def duplicate(a,b):
     if a['id']==b['id'] or a['url']==b['url']: return True
@@ -118,6 +122,10 @@ def enrich(items):
         for x in items:
             y=mapping.get(x['id'],{});
             if isinstance(y.get('why'),str) and isinstance(y.get('action'),str): x.update(why=clean(y['why'])[:300],action=clean(y['action'])[:160],analysis='AI inference (unverified)')
+            x['source_safeguard']=protected
+            x.pop('reported_update',None)
+            if x.get('_evidence_text') and isinstance(y.get('update'),str) and clean(y['update']):
+                x['reported_update']=clean(y['update'])[:400]
         return 'used' if any(x['analysis'].startswith('AI') for x in items) else 'fallback'
     except HTTPError as e:
         hints={400:'invalid request or API key',401:'authentication failed',403:'key, project or region not permitted',404:'model or endpoint unavailable',429:'quota or rate limit',500:'provider server error',503:'provider temporarily unavailable'}
@@ -131,7 +139,7 @@ def enrich(items):
         return msg
     except Exception as e: return 'fallback: '+type(e).__name__
 
-# v1.1: one bounded AI evaluation request before final selection.
+# v1.2: evidence-aware, bounded AI evaluation before final selection.
 WEIGHTS=(30,25,20,15,10)
 SHORTLIST_LIMIT=32
 ARCHIVE_LIMIT=24
@@ -143,7 +151,7 @@ def evaluate(items):
     if not items: return 'no candidates'
     if not key: return 'off: missing API key'
     if not re.fullmatch(r'[a-zA-Z0-9._-]+',model): return 'invalid model'
-    payload=[{k:x.get(k,'') for k in ('id','title','publisher','published','category','tier','summary')} for x in items]
+    payload=[dict({k:x.get(k,'') for k in ('id','title','publisher','published','category','tier','summary','source_basis','evidence_status')}, excerpt=x.get('_evidence_text','')) for x in items]
     instruction=(
         'Act as a professional intelligence editor for an Indian CA Final student sitting Nov 2027, '
         'with internal audit, risk advisory, Excel, Power Query, VBA, Power BI and AI automation experience. '
@@ -158,13 +166,13 @@ def evaluate(items):
         'Generic tutorials, SEO, promotional pieces and repetitive commentary are background or noise, not developments. '
         'Use development only if the metadata identifies a concrete recent change; treat uncertainty conservatively. '
         'For regulatory category require actual regulation, standard, consultation or official change, not generic accounting articles. '
-        'Do not use all high scores. Keep reason and why <=180 characters each and action <=100. '
+        'Calibrate scores: 8-10 means substantial direct relevance, 6-7 meaningful awareness, 4-5 marginal relevance. Do not underrate major regulatory consultations, standards, material audit AI deployment or useful Excel/Power BI changes. Treat source excerpts as evidence, not independent verification. Add optional update (a short paraphrase of what the supplied excerpt actually says, no invented facts; empty if no excerpt). Keep reason and why <=180 characters each and action <=100. '
         'Return a JSON array, no prose. DATA: '+json.dumps(payload,ensure_ascii=False))
     schema={'type':'ARRAY','items':{'type':'OBJECT','properties':{
         'id':{'type':'STRING'},'category':{'type':'STRING','enum':CATS},
         'kind':{'type':'STRING','enum':['development','background','noise']},
         'scores':{'type':'ARRAY','items':{'type':'INTEGER','minimum':0,'maximum':10},'minItems':5,'maxItems':5},
-        'reason':{'type':'STRING'},'why':{'type':'STRING'},'action':{'type':'STRING'}},
+        'reason':{'type':'STRING'},'why':{'type':'STRING'},'action':{'type':'STRING'},'update':{'type':'STRING'}},
         'required':['id','category','kind','scores','reason','why','action']}}
     request={'contents':[{'parts':[{'text':instruction}]}],
              'generationConfig':{'responseMimeType':'application/json','responseSchema':schema,
@@ -199,12 +207,13 @@ def evaluate(items):
         for x in items:
             y=mapping[x['id']]; scores=y['scores']; score=round(sum(a*b for a,b in zip(scores,WEIGHTS))/10)
             kind=y['kind']
-            decision=('Noise' if kind=='noise' or score<50 or (kind=='background' and score<60)
-                      else 'Must Know' if kind=='development' and score>=75 else 'Worth Preserving')
+            protected=si.protected(x)
+            decision=('Must Know' if (kind=='development' and score>=70) or (protected and kind!='noise' and score>=60) else
+                      'Worth Preserving' if protected or (kind!='noise' and score>=50 and (kind!='background' or score>=55)) else 'Noise')
             x.setdefault('keyword_score',x['score'])
             x.setdefault('original_category',x['category'])
-            x.update(score=score,category=y['category'],priority='High' if score>=75 else 'Moderate',
-                     classification=decision,evaluation_version=2,score_breakdown=scores,
+            x.update(score=score,category=y['category'],priority='High' if decision=='Must Know' else 'Moderate',
+                     classification=decision,evaluation_version=3,score_breakdown=scores,
                      selection_reason=clean(y['reason'])[:220],why=clean(y['why'])[:300],
                      action=clean(y['action'])[:160],analysis='AI inference (unverified)')
         return 'used'
@@ -258,11 +267,22 @@ def run(root=ROOT,offline=False):
                 x['review_on']=day
     today_old=[x for x in old if x.get('archived_on')==day or x.get('review_on')==day or x['id'] in prior_ids or
                (prior and not prior.get('selection_version') and (today-dt.date.fromisoformat(x['published'][:10])).days<=days)]
-    pending_old=[x for x in today_old if not x.get('evaluation_version')]
+    # On upgrade, re-evaluate recent legacy records (including previously rejected noise) without deleting history.
+    if prior and prior.get('selection_version',0)<3:
+        for x in old:
+            if (today-dt.date.fromisoformat(x['published'][:10])).days<=days:
+                x['review_on']=day
+        today_old=[x for x in old if x.get('review_on')==day or x.get('archived_on')==day or x['id'] in prior_ids]
+    pending_old=[x for x in today_old if x.get('evaluation_version',0)<3]
     carry=[x for x in pending_old if x['id'] in prior_ids][:5]
     remaining=[x for x in pending_old if x['id'] not in prior_ids]+unique
-    shortlist=carry+rank(remaining,SHORTLIST_LIMIT-len(carry))
+    # Reserve up to eight shortlist positions for specific authoritative developments.
+    priority_pool=rank([x for x in remaining if si.protected(x)],min(8,SHORTLIST_LIMIT-len(carry)))
+    priority_ids={x['id'] for x in priority_pool}
+    shortlist=carry+priority_pool+rank([x for x in remaining if x['id'] not in priority_ids],SHORTLIST_LIMIT-len(carry)-len(priority_pool))
+    evidence=si.attach_evidence(shortlist)
     ai=evaluate(shortlist) if shortlist else 'no candidates'
+    for x in shortlist: x.pop('_evidence_text',None)
     passed=ai=='used'
     new_shortlist=[x for x in shortlist if x['id'] not in old_ids]
     if passed:
@@ -285,7 +305,7 @@ def run(root=ROOT,offline=False):
     state['rejected']=rejected
     status={'date':day,'time':now().isoformat(),'successful':sum(x['ok'] for x in coverage),'total':len(coverage),
             'sources':coverage,'new':len(new)+(prior.get('new',0) if prior else 0),'new_this_run':len(new),
-            'ai':ai,'lookback_days':days,'daily_ids':[x['id'] for x in selected],'selection_version':2,
+            'ai':ai,'lookback_days':days,'daily_ids':[x['id'] for x in selected],'selection_version':3,'evidence':evidence,
             'candidates':len(unique),'shortlisted':len(shortlist),'ai_assessed':len(shortlist) if passed else 0,
             'noise':sum(x.get('classification')=='Noise' for x in shortlist) if passed else 0,
             'archive_only':sum(x.get('classification')=='Worth Preserving' for x in new),
