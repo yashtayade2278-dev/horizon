@@ -121,4 +121,54 @@ class TestHorizon(unittest.TestCase):
         with patch.dict(h.os.environ,{'GEMINI_API_KEY':'test-secret'}),patch.object(h,'gemini_request',return_value=self.ai_response([response])):
             self.assertEqual(h.evaluate([row]),'fallback: invalid AI score value')
         self.assertEqual(row,before)
+    def test_non_feed_xml_not_counted_as_coverage(self):
+        with patch.object(h,'http',return_value=b'<html><body>not a feed</body></html>'):
+            rows,status=h.collect(self.source,self.date,7)
+        self.assertFalse(status['ok'])
+        self.assertEqual(rows,[])
+    def test_authority_preservation_safeguard(self):
+        row=h.parse_feed(self.feed,self.source,self.date,7)[0]
+        row.update(title='SEBI consultation paper on regulation of ESG ratings',publisher='SEBI')
+        reply=self.ai_row(row,kind='noise',scores=[3,3,3,3,3],category=h.CATS[4])
+        with patch.dict(h.os.environ,{'GEMINI_API_KEY':'test-secret'}),patch.object(h,'gemini_request',return_value=self.ai_response([reply])):
+            self.assertEqual(h.evaluate([row]),'used')
+        self.assertEqual(row['classification'],'Worth Preserving')
+        self.assertTrue(row['source_safeguard'])
+        self.assertEqual(h.daily_selection([row]),[])
+    def test_authoritative_meaningful_development(self):
+        row=h.parse_feed(self.feed,self.source,self.date,7)[0]
+        row.update(title='SEBI consultation paper on regulation of ESG ratings',publisher='SEBI')
+        reply=self.ai_row(row,scores=[6,7,7,6,6],category=h.CATS[4])
+        with patch.dict(h.os.environ,{'GEMINI_API_KEY':'test-secret'}),patch.object(h,'gemini_request',return_value=self.ai_response([reply])):
+            self.assertEqual(h.evaluate([row]),'used')
+        self.assertEqual(row['classification'],'Must Know')
+    def test_source_url_safety(self):
+        for url in ['http://www.sebi.gov.in/foo','https://www.sebi.gov.in.evil.test/a','https://www.sebi.gov.in@evil.test/a','https://www.sebi.gov.in:8080/a','https://127.0.0.1/a','https://news.google.com/rss/articles/opaque']:
+            self.assertFalse(h.si.safe_url(url))
+        self.assertTrue(h.si.safe_url('https://www.sebi.gov.in/a'))
+    def test_source_evidence_and_robots(self):
+        row=h.parse_feed(self.feed,self.source,self.date,7)[0]
+        row.update(url='https://www.sebi.gov.in/a',publisher='SEBI',tier='publisher',title='SEBI financial regulation consultation')
+        paragraph='SEBI issued a financial regulation consultation. ' * 5
+        raw='<main><article><p>'+paragraph+'</p><p>'+paragraph+'</p></article></main>'
+        with patch.object(h.si,'fetch',side_effect=[('text/plain','User-agent: *\nAllow: /'),('text/html',raw)]) as f:
+            counts=h.si.attach_evidence([row])
+        self.assertEqual(f.call_count,2)
+        self.assertEqual(counts['article'],1)
+        self.assertEqual(row['evidence_status'],'Publisher page excerpt')
+        self.assertIn('consultation',row['_evidence_text'])
+        row.pop('_evidence_text')
+        with patch.object(h.si,'fetch',return_value=('text/plain','User-agent: *\nDisallow: /')) as f:
+            counts=h.si.attach_evidence([row])
+        self.assertEqual(f.call_count,1)
+        self.assertEqual(counts['article'],0)
+        self.assertNotIn('_evidence_text',row)
+    def test_discovery_does_not_fetch_opaque_link(self):
+        row=h.parse_feed(self.feed,self.source,self.date,7)[0]
+        row.update(url='https://news.google.com/rss/articles/opaque',publisher='SEBI')
+        with patch.object(h.si,'fetch') as f:
+            counts=h.si.attach_evidence([row])
+        f.assert_not_called()
+        self.assertEqual(counts['headline'],1)
+        self.assertEqual(row['source_basis'],'Reported official publisher (discovery)')
 if __name__=='__main__': unittest.main()
