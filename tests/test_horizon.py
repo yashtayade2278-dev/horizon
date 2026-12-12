@@ -18,7 +18,7 @@ class TestHorizon(unittest.TestCase):
     def test_same_day_rerun_and_render(self):
         with tempfile.TemporaryDirectory() as t:
             root=pathlib.Path(t); (root/'sources.json').write_text(json.dumps([self.source])); (root/'dashboard.html').write_text('<script type="application/json">__HORIZON_DATA__</script>'); row=h.parse_feed(self.feed,self.source,self.date,7)[0]; row['title']+=' </script>'; fake=dt.datetime(2026,12,13,8,tzinfo=h.IST)
-            with patch.object(h,'now',return_value=fake),patch.object(h,'collect',return_value=([row],{'id':'sample','ok':True})),patch.object(h,'enrich',return_value='off'):
+            with patch.object(h,'now',return_value=fake),patch.object(h,'collect',return_value=([row],{'id':'sample','ok':True})),patch.object(h,'evaluate',return_value='off'):
                 a=h.run(root); b=h.run(root); self.assertEqual(len(b['entries']),1); self.assertEqual(len(b['runs']),1); self.assertEqual(b['runs'][0]['daily_ids'],a['runs'][0]['daily_ids']); h.render(root,b); self.assertEqual((root/'docs/index.html').read_text().count('</script>'),1)
     def test_ai_no_key(self):
         with patch.dict(h.os.environ,{'GEMINI_API_KEY':''}): self.assertEqual(h.enrich([{}]),'off: missing API key')
@@ -55,4 +55,53 @@ class TestHorizon(unittest.TestCase):
             self.assertIn('HTTP 503',h.enrich([row]))
             self.assertEqual(call.call_count,3)
             self.assertEqual(row['analysis'],'heuristic')
+    def ai_row(self,row,kind='development',scores=None,category=None):
+        return {'id':row['id'],'category':category or h.CATS[1],'kind':kind,'scores':scores or [9,8,7,8,9],
+                'reason':'Concrete change','why':'Potential reporting effects','action':'Awareness only'}
+    def ai_response(self,rows):
+        return {'candidates':[{'content':{'parts':[{'text':json.dumps(rows)}]}}]}
+    def test_weighted_classification(self):
+        one=h.parse_feed(self.feed,self.source,self.date,7)[0]
+        two=dict(one,id='two',title='Practical guide to forensic accounting')
+        three=dict(one,id='three',title='Generic promotional finance article')
+        answers=[self.ai_row(one),self.ai_row(two,'background',[9,8,7,8,9],h.CATS[2]),self.ai_row(three,'noise',[10]*5)]
+        with patch.dict(h.os.environ,{'GEMINI_API_KEY':'test-secret'}),patch.object(h,'gemini_request',return_value=self.ai_response(answers)):
+            self.assertEqual(h.evaluate([one,two,three]),'used')
+        self.assertEqual(one['score'],82)
+        self.assertEqual(one['classification'],'Must Know')
+        self.assertEqual(two['classification'],'Worth Preserving')
+        self.assertEqual(two['category'],h.CATS[2])
+        self.assertEqual(three['classification'],'Noise')
+        self.assertEqual(h.daily_selection([one,two,three]),[one])
+    def test_invalid_batch_is_atomic(self):
+        one=h.parse_feed(self.feed,self.source,self.date,7)[0]
+        two=dict(one,id='two')
+        before=dict(one)
+        with patch.dict(h.os.environ,{'GEMINI_API_KEY':'test-secret'}),patch.object(h,'gemini_request',return_value=self.ai_response([self.ai_row(one)])):
+            self.assertIn('fallback',h.evaluate([one,two]))
+        self.assertEqual(one,before)
+        self.assertNotIn('classification',two)
+    def test_fallback_does_not_promote_known_noise(self):
+        row=h.parse_feed(self.feed,self.source,self.date,7)[0]
+        noise=dict(row,id='noise',classification='Noise',evaluation_version=2,score=99)
+        generic=dict(row,id='generic',title='Practical guide to finance and accounting',score=99)
+        self.assertEqual(h.daily_selection([noise,generic,row],allow_fallback=True),[row])
+    def test_archive_and_rejected_cache(self):
+        with tempfile.TemporaryDirectory() as t:
+            root=pathlib.Path(t)
+            (root/'sources.json').write_text(json.dumps([self.source]))
+            one=h.parse_feed(self.feed,self.source,self.date,7)[0]
+            two=dict(one,id='two',url='https://example.invalid/two',title='Practical guide to forensic accounting')
+            three=dict(one,id='three',url='https://example.invalid/three',title='Unrelated promotional investment guide')
+            answers=[self.ai_row(one),self.ai_row(two,'background'),self.ai_row(three,'noise')]
+            fake=dt.datetime(2026,12,13,8,tzinfo=h.IST)
+            with patch.object(h,'now',return_value=fake),patch.object(h,'collect',return_value=([one,two,three],{'id':'sample','ok':True})),patch.dict(h.os.environ,{'GEMINI_API_KEY':'test-secret'}),patch.object(h,'gemini_request',return_value=self.ai_response(answers)) as request:
+                a=h.run(root); b=h.run(root)
+            self.assertEqual({x['id'] for x in a['entries']},{one['id'],two['id']})
+            self.assertEqual([x['id'] for x in a['rejected']],['three'])
+            self.assertEqual(a['runs'][-1]['daily_ids'],[one['id']])
+            self.assertEqual(b['runs'][-1]['daily_ids'],[one['id']])
+            self.assertEqual(request.call_count,1)
+    def test_zero_limit(self):
+        self.assertEqual(h.rank([{}],0),[])
 if __name__=='__main__': unittest.main()
