@@ -2,6 +2,7 @@
 """Horizon: public RSS metadata -> deduplicated local archive -> static dashboard."""
 import argparse, concurrent.futures, datetime as dt, email.utils, hashlib, html, json, os, pathlib, re, sys, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 from collections import Counter
+from urllib.error import HTTPError
 from zoneinfo import ZoneInfo
 ROOT=pathlib.Path(__file__).resolve().parent
 IST=ZoneInfo('Asia/Kolkata')
@@ -86,8 +87,9 @@ def rank(rows,limit=5):
     return out
 
 def enrich(items):
-    key=os.getenv('GEMINI_API_KEY'); model=os.getenv('GEMINI_MODEL','gemini-2.5-flash')
-    if not key or not items: return 'off'
+    key=os.getenv('GEMINI_API_KEY','').strip(); model=os.getenv('GEMINI_MODEL','gemini-2.5-flash').strip().removeprefix('models/')
+    if not key: return 'off: missing API key'
+    if not items: return 'no items to enrich'
     if not re.fullmatch(r'[a-zA-Z0-9._-]+',model): return 'invalid model'
     # Treat RSS data as untrusted; output restricted to matching IDs and analysis strings.
     payload=[{k:x[k] for k in ('id','title','publisher','category','summary')} for x in items]
@@ -101,6 +103,16 @@ def enrich(items):
             y=mapping.get(x['id'],{});
             if isinstance(y.get('why'),str) and isinstance(y.get('action'),str): x.update(why=clean(y['why'])[:300],action=clean(y['action'])[:160],analysis='AI inference (unverified)')
         return 'used' if any(x['analysis'].startswith('AI') for x in items) else 'fallback'
+    except HTTPError as e:
+        hints={400:'invalid request or API key',401:'authentication failed',403:'key, project or region not permitted',404:'model or endpoint unavailable',429:'quota or rate limit',500:'provider server error',503:'provider temporarily unavailable'}
+        msg=f'fallback: HTTP {e.code} ({hints.get(e.code,"request failed")}); model={model}'
+        if e.code==404:
+            try:
+                raw=json.loads(http('https://generativelanguage.googleapis.com/v1beta/models?pageSize=100',headers={'x-goog-api-key':key},timeout=20))
+                names=[m['name'].removeprefix('models/') for m in raw.get('models',[]) if isinstance(m.get('name'),str) and 'generateContent' in m.get('supportedGenerationMethods',[]) and 'flash' in m['name'] and re.fullmatch(r'models/[a-zA-Z0-9._-]+',m['name'])]
+                if names: msg+='; available Flash models (billing not verified): '+', '.join(names[:8])
+            except Exception: pass
+        return msg
     except Exception as e: return 'fallback: '+type(e).__name__
 
 def load(path,default): return json.loads(path.read_text()) if path.exists() else default
@@ -125,12 +137,21 @@ def run(root=ROOT,offline=False):
     for item in sorted(candidates,key=lambda x:(x['score'],x['published']),reverse=True):
         if item['id'] not in old_ids and item['url'] not in old_urls and not any(duplicate(item,x) for x in recent+new): new.append(item)
         if len(new)>=24: break
-    ai=enrich(rank(new,5)); old.extend(new); old.sort(key=lambda x:x['published'],reverse=True)
-    status={'date':today.isoformat(),'time':now().isoformat(),'successful':sum(x['ok'] for x in coverage),'total':len(coverage),'sources':coverage,'new':len(new),'ai':ai,'lookback_days':days,'daily_ids':[x['id'] for x in rank(new,5)]}
+    old.extend(new); old.sort(key=lambda x:x['published'],reverse=True)
+    status={'date':today.isoformat(),'time':now().isoformat(),'successful':sum(x['ok'] for x in coverage),'total':len(coverage),'sources':coverage,'new':len(new),'ai':'pending','lookback_days':days,'daily_ids':[x['id'] for x in rank(new,5)]}
     # Retain same-day IDs across reruns so today's briefing does not disappear.
     prior=next((x for x in state['runs'] if x['date']==status['date']),None)
     if prior:
         ids=set(prior.get('daily_ids',[]))|set(status['daily_ids']); status['daily_ids']=[x['id'] for x in rank([x for x in old if x['id'] in ids],5)]; status['new']+=prior.get('new',0)
+    # Enrich final displayed briefing, including earlier same-day fallback items.
+    selected=[x for x in old if x['id'] in set(status['daily_ids'])]
+    pending=[x for x in selected if not x.get('analysis','').startswith('AI')]
+    if pending:
+        status['ai']=enrich(pending)
+    else:
+        status['ai']='already enriched' if selected else 'no daily items'
+    status['ai_enriched_daily']=sum(x.get('analysis','').startswith('AI') for x in selected)
+    print('Gemini:',status['ai'],f"({status['ai_enriched_daily']}/{len(selected)} daily items enriched)")
     state['runs']=[x for x in state['runs'] if x['date']!=status['date']]+[status]; state['runs'].sort(key=lambda x:x['date']); save(path,state)
     return state
 
