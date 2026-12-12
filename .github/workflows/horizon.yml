@@ -1,0 +1,76 @@
+name: Horizon daily intelligence
+on:
+  schedule:
+    - cron: '30 2 * * *' # 08:00 IST; GitHub may delay scheduled runs
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: horizon-daily
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Offline tests
+        run: python -m unittest discover -s tests
+      - name: Collect and render
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+        run: python horizon.py
+      - name: Save archive
+        run: |
+          git config user.name 'horizon-bot'
+          git config user.email 'horizon-bot@users.noreply.github.com'
+          git add data/archive.json docs/index.html docs/archive.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Horizon: update intelligence archive"
+            git push
+          fi
+      - name: Upload portable dashboard
+        uses: actions/upload-artifact@v4
+        with:
+          name: horizon-dashboard
+          path: docs/
+          retention-days: 14
+      - name: Upload Pages site
+        if: ${{ vars.PUBLISH_PAGES == 'true' }}
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs/
+  deploy:
+    if: ${{ vars.PUBLISH_PAGES == 'true' }}
+    needs: collect
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy dashboard
+        id: deployment
+        uses: actions/deploy-pages@v4
+  notify:
+    needs: [collect, deploy]
+    if: ${{ always() && needs.collect.result == 'success' && (needs.deploy.result == 'success' || needs.deploy.result == 'skipped') && github.event_name == 'schedule' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Optional Telegram notification
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PUBLISH_PAGES: ${{ vars.PUBLISH_PAGES }}
+        run: python -c 'import horizon; horizon.notify(horizon.load(horizon.ROOT / "data/archive.json", {"entries":[],"runs":[]}))'

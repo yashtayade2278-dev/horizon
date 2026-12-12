@@ -1,2 +1,75 @@
-# horizon
-Personal Professional Intelligence System
+# HORIZON — Stay ahead without falling behind
+
+A subscription-independent professional intelligence utility for an Indian CA Final student preparing for November 2027. This version requires no ChatGPT account or paid AI API. Python's standard library collects RSS metadata, ranks and deduplicates signals, writes a durable archive and renders a mobile-friendly static dashboard. GitHub Actions schedules the process.
+
+## 1. Deploy from iPad / phone (GitHub Codespaces)
+
+1. Create a new repository named `horizon` at https://github.com/new. Select **Private** initially and tick **Add a README file**. Do not add any secrets to a file.
+2. Download and extract `Horizon_Independent_v1.zip` locally. Alternatively upload the zip itself to the repository (Add file > Upload files), then open **Code > Codespaces > Create codespace on main**. If Codespaces is unavailable, extract locally and upload the files including the hidden `.github` directory by Git or another compatible client.
+3. If the zip was uploaded at the repository root, run the following in the Codespaces terminal. These commands extract the package into the current repository, replace the starter README and remove the uploaded zip. Use a new repository, not an existing project.
+
+```bash
+unzip -o Horizon_Independent_v1.zip -d .
+rm Horizon_Independent_v1.zip
+python -m unittest discover -s tests -v
+python horizon.py --offline
+git add .
+git commit -m "Initialize Horizon intelligence utility"
+git push
+```
+
+4. Open **Actions > Horizon daily intelligence > Run workflow** on the default branch. If GitHub prompts you to enable Actions, enable them. Check the `collect` job logs and the `horizon-dashboard` artifact. If `git push` is rejected, check repository Actions permissions and default-branch protection. The workflow explicitly requests `contents: write`; your account or organization must allow it.
+5. In private mode the portable HTML dashboard and JSON are downloadable under each successful workflow's **Artifacts**, and the durable archive is saved in `data/archive.json`. No public Pages site is deployed by default. To open offline, unzip the artifact and open `index.html` in a browser that permits local HTML/JS.
+
+## 2. Optional convenient web dashboard
+
+For a typically free GitHub Pages setup, a **public repository** may be required. If you choose this, everything committed in the repository (including collected public headlines and generic professional implications) becomes public. Never enter your personal data or API secrets into the archive. Bookmarks are stored locally in your browser, not in GitHub.
+
+1. Set repository visibility to Public **only if comfortable**. Alternatively use a separate public clone/repository or an eligible private Pages plan.
+2. Go to **Settings > Pages > Build and deployment > Source > GitHub Actions**.
+3. Go to **Settings > Secrets and variables > Actions > Variables > New repository variable**. Name: `PUBLISH_PAGES`; value: `true`.
+4. Run the workflow again. After the `deploy` job succeeds, open the Pages URL shown by GitHub under Settings > Pages. Bookmark it or use Safari Share > Add to Home Screen.
+
+Default is intentionally private; publishing is opt-in. There is no login or password protection on a public Pages site. No GitHub Pages publishing is needed for core collection and archiving.
+
+## 3. Optional AI enhancement (skip if you prefer no API)
+
+Create an API key in Google AI Studio (https://aistudio.google.com/apikey), subject to availability and applicable terms/quotas. In GitHub: **Settings > Secrets and variables > Actions > Secrets > New repository secret**; use `GEMINI_API_KEY` as the name. Optionally set the repository variable `GEMINI_MODEL` to a currently available compatible Gemini model (default `gemini-2.5-flash`; verify current availability). The collector sends only selected public RSS metadata to the model and uses it for conditional CA implications, never as verification. If the API errors or is absent, the system continues with rule-based professional prompts. AI is used only for up to five selected new entries each run. Do not enable paid billing if you require zero spending; provider quotas/eligibility may change. No API key is ever embedded in the dashboard.
+
+## 4. Optional daily notifications via Telegram
+
+Create your bot via Telegram's @BotFather, start a chat with it, and obtain your chat ID using the Telegram Bot API locally. Store bot token and chat ID as GitHub **Actions repository secrets** named `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`. Never post a bot token in chat, source code or logs. Notifications contain selected titles and coverage, not personal information. They are sent only after scheduled successful collection/commit; September through November 2027 automatically suppresses Telegram notifications. Manual runs do not send them. Private repos link to workflow runs; public Pages-enabled repos link to the dashboard. Telegram delivery is optional and untested in this package.
+
+## 5. Daily operation
+
+- Schedule: 02:30 UTC / 08:00 IST every day; GitHub schedules are best-effort and can be delayed or skipped. Check Actions history periodically. GitHub can disable inactive scheduled workflows; if that happens, re-enable them. Public-repo runners are commonly free within applicable terms; private repo minutes and artifact storage have plan limits. GitHub and API policies must be checked at deployment.
+- Sources: 11 topic discovery RSS queries and one configurable publisher feed. `sources.json` is editable. Discovery URLs can be aggregator links and are not primary-source proof. The feed URLs and current accessibility have not been verified in this environment. Add trusted publisher RSS/Atom endpoints using `url`, `tier: publisher`, a unique `id` and an existing category.
+- Coverage: every run records individual feed successes/failures and lookback. Successful RSS retrieval does not prove complete news coverage. First run looks back seven days. Later runs use up to 30 days to recover gaps. The collector stores up to 24 new signals per run, displays up to five in the daily brief, and prioritises breadth across domains. Ranking uses keyword heuristics rather than the original proposed weighted evidence model. Repeated titles/URLs and near-identical headlines are deduplicated; semantic duplicates can still occur.
+- Views: Today, rolling 7-day Weekly, selectable Monthly, searchable Archive, Career radar, and local Saved. Weekly/monthly views currently provide ranked reading and domain counts, not independently researched deep dives. Career radar is a watchlist and headline collection, not verified job-posting analysis. No separate weekly/monthly notifications: optional Telegram adds pointers on Sundays and first day of month when there is an update. The dashboard phase changes in July, September and December 2027; collection continues daily until you disable the workflow. No exam completion is assumed.
+- Archive: `data/archive.json` plus Git history; `docs/archive.json` is its portable copy. To prepare a post-exam dossier, use the exported JSON with your preferred AI (or review the archive yourself). Automated long-form dossier generation and verified article-level research are not part of this first version.
+- Live retrieval is limited to feed metadata. Original article facts, statistics, dates of events, regulatory status and job requirements must be confirmed independently. No fabricated example news is embedded in the production dashboard. No guarantee of comprehensive coverage.
+
+## 6. Local testing / recovery
+
+Requires Python 3.10+ with IANA time-zone data. No third-party Python packages. From repo root:
+
+```bash
+python -m unittest discover -s tests -v  # mocked, no network
+python horizon.py --offline             # regenerate from archive, no network
+python horizon.py                       # real network collection, writes archive
+python -m http.server 8000 --directory docs
+```
+
+Open http://localhost:8000 when running the local server. The `docs/index.html` file is self-contained for browsing; `archive.json` is separate only for export. For backup, clone the repository or download the archive JSON. If all feeds fail, the dashboard shows a coverage gap rather than an invented briefing. If the workflow fails before commit, use Actions logs and rerun after fixing the error.
+
+## 7. Project files
+
+- `horizon.py` — collector, ranking, optional AI and notification, rendering
+- `sources.json` — feed definitions
+- `dashboard.html` — responsive HTML/JS dashboard template
+- `data/archive.json` — durable archive
+- `docs/` — generated site and export
+- `.github/workflows/horizon.yml` — daily collection, commit, optional Pages and Telegram
+- `tests/` — offline unit tests
+
+**Status:** built and tested offline; not deployed, live feeds/optional external integrations not tested. Do not disable the existing ChatGPT Horizon automation until independent collection and archiving have succeeded in your repository.
