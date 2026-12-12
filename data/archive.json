@@ -1012,7 +1012,7 @@
   "runs": [
     {
       "date": "2026-12-13",
-      "time": "2026-12-13T04:50:34.690539+05:30",
+      "time": "2026-12-13T04:59:49.296959+05:30",
       "successful": 12,
       "total": 12,
       "sources": [
@@ -1066,16 +1066,24 @@
         }
       ],
       "new": 63,
-      "ai": "used",
+      "new_this_run": 0,
+      "ai": "fallback: invalid AI evaluation",
       "lookback_days": 3,
       "daily_ids": [
         "504a86bb237bb082e63d",
         "163726c1bfa63ef090e8",
         "65309d8e91c46b296c27",
-        "bcb68dfe386979a23482",
-        "eac49986e6733552cd0c"
+        "530ecb8d856e8c5364d5",
+        "91c4ebadd1df3046cdab"
       ],
-      "ai_enriched_daily": 5
+      "selection_version": 2,
+      "candidates": 0,
+      "shortlisted": 32,
+      "ai_assessed": 0,
+      "noise": 0,
+      "archive_only": 0,
+      "ai_enriched_daily": 3
     }
-  ]
+  ],
+  "rejected": []
 }
