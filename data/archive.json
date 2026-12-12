@@ -8,13 +8,26 @@
       "published": "2026-12-12T23:08:15+05:30",
       "category": "Regulatory Watch",
       "tier": "discovery",
-      "score": 52,
+      "score": 19,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Check the original notice, legal status, effective date and separately any ICAI examination applicability.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "reg-icai"
+      "why": "Lacks discernible content or actionable regulatory intelligence.",
+      "action": "defer until after exams",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-icai",
+      "review_on": "2026-12-13",
+      "keyword_score": 52,
+      "original_category": "Regulatory Watch",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        3,
+        1,
+        2,
+        1,
+        2
+      ],
+      "selection_reason": "Incomplete or generic ICAI portal link entry."
     },
     {
       "id": "e059416355a69f33c490",
@@ -24,13 +37,26 @@
       "published": "2026-12-12T21:36:23+05:30",
       "category": "Regulatory Watch",
       "tier": "discovery",
-      "score": 52,
+      "score": 60,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Check the original notice, legal status, effective date and separately any ICAI examination applicability.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "reg-icai"
+      "why": "Essential statutory disclosure format for corporate financial statements.",
+      "action": "awareness",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-icai",
+      "review_on": "2026-12-13",
+      "keyword_score": 52,
+      "original_category": "Regulatory Watch",
+      "classification": "Worth Preserving",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        8,
+        5,
+        7,
+        4,
+        3
+      ],
+      "selection_reason": "Reference material link regarding Schedule III of the Companies Act, 2013."
     },
     {
       "id": "dfb9e66875ebc1ce52df",
@@ -43,10 +69,23 @@
       "score": 60,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Check the original notice, legal status, effective date and separately any ICAI examination applicability.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "reg-icai"
+      "why": "Core syllabus topic for accounting standards, but standard curriculum materials suffice.",
+      "action": "awareness",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-icai",
+      "review_on": "2026-12-13",
+      "keyword_score": 60,
+      "original_category": "Regulatory Watch",
+      "classification": "Worth Preserving",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        8,
+        5,
+        7,
+        4,
+        3
+      ],
+      "selection_reason": "Reference to Ind AS 2 valuation rules via standard ICAI resource links."
     },
     {
       "id": "c738febb0bd8c6370292",
@@ -56,13 +95,26 @@
       "published": "2026-12-12T15:53:02+05:30",
       "category": "Regulatory Watch",
       "tier": "discovery",
-      "score": 52,
+      "score": 48,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Check the original notice, legal status, effective date and separately any ICAI examination applicability.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "reg-india"
+      "why": "Practical compliance reference for tax filings.",
+      "action": "awareness",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-india",
+      "review_on": "2026-12-13",
+      "keyword_score": 52,
+      "original_category": "Regulatory Watch",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        6,
+        4,
+        6,
+        3,
+        3
+      ],
+      "selection_reason": "FAQs regarding income tax filing forms on the tax department portal."
     },
     {
       "id": "eac49986e6733552cd0c",
@@ -72,13 +124,26 @@
       "published": "2026-12-12T11:40:45+05:30",
       "category": "Corporate Intelligence",
       "tier": "discovery",
-      "score": 54,
+      "score": 57,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Highlights complex corporate governance, debt structuring, and legal disputes relevant for CA Final Strategic Management and Corporate Law case studies.",
-      "action": "Maintain awareness of valuation and governance risks in startup IPOs. Defer deep-dive until exam preparation requires it.",
+      "why": "Useful real-world context for corporate governance and audit risk analysis.",
+      "action": "awareness",
       "analysis": "AI inference (unverified)",
-      "source_id": "corporate"
+      "source_id": "corporate",
+      "review_on": "2026-12-13",
+      "keyword_score": 54,
+      "original_category": "Corporate Intelligence",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        6,
+        6,
+        5,
+        6,
+        5
+      ],
+      "selection_reason": "Case study on IPO governance concerns, pledged shares, and financial disputes."
     },
     {
       "id": "5db1374ef32e25653dc5",
@@ -88,13 +153,26 @@
       "published": "2026-12-12T11:18:26+05:30",
       "category": "Audit & Risk",
       "tier": "discovery",
-      "score": 52,
+      "score": 60,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider control design, audit evidence, risk assessment and assurance responsibilities.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "audit"
+      "why": "Aligns with internal audit and risk advisory methodologies.",
+      "action": "awareness",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "review_on": "2026-12-13",
+      "keyword_score": 52,
+      "original_category": "Audit & Risk",
+      "classification": "Worth Preserving",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        7,
+        6,
+        6,
+        5,
+        4
+      ],
+      "selection_reason": "Insights on third-party risk management and continuous intelligence."
     },
     {
       "id": "530ecb8d856e8c5364d5",
@@ -104,13 +182,26 @@
       "published": "2026-12-12T06:22:28+05:30",
       "category": "AI & Automation",
       "tier": "discovery",
-      "score": 72,
-      "priority": "High",
+      "score": 26,
+      "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider how the capability could change finance workflows, controls or the need for professional review.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "ai-finance"
+      "why": "General concepts on AI control are secondary to exam preparation; defer until post-exams.",
+      "action": "defer until after exams",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ai-finance",
+      "review_on": "2026-12-13",
+      "keyword_score": 72,
+      "original_category": "AI & Automation",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        3,
+        2,
+        2,
+        3,
+        3
+      ],
+      "selection_reason": "High-level thought leadership piece on agentic AI control without specific practical implementation details."
     },
     {
       "id": "9d58a3062209c0a5359e",
@@ -120,13 +211,26 @@
       "published": "2026-12-12T05:50:28+05:30",
       "category": "Finance & Accounting",
       "tier": "discovery",
-      "score": 52,
+      "score": 60,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider implications for financial reporting, finance operations and professional judgement.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "reporting"
+      "why": "Connects accounting standards with corporate tax transfer pricing principles.",
+      "action": "defer until after exams",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reporting",
+      "review_on": "2026-12-13",
+      "keyword_score": 52,
+      "original_category": "Finance & Accounting",
+      "classification": "Worth Preserving",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        7,
+        6,
+        6,
+        5,
+        4
+      ],
+      "selection_reason": "Discussion on how upcoming presentation standards impact operating profit and transfer pricing."
     },
     {
       "id": "0e54a0b3aa75ac6a181b",
@@ -136,13 +240,26 @@
       "published": "2026-12-12T01:20:29+05:30",
       "category": "Regulatory Watch",
       "tier": "discovery",
-      "score": 64,
+      "score": 38,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Check the original notice, legal status, effective date and separately any ICAI examination applicability.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "reg-icai"
+      "why": "Broad professional commentary rather than an explicit regulatory change or exam amendment.",
+      "action": "defer until after exams",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-icai",
+      "review_on": "2026-12-13",
+      "keyword_score": 64,
+      "original_category": "Regulatory Watch",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        5,
+        4,
+        3,
+        3,
+        3
+      ],
+      "selection_reason": "General announcement or article on future-ready audit profession by ICAI without new standard text."
     },
     {
       "id": "9c15f0c7fc8188e30260",
@@ -152,13 +269,26 @@
       "published": "2026-12-12T00:32:21+05:30",
       "category": "Finance & Accounting",
       "tier": "discovery",
-      "score": 68,
+      "score": 62,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider implications for financial reporting, finance operations and professional judgement.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "reporting"
+      "why": "Connects with taxation and Ind AS concepts relevant to corporate accounting.",
+      "action": "verify primary source",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reporting",
+      "review_on": "2026-12-13",
+      "keyword_score": 68,
+      "original_category": "Finance & Accounting",
+      "classification": "Worth Preserving",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        7,
+        6,
+        6,
+        6,
+        5
+      ],
+      "selection_reason": "Industry discussion regarding tax treatment of mark-to-market gains under Indian Accounting Standards."
     },
     {
       "id": "2e28178146b5e689bb41",
@@ -168,13 +298,26 @@
       "published": "2026-12-11T22:45:01+05:30",
       "category": "Finance & Accounting",
       "tier": "discovery",
-      "score": 60,
+      "score": 54,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider implications for financial reporting, finance operations and professional judgement.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "reporting"
+      "why": "International reporting context, though Indian students focus primarily on Ind AS.",
+      "action": "defer until after exams",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reporting",
+      "review_on": "2026-12-13",
+      "keyword_score": 60,
+      "original_category": "Finance & Accounting",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        6,
+        6,
+        5,
+        5,
+        4
+      ],
+      "selection_reason": "Analysis of European regulatory priorities reshaping IFRS implementation."
     },
     {
       "id": "645174fb735bafb36d51",
@@ -184,13 +327,26 @@
       "published": "2026-12-11T22:33:18+05:30",
       "category": "AI & Automation",
       "tier": "discovery",
-      "score": 52,
+      "score": 33,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider how the capability could change finance workflows, controls or the need for professional review.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "ai-finance"
+      "why": "Introductory overview; provides no new technical framework or exam value.",
+      "action": "defer until after exams",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ai-finance",
+      "review_on": "2026-12-13",
+      "keyword_score": 52,
+      "original_category": "AI & Automation",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        4,
+        3,
+        3,
+        3,
+        3
+      ],
+      "selection_reason": "General article outlining capabilities and limitations of AI in accounting."
     },
     {
       "id": "cd61785ae22ae2584b83",
@@ -200,13 +356,26 @@
       "published": "2026-12-11T21:59:42+05:30",
       "category": "AI & Automation",
       "tier": "discovery",
-      "score": 64,
+      "score": 24,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider how the capability could change finance workflows, controls or the need for professional review.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "ai-finance"
+      "why": "Micro-business tool update; low priority for CA Final students.",
+      "action": "defer until after exams",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ai-finance",
+      "review_on": "2026-12-13",
+      "keyword_score": 64,
+      "original_category": "AI & Automation",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        3,
+        2,
+        2,
+        2,
+        3
+      ],
+      "selection_reason": "Tech news piece on SMB ledger AI agents."
     },
     {
       "id": "28ea99e8d4cd123ab6b1",
@@ -216,13 +385,26 @@
       "published": "2026-12-11T21:52:06+05:30",
       "category": "Audit & Risk",
       "tier": "discovery",
-      "score": 52,
+      "score": 46,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider control design, audit evidence, risk assessment and assurance responsibilities.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "audit"
+      "why": "Broad technology risk topic with minimal direct examinable weight.",
+      "action": "defer until after exams",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "review_on": "2026-12-13",
+      "keyword_score": 52,
+      "original_category": "Audit & Risk",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        5,
+        5,
+        4,
+        4,
+        4
+      ],
+      "selection_reason": "High-level commentary on AI governance and future security challenges."
     },
     {
       "id": "9037a9fe80a2441539ac",
@@ -232,13 +414,26 @@
       "published": "2026-12-11T19:37:01+05:30",
       "category": "Regulatory Watch",
       "tier": "discovery",
-      "score": 60,
+      "score": 24,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Check the original notice, legal status, effective date and separately any ICAI examination applicability.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "reg-icai"
+      "why": "Event notification with no broader regulatory development value.",
+      "action": "defer until after exams",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-icai",
+      "review_on": "2026-12-13",
+      "keyword_score": 60,
+      "original_category": "Regulatory Watch",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        4,
+        1,
+        3,
+        1,
+        2
+      ],
+      "selection_reason": "Local regional ICAI branch seminar announcement."
     },
     {
       "id": "579d715d2c6953d7e6b6",
@@ -248,13 +443,26 @@
       "published": "2026-12-11T19:34:01+05:30",
       "category": "AI & Automation",
       "tier": "discovery",
-      "score": 52,
+      "score": 27,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider how the capability could change finance workflows, controls or the need for professional review.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "ai-finance"
+      "why": "Conference promotional notice rather than a substantive regulatory or technical update.",
+      "action": "defer until after exams",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ai-finance",
+      "review_on": "2026-12-13",
+      "keyword_score": 52,
+      "original_category": "AI & Automation",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        4,
+        2,
+        2,
+        2,
+        3
+      ],
+      "selection_reason": "Professional body summit announcement focusing on digital skills."
     },
     {
       "id": "7a68a9b9c0d9e89305bd",
@@ -264,13 +472,26 @@
       "published": "2026-12-11T17:41:18+05:30",
       "category": "Finance & Accounting",
       "tier": "discovery",
-      "score": 52,
+      "score": 23,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider implications for financial reporting, finance operations and professional judgement.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "reporting"
+      "why": "Executive appointment news; irrelevant to academic syllabus or technical competencies.",
+      "action": "defer until after exams",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reporting",
+      "review_on": "2026-12-13",
+      "keyword_score": 52,
+      "original_category": "Finance & Accounting",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "selection_reason": "Executive leadership appointment announcement at a public sector enterprise."
     },
     {
       "id": "3750be7b06e8d903a18b",
@@ -286,7 +507,8 @@
       "why": "Check the original notice, legal status, effective date and separately any ICAI examination applicability.",
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
-      "source_id": "reg-icai"
+      "source_id": "reg-icai",
+      "review_on": "2026-12-13"
     },
     {
       "id": "324db05974debba58075",
@@ -302,7 +524,8 @@
       "why": "Consider implications for financial reporting, finance operations and professional judgement.",
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
-      "source_id": "reporting"
+      "source_id": "reporting",
+      "review_on": "2026-12-13"
     },
     {
       "id": "bf2ca0b7b7b4c87cef5f",
@@ -318,7 +541,8 @@
       "why": "Consider implications for financial reporting, finance operations and professional judgement.",
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
-      "source_id": "reporting"
+      "source_id": "reporting",
+      "review_on": "2026-12-13"
     },
     {
       "id": "92bae19bd17f42951e96",
@@ -328,13 +552,26 @@
       "published": "2026-12-11T13:10:58+05:30",
       "category": "AI & Automation",
       "tier": "discovery",
-      "score": 60,
+      "score": 48,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider how the capability could change finance workflows, controls or the need for professional review.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "ai-finance"
+      "why": "Illustrates market consolidation in finance automation technology.",
+      "action": "awareness",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ai-finance",
+      "review_on": "2026-12-13",
+      "keyword_score": 60,
+      "original_category": "AI & Automation",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        5,
+        5,
+        4,
+        5,
+        5
+      ],
+      "selection_reason": "Corporate acquisition announcement in the AI-led finance automation sector."
     },
     {
       "id": "79f77083f7051f8f6aff",
@@ -350,7 +587,8 @@
       "why": "Check the original notice, legal status, effective date and separately any ICAI examination applicability.",
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
-      "source_id": "reg-icai"
+      "source_id": "reg-icai",
+      "review_on": "2026-12-13"
     },
     {
       "id": "9370b10ab1010e96cf36",
@@ -366,7 +604,8 @@
       "why": "Consider control design, audit evidence, risk assessment and assurance responsibilities.",
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
-      "source_id": "audit"
+      "source_id": "audit",
+      "review_on": "2026-12-13"
     },
     {
       "id": "229988c70680faea3e9e",
@@ -379,10 +618,23 @@
       "score": 64,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Check the original notice, legal status, effective date and separately any ICAI examination applicability.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "reg-india"
+      "why": "Important for understanding evolving sustainability reporting and regulatory frameworks in India.",
+      "action": "verify primary source",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-india",
+      "review_on": "2026-12-13",
+      "keyword_score": 64,
+      "original_category": "Regulatory Watch",
+      "classification": "Worth Preserving",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        6,
+        7,
+        7,
+        6,
+        6
+      ],
+      "selection_reason": "SEBI consultation paper on the regulatory framework for ESG rating providers."
     },
     {
       "id": "3dd0f266e9a3d3ba5da4",
@@ -392,13 +644,26 @@
       "published": "2026-12-11T04:00:22+05:30",
       "category": "Technology & Analytics",
       "tier": "discovery",
-      "score": 64,
+      "score": 34,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Assess whether the technology could improve finance analysis, reporting or controlled automation.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "technology"
+      "why": "Commercial tech tool release; not directly applicable to CA Final preparation.",
+      "action": "defer until after exams",
+      "analysis": "AI inference (unverified)",
+      "source_id": "technology",
+      "review_on": "2026-12-13",
+      "keyword_score": 64,
+      "original_category": "Technology & Analytics",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        4,
+        3,
+        3,
+        3,
+        4
+      ],
+      "selection_reason": "Third-party product release for financial data processing via MCPs."
     },
     {
       "id": "504a86bb237bb082e63d",
@@ -408,13 +673,26 @@
       "published": "2026-12-11T03:30:00+05:30",
       "category": "Technology & Analytics",
       "tier": "publisher",
-      "score": 84,
-      "priority": "High",
+      "score": 68,
+      "priority": "Moderate",
       "summary": "In August, we introduced VS Code integration for Power BI Desktop . Detecting and reloading external PBIP changes is now generally available, making it easier to bring VS Code edits back into Desktop. Now, we’re building on that experience by making Power BI’s agentic authoring capabilities easier to discover and launch directly from Power BI Desktop. When working with a Power BI Project (PBIP) with VS Code installed, you’ll see Open in VS Code o",
-      "why": "Demonstrates evolving analytics tool integrations that may impact future digital audits and financial reporting systems.",
-      "action": "Note the trend toward integrated code environments for data analytics. Defer learning as it is outside immediate CA Final scope.",
+      "why": "Enhances practical analytics efficiency using Power BI and version control tools.",
+      "action": "verify primary source",
       "analysis": "AI inference (unverified)",
-      "source_id": "ms-powerbi"
+      "source_id": "ms-powerbi",
+      "review_on": "2026-12-13",
+      "keyword_score": 84,
+      "original_category": "Technology & Analytics",
+      "classification": "Worth Preserving",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        6,
+        7,
+        8,
+        6,
+        7
+      ],
+      "selection_reason": "Direct integration updates for Power BI Desktop and VS Code for PBIP files."
     },
     {
       "id": "4eb0714255e78c0c7f3e",
@@ -424,13 +702,26 @@
       "published": "2026-12-11T03:21:03+05:30",
       "category": "Finance & Accounting",
       "tier": "discovery",
-      "score": 64,
+      "score": 60,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider implications for financial reporting, finance operations and professional judgement.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "reporting"
+      "why": "Provides practical perspective for internal audit roles and risk advisory.",
+      "action": "awareness",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reporting",
+      "review_on": "2026-12-13",
+      "keyword_score": 64,
+      "original_category": "Finance & Accounting",
+      "classification": "Worth Preserving",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        7,
+        6,
+        6,
+        5,
+        4
+      ],
+      "selection_reason": "Advisory firm guide on key internal audit focus areas for the upcoming year."
     },
     {
       "id": "0fd4280965422a608b2f",
@@ -446,7 +737,8 @@
       "why": "Consider how the capability could change finance workflows, controls or the need for professional review.",
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
-      "source_id": "ai-finance"
+      "source_id": "ai-finance",
+      "review_on": "2026-12-13"
     },
     {
       "id": "91c4ebadd1df3046cdab",
@@ -456,13 +748,26 @@
       "published": "2026-12-11T02:40:22+05:30",
       "category": "AI & Automation",
       "tier": "discovery",
-      "score": 72,
-      "priority": "High",
+      "score": 34,
+      "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider how the capability could change finance workflows, controls or the need for professional review.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "ai-finance"
+      "why": "Promotional vendor news with limited direct applicability to core CA curriculum.",
+      "action": "defer until after exams",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ai-finance",
+      "review_on": "2026-12-13",
+      "keyword_score": 72,
+      "original_category": "AI & Automation",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        4,
+        3,
+        3,
+        3,
+        4
+      ],
+      "selection_reason": "Vendor product launch announcement for automated financial operations via LLMs."
     },
     {
       "id": "1772b7242c151cfcd652",
@@ -472,13 +777,26 @@
       "published": "2026-12-11T02:03:46+05:30",
       "category": "AI & Automation",
       "tier": "discovery",
-      "score": 68,
+      "score": 56,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider how the capability could change finance workflows, controls or the need for professional review.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "ai-finance"
+      "why": "Relevant to internal controls over financial reporting (ICFR) concepts.",
+      "action": "verify primary source",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ai-finance",
+      "review_on": "2026-12-13",
+      "keyword_score": 68,
+      "original_category": "AI & Automation",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        6,
+        6,
+        5,
+        5,
+        5
+      ],
+      "selection_reason": "Regulatory commentary on AI integration in financial reporting and internal controls."
     },
     {
       "id": "163726c1bfa63ef090e8",
@@ -488,13 +806,26 @@
       "published": "2026-12-10T23:01:44+05:30",
       "category": "Finance & Accounting",
       "tier": "discovery",
-      "score": 80,
-      "priority": "High",
+      "score": 52,
+      "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Introduces new accounting principles for regulatory assets and liabilities, aligning with advanced financial reporting frameworks.",
-      "action": "Stay aware of global standard updates affecting Ind AS convergence. Defer detailed study until officially prescribed.",
+      "why": "Relevant to financial reporting concepts but lacks direct immediate impact on Indian Ind AS specifics.",
+      "action": "defer until after exams",
       "analysis": "AI inference (unverified)",
-      "source_id": "reporting"
+      "source_id": "reporting",
+      "review_on": "2026-12-13",
+      "keyword_score": 80,
+      "original_category": "Finance & Accounting",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        5,
+        6,
+        5,
+        5,
+        4
+      ],
+      "selection_reason": "Overview of accounting standards for regulatory assets and liabilities."
     },
     {
       "id": "197c8dc95c16f82caba6",
@@ -510,7 +841,8 @@
       "why": "Consider implications for financial reporting, finance operations and professional judgement.",
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
-      "source_id": "reporting"
+      "source_id": "reporting",
+      "review_on": "2026-12-13"
     },
     {
       "id": "c2b5beb7105a3eaf5977",
@@ -526,7 +858,8 @@
       "why": "Consider implications for financial reporting, finance operations and professional judgement.",
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
-      "source_id": "reporting"
+      "source_id": "reporting",
+      "review_on": "2026-12-13"
     },
     {
       "id": "89123a0490c83034ff61",
@@ -536,13 +869,26 @@
       "published": "2026-12-10T20:23:30+05:30",
       "category": "AI & Automation",
       "tier": "discovery",
-      "score": 72,
-      "priority": "High",
+      "score": 44,
+      "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider how the capability could change finance workflows, controls or the need for professional review.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "ai-finance"
+      "why": "Useful background for risk advisory, but not examinable under current CA syllabus.",
+      "action": "defer until after exams",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ai-finance",
+      "review_on": "2026-12-13",
+      "keyword_score": 72,
+      "original_category": "AI & Automation",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        4,
+        5,
+        4,
+        4,
+        5
+      ],
+      "selection_reason": "Discussion on enterprise AI governance frameworks and unit economics."
     },
     {
       "id": "d8e90d4654ad7c4c87e3",
@@ -558,7 +904,8 @@
       "why": "Consider implications for financial reporting, finance operations and professional judgement.",
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
-      "source_id": "reporting"
+      "source_id": "reporting",
+      "review_on": "2026-12-13"
     },
     {
       "id": "8e2b2e5e05cce4226a76",
@@ -574,7 +921,8 @@
       "why": "Check the original notice, legal status, effective date and separately any ICAI examination applicability.",
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
-      "source_id": "reg-icai"
+      "source_id": "reg-icai",
+      "review_on": "2026-12-13"
     },
     {
       "id": "02feca385f278e63b670",
@@ -590,7 +938,8 @@
       "why": "Consider implications for financial reporting, finance operations and professional judgement.",
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
-      "source_id": "reporting"
+      "source_id": "reporting",
+      "review_on": "2026-12-13"
     },
     {
       "id": "a6708b0d0023efb8fad6",
@@ -606,7 +955,8 @@
       "why": "Consider implications for financial reporting, finance operations and professional judgement.",
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
-      "source_id": "reporting"
+      "source_id": "reporting",
+      "review_on": "2026-12-13"
     },
     {
       "id": "15895b00a18ebba2bd28",
@@ -622,7 +972,8 @@
       "why": "Consider implications for financial reporting, finance operations and professional judgement.",
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
-      "source_id": "reporting"
+      "source_id": "reporting",
+      "review_on": "2026-12-13"
     },
     {
       "id": "79bbf8d88e10a5632043",
@@ -638,7 +989,8 @@
       "why": "Consider implications for financial reporting, finance operations and professional judgement.",
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
-      "source_id": "reporting"
+      "source_id": "reporting",
+      "review_on": "2026-12-13"
     },
     {
       "id": "73ffa2aa47bf41e0922f",
@@ -654,7 +1006,8 @@
       "why": "Check the original notice, legal status, effective date and separately any ICAI examination applicability.",
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
-      "source_id": "reg-icai"
+      "source_id": "reg-icai",
+      "review_on": "2026-12-13"
     },
     {
       "id": "bd87078c7f7d2cbc5413",
@@ -664,13 +1017,26 @@
       "published": "2026-12-10T16:57:15+05:30",
       "category": "Regulatory Watch",
       "tier": "discovery",
-      "score": 60,
+      "score": 38,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Check the original notice, legal status, effective date and separately any ICAI examination applicability.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "reg-icai"
+      "why": "Inspirational piece without actionable regulatory updates or syllabus changes.",
+      "action": "defer until after exams",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-icai",
+      "review_on": "2026-12-13",
+      "keyword_score": 60,
+      "original_category": "Regulatory Watch",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        5,
+        4,
+        3,
+        3,
+        3
+      ],
+      "selection_reason": "General ICAI feature article on the global role of Indian accountants."
     },
     {
       "id": "b9b25077973a952034ed",
@@ -686,7 +1052,8 @@
       "why": "Check the original notice, legal status, effective date and separately any ICAI examination applicability.",
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
-      "source_id": "reg-icai"
+      "source_id": "reg-icai",
+      "review_on": "2026-12-13"
     },
     {
       "id": "7c4c628395f1bec500ad",
@@ -702,7 +1069,8 @@
       "why": "Check the original notice, legal status, effective date and separately any ICAI examination applicability.",
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
-      "source_id": "reg-india"
+      "source_id": "reg-india",
+      "review_on": "2026-12-13"
     },
     {
       "id": "1a82df08d6b36067de6c",
@@ -718,7 +1086,8 @@
       "why": "Assess whether the technology could improve finance analysis, reporting or controlled automation.",
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
-      "source_id": "technology"
+      "source_id": "technology",
+      "review_on": "2026-12-13"
     },
     {
       "id": "68abe2babd418097b7c2",
@@ -734,7 +1103,8 @@
       "why": "Consider control design, audit evidence, risk assessment and assurance responsibilities.",
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
-      "source_id": "audit"
+      "source_id": "audit",
+      "review_on": "2026-12-13"
     },
     {
       "id": "54dcd68722fc59b456b7",
@@ -744,13 +1114,26 @@
       "published": "2026-12-10T09:10:57+05:30",
       "category": "Finance & Accounting",
       "tier": "discovery",
-      "score": 60,
+      "score": 64,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider implications for financial reporting, finance operations and professional judgement.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "reporting"
+      "why": "Relevant horizon-scanning for financial statement presentation standards.",
+      "action": "defer until after exams",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reporting",
+      "review_on": "2026-12-13",
+      "keyword_score": 60,
+      "original_category": "Finance & Accounting",
+      "classification": "Worth Preserving",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        7,
+        7,
+        6,
+        6,
+        5
+      ],
+      "selection_reason": "Overview of new reporting formats for financial performance under international standards."
     },
     {
       "id": "3448a67c83a611fb6109",
@@ -760,13 +1143,26 @@
       "published": "2026-12-10T07:32:45+05:30",
       "category": "AI & Automation",
       "tier": "discovery",
-      "score": 72,
-      "priority": "High",
+      "score": 48,
+      "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider how the capability could change finance workflows, controls or the need for professional review.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "ai-finance"
+      "why": "Illustrates future trends in audit automation but lacks immediate examination utility.",
+      "action": "defer until after exams",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ai-finance",
+      "review_on": "2026-12-13",
+      "keyword_score": 72,
+      "original_category": "AI & Automation",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        5,
+        5,
+        4,
+        5,
+        5
+      ],
+      "selection_reason": "Deployment of AI audit agents by accounting firms overseas."
     },
     {
       "id": "58e9123abaa461ebc9df",
@@ -776,13 +1172,26 @@
       "published": "2026-12-10T05:27:09+05:30",
       "category": "AI & Automation",
       "tier": "discovery",
-      "score": 64,
+      "score": 22,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider how the capability could change finance workflows, controls or the need for professional review.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "ai-official"
+      "why": "Platform-specific administrative help documentation, not substantive professional content.",
+      "action": "defer until after exams",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ai-official",
+      "review_on": "2026-12-13",
+      "keyword_score": 64,
+      "original_category": "AI & Automation",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        2,
+        2,
+        3,
+        2,
+        2
+      ],
+      "selection_reason": "Platform help center article on accessing audit logs."
     },
     {
       "id": "eb3cb4dcc68b1fcf71a5",
@@ -792,13 +1201,26 @@
       "published": "2026-12-10T01:13:00+05:30",
       "category": "AI & Automation",
       "tier": "discovery",
-      "score": 72,
-      "priority": "High",
+      "score": 20,
+      "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider how the capability could change finance workflows, controls or the need for professional review.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
-      "source_id": "ai-finance"
+      "why": "Vendor marketing ranking with negligible relevance to CA curriculum.",
+      "action": "defer until after exams",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ai-finance",
+      "review_on": "2026-12-13",
+      "keyword_score": 72,
+      "original_category": "AI & Automation",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "selection_reason": "Market report placement for professional services automation software."
     },
     {
       "id": "65309d8e91c46b296c27",
@@ -808,13 +1230,26 @@
       "published": "2026-12-10T00:53:00+05:30",
       "category": "AI & Automation",
       "tier": "discovery",
-      "score": 80,
-      "priority": "High",
+      "score": 24,
+      "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Reflects technological shifts toward autonomous workflows which will eventually transform enterprise financial controls and audits.",
-      "action": "Acknowledge the future impact of AI agents on automated workflows. Defer learning for post-qualification upskilling.",
+      "why": "Offers no actionable framework or specific regulatory guidance for CA studies.",
+      "action": "defer until after exams",
       "analysis": "AI inference (unverified)",
-      "source_id": "ai-finance"
+      "source_id": "ai-finance",
+      "review_on": "2026-12-13",
+      "keyword_score": 80,
+      "original_category": "AI & Automation",
+      "classification": "Noise",
+      "evaluation_version": 2,
+      "score_breakdown": [
+        3,
+        2,
+        2,
+        2,
+        3
+      ],
+      "selection_reason": "Generic commentary on enterprise automation and autonomous workflows."
     },
     {
       "id": "614d86b3ecc8485a83c6",
@@ -1012,7 +1447,7 @@
   "runs": [
     {
       "date": "2026-12-13",
-      "time": "2026-12-13T04:59:49.296959+05:30",
+      "time": "2026-12-13T05:02:57.104226+05:30",
       "successful": 12,
       "total": 12,
       "sources": [
@@ -1067,22 +1502,16 @@
       ],
       "new": 63,
       "new_this_run": 0,
-      "ai": "fallback: invalid AI evaluation",
+      "ai": "used",
       "lookback_days": 3,
-      "daily_ids": [
-        "504a86bb237bb082e63d",
-        "163726c1bfa63ef090e8",
-        "65309d8e91c46b296c27",
-        "530ecb8d856e8c5364d5",
-        "91c4ebadd1df3046cdab"
-      ],
+      "daily_ids": [],
       "selection_version": 2,
       "candidates": 0,
       "shortlisted": 32,
-      "ai_assessed": 0,
-      "noise": 0,
+      "ai_assessed": 32,
+      "noise": 23,
       "archive_only": 0,
-      "ai_enriched_daily": 3
+      "ai_enriched_daily": 0
     }
   ],
   "rejected": []
