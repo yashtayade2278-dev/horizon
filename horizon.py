@@ -160,8 +160,15 @@ def evaluate(items):
         'For regulatory category require actual regulation, standard, consultation or official change, not generic accounting articles. '
         'Do not use all high scores. Keep reason and why <=180 characters each and action <=100. '
         'Return a JSON array, no prose. DATA: '+json.dumps(payload,ensure_ascii=False))
+    schema={'type':'ARRAY','items':{'type':'OBJECT','properties':{
+        'id':{'type':'STRING'},'category':{'type':'STRING','enum':CATS},
+        'kind':{'type':'STRING','enum':['development','background','noise']},
+        'scores':{'type':'ARRAY','items':{'type':'INTEGER','minimum':0,'maximum':10},'minItems':5,'maxItems':5},
+        'reason':{'type':'STRING'},'why':{'type':'STRING'},'action':{'type':'STRING'}},
+        'required':['id','category','kind','scores','reason','why','action']}}
     request={'contents':[{'parts':[{'text':instruction}]}],
-             'generationConfig':{'responseMimeType':'application/json','temperature':0.1,'maxOutputTokens':8192}}
+             'generationConfig':{'responseMimeType':'application/json','responseSchema':schema,
+                                 'temperature':0.1,'maxOutputTokens':8192}}
     try:
         res=gemini_request(model,key,request)
         content=''.join(p.get('text','') for p in res['candidates'][0]['content']['parts'] if not p.get('thought'))
@@ -173,12 +180,22 @@ def evaluate(items):
         for y in arr:
             if not isinstance(y,dict) or not isinstance(y.get('id'),str) or y['id'] not in expected or y['id'] in mapping:
                 return 'fallback: invalid AI IDs'
+            # Accept harmless formatting differences, but not invented categories or out-of-range scores.
+            category=next((c for c in CATS if isinstance(y.get('category'),str) and
+                           c.casefold()==y['category'].strip().casefold()),None)
+            kind=y.get('kind')
+            kind=kind.strip().lower() if isinstance(kind,str) else None
             scores=y.get('scores')
-            if (y.get('category') not in CATS or y.get('kind') not in ('development','background','noise')
-                or not isinstance(scores,list) or len(scores)!=5 or any(type(v) is not int or not 0<=v<=10 for v in scores)
-                or any(not isinstance(y.get(k),str) or not clean(y[k]) for k in ('reason','why','action'))):
-                return 'fallback: invalid AI evaluation'
-            mapping[y['id']]=y
+            if category is None: return 'fallback: invalid AI category'
+            if kind not in ('development','background','noise'): return 'fallback: invalid AI kind'
+            if not isinstance(scores,list) or len(scores)!=5:
+                return 'fallback: invalid AI score count'
+            if any(type(v) not in (int,float) or not 0<=v<=10 or int(v)!=v for v in scores):
+                return 'fallback: invalid AI score value'
+            for k in ('reason','why','action'):
+                if not isinstance(y.get(k),str) or not clean(y[k]):
+                    return 'fallback: missing or empty AI '+k
+            mapping[y['id']]=dict(y,category=category,kind=kind,scores=[int(v) for v in scores])
         for x in items:
             y=mapping[x['id']]; scores=y['scores']; score=round(sum(a*b for a,b in zip(scores,WEIGHTS))/10)
             kind=y['kind']
@@ -234,7 +251,12 @@ def run(root=ROOT,offline=False):
     prior_ids=set(prior.get('daily_ids',[])) if prior else set()
     # Reconsider today's previously archived items without deleting historical records.
     # On the first v1.1 run, include recent legacy entries if today's archive predates v1.1.
-    today_old=[x for x in old if x.get('archived_on')==day or x['id'] in prior_ids or
+    # Preserve the pending legacy review pool across failed same-day runs.
+    if prior and not prior.get('ai_assessed') and not any(x.get('evaluation_version') for x in old):
+        for x in old:
+            if (today-dt.date.fromisoformat(x['published'][:10])).days<=days:
+                x['review_on']=day
+    today_old=[x for x in old if x.get('archived_on')==day or x.get('review_on')==day or x['id'] in prior_ids or
                (prior and not prior.get('selection_version') and (today-dt.date.fromisoformat(x['published'][:10])).days<=days)]
     pending_old=[x for x in today_old if not x.get('evaluation_version')]
     carry=[x for x in pending_old if x['id'] in prior_ids][:5]
