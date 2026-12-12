@@ -42,4 +42,17 @@ class TestHorizon(unittest.TestCase):
         with patch.dict(h.os.environ,{'GEMINI_API_KEY':'test-secret'}),patch.object(h,'http',return_value=response):
             self.assertEqual(h.enrich([row]),'used')
             self.assertTrue(row['analysis'].startswith('AI'))
+    def test_ai_transient_retry(self):
+        row=h.parse_feed(self.feed,self.source,self.date,7)[0]
+        response=json.dumps({'candidates':[{'content':{'parts':[{'text':json.dumps([{'id':row['id'],'why':'Potential control implications','action':'Awareness only'}])}]}}]}).encode()
+        with patch.dict(h.os.environ,{'GEMINI_API_KEY':'test-secret'}),patch.object(h,'http',side_effect=[h.HTTPError('https://example.invalid',503,'Unavailable',{},None),response]) as call,patch.object(h.time,'sleep') as pause:
+            self.assertEqual(h.enrich([row]),'used')
+            self.assertEqual(call.call_count,2)
+            pause.assert_called_once_with(5)
+    def test_ai_persistent_transient_failure(self):
+        row=h.parse_feed(self.feed,self.source,self.date,7)[0]
+        with patch.dict(h.os.environ,{'GEMINI_API_KEY':'test-secret'}),patch.object(h,'http',side_effect=h.HTTPError('https://example.invalid',503,'Unavailable',{},None)) as call,patch.object(h.time,'sleep'):
+            self.assertIn('HTTP 503',h.enrich([row]))
+            self.assertEqual(call.call_count,3)
+            self.assertEqual(row['analysis'],'heuristic')
 if __name__=='__main__': unittest.main()
