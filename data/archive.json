@@ -75,9 +75,9 @@
       "score": 54,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider the business rationale, financial consequences and governance or risk implications.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
+      "why": "Highlights complex corporate governance, debt structuring, and legal disputes relevant for CA Final Strategic Management and Corporate Law case studies.",
+      "action": "Maintain awareness of valuation and governance risks in startup IPOs. Defer deep-dive until exam preparation requires it.",
+      "analysis": "AI inference (unverified)",
       "source_id": "corporate"
     },
     {
@@ -411,9 +411,9 @@
       "score": 84,
       "priority": "High",
       "summary": "In August, we introduced VS Code integration for Power BI Desktop . Detecting and reloading external PBIP changes is now generally available, making it easier to bring VS Code edits back into Desktop. Now, we’re building on that experience by making Power BI’s agentic authoring capabilities easier to discover and launch directly from Power BI Desktop. When working with a Power BI Project (PBIP) with VS Code installed, you’ll see Open in VS Code o",
-      "why": "Assess whether the technology could improve finance analysis, reporting or controlled automation.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
+      "why": "Demonstrates evolving analytics tool integrations that may impact future digital audits and financial reporting systems.",
+      "action": "Note the trend toward integrated code environments for data analytics. Defer learning as it is outside immediate CA Final scope.",
+      "analysis": "AI inference (unverified)",
       "source_id": "ms-powerbi"
     },
     {
@@ -491,9 +491,9 @@
       "score": 80,
       "priority": "High",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider implications for financial reporting, finance operations and professional judgement.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
+      "why": "Introduces new accounting principles for regulatory assets and liabilities, aligning with advanced financial reporting frameworks.",
+      "action": "Stay aware of global standard updates affecting Ind AS convergence. Defer detailed study until officially prescribed.",
+      "analysis": "AI inference (unverified)",
       "source_id": "reporting"
     },
     {
@@ -811,9 +811,9 @@
       "score": 80,
       "priority": "High",
       "summary": "Headline only; open the source for details.",
-      "why": "Consider how the capability could change finance workflows, controls or the need for professional review.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
+      "why": "Reflects technological shifts toward autonomous workflows which will eventually transform enterprise financial controls and audits.",
+      "action": "Acknowledge the future impact of AI agents on automated workflows. Defer learning for post-qualification upskilling.",
+      "analysis": "AI inference (unverified)",
       "source_id": "ai-finance"
     },
     {
@@ -923,9 +923,9 @@
       "score": 72,
       "priority": "High",
       "summary": "Headline only; open the source for details.",
-      "why": "Check the original notice, legal status, effective date and separately any ICAI examination applicability.",
-      "action": "Verify original publication if material; otherwise awareness only.",
-      "analysis": "heuristic",
+      "why": "Directly relates to forensic accounting, fraud detection, and prevention methodologies crucial for the CA Final Auditing syllabus.",
+      "action": "Review foundational fraud detection techniques outlined in ICAI guidance materials for audit exams.",
+      "analysis": "AI inference (unverified)",
       "source_id": "reg-icai"
     },
     {
@@ -1012,7 +1012,7 @@
   "runs": [
     {
       "date": "2026-12-13",
-      "time": "2026-12-13T04:44:52.633564+05:30",
+      "time": "2026-12-13T04:50:34.690539+05:30",
       "successful": 12,
       "total": 12,
       "sources": [
@@ -1066,7 +1066,7 @@
         }
       ],
       "new": 63,
-      "ai": "fallback: HTTP 503 (provider temporarily unavailable); model=gemini-flash-lite-latest",
+      "ai": "used",
       "lookback_days": 3,
       "daily_ids": [
         "504a86bb237bb082e63d",
@@ -1075,7 +1075,7 @@
         "bcb68dfe386979a23482",
         "eac49986e6733552cd0c"
       ],
-      "ai_enriched_daily": 0
+      "ai_enriched_daily": 5
     }
   ]
 }
