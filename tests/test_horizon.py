@@ -21,5 +21,25 @@ class TestHorizon(unittest.TestCase):
             with patch.object(h,'now',return_value=fake),patch.object(h,'collect',return_value=([row],{'id':'sample','ok':True})),patch.object(h,'enrich',return_value='off'):
                 a=h.run(root); b=h.run(root); self.assertEqual(len(b['entries']),1); self.assertEqual(len(b['runs']),1); self.assertEqual(b['runs'][0]['daily_ids'],a['runs'][0]['daily_ids']); h.render(root,b); self.assertEqual((root/'docs/index.html').read_text().count('</script>'),1)
     def test_ai_no_key(self):
-        with patch.dict(h.os.environ,{'GEMINI_API_KEY':''}): self.assertEqual(h.enrich([{}]),'off')
+        with patch.dict(h.os.environ,{'GEMINI_API_KEY':''}): self.assertEqual(h.enrich([{}]),'off: missing API key')
+    def test_ai_http_error(self):
+        row=h.parse_feed(self.feed,self.source,self.date,7)[0]
+        with patch.dict(h.os.environ,{'GEMINI_API_KEY':'test-secret','GEMINI_MODEL':'gemini-2.5-flash'}),patch.object(h,'http',side_effect=h.HTTPError('https://example.invalid',429,'Too Many Requests',{},None)):
+            status=h.enrich([row])
+            self.assertIn('HTTP 429',status)
+            self.assertNotIn('test-secret',status)
+            self.assertEqual(row['analysis'],'heuristic')
+    def test_ai_model_discovery(self):
+        row=h.parse_feed(self.feed,self.source,self.date,7)[0]
+        models=json.dumps({'models':[{'name':'models/gemini-example-flash','supportedGenerationMethods':['generateContent']}]}).encode()
+        with patch.dict(h.os.environ,{'GEMINI_API_KEY':'test-secret','GEMINI_MODEL':'gemini-2.5-flash'}),patch.object(h,'http',side_effect=[h.HTTPError('https://example.invalid',404,'Not Found',{},None),models]):
+            status=h.enrich([row])
+            self.assertIn('HTTP 404',status)
+            self.assertIn('gemini-example-flash',status)
+    def test_ai_success(self):
+        row=h.parse_feed(self.feed,self.source,self.date,7)[0]
+        response=json.dumps({'candidates':[{'content':{'parts':[{'text':json.dumps([{'id':row['id'],'why':'Potential control implications','action':'Awareness only'}])}]}}]}).encode()
+        with patch.dict(h.os.environ,{'GEMINI_API_KEY':'test-secret'}),patch.object(h,'http',return_value=response):
+            self.assertEqual(h.enrich([row]),'used')
+            self.assertTrue(row['analysis'].startswith('AI'))
 if __name__=='__main__': unittest.main()
