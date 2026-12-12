@@ -1,14 +1,114 @@
 [
-  {"id":"ai-finance","category":"AI & Automation","query":"AI agents finance accounting audit enterprise automation","tier":"discovery"},
-  {"id":"ai-official","category":"AI & Automation","query":"(site:openai.com OR site:anthropic.com OR site:blog.google) AI enterprise agents finance","tier":"discovery"},
-  {"id":"reporting","category":"Finance & Accounting","query":"(IFRS OR Ind AS OR financial reporting OR CFO OR FP&A) accounting finance transformation","tier":"discovery"},
-  {"id":"audit","category":"Audit & Risk","query":"(internal audit OR audit assurance OR risk management OR accounting fraud) technology India global","tier":"discovery"},
-  {"id":"reg-icai","category":"Regulatory Watch","query":"(site:icai.org OR site:nfra.gov.in OR site:mca.gov.in) audit accounting standards notification","tier":"discovery"},
-  {"id":"reg-india","category":"Regulatory Watch","query":"(site:rbi.org.in OR site:sebi.gov.in OR site:cbic.gov.in OR site:incometax.gov.in) circular notification regulation","tier":"discovery"},
-  {"id":"reg-global","category":"Regulatory Watch","query":"(site:ifrs.org OR site:iaasb.org) standard amendment consultation accounting audit","tier":"discovery"},
-  {"id":"technology","category":"Technology & Analytics","query":"(Excel OR Power BI OR Power Query OR ERP OR SAP) finance automation analytics updates","tier":"discovery"},
-  {"id":"corporate","category":"Corporate Intelligence","query":"India corporate restructuring acquisition governance financial fraud business strategy","tier":"discovery"},
-  {"id":"economy","category":"Economy & Markets","query":"India economic policy RBI inflation GDP global trade banking finance structural change","tier":"discovery"},
-  {"id":"career","category":"Career & Skills","query":"India chartered accountant hiring finance transformation GCC AI analytics skills jobs","tier":"discovery"},
-  {"id":"ms-powerbi","category":"Technology & Analytics","url":"https://powerbi.microsoft.com/en-us/blog/feed/","tier":"publisher"}
+  {
+    "id": "ai-finance",
+    "category": "AI & Automation",
+    "query": "AI agents finance accounting audit enterprise automation",
+    "tier": "discovery"
+  },
+  {
+    "id": "ai-official",
+    "category": "AI & Automation",
+    "query": "(site:openai.com OR site:anthropic.com OR site:blog.google) AI enterprise agents finance",
+    "tier": "discovery"
+  },
+  {
+    "id": "reporting",
+    "category": "Finance & Accounting",
+    "query": "(IFRS OR Ind AS OR financial reporting OR CFO OR FP&A) accounting finance transformation",
+    "tier": "discovery"
+  },
+  {
+    "id": "audit",
+    "category": "Audit & Risk",
+    "query": "(internal audit OR audit assurance OR risk management OR accounting fraud) technology India global",
+    "tier": "discovery"
+  },
+  {
+    "id": "reg-icai",
+    "category": "Regulatory Watch",
+    "query": "(site:icai.org OR site:nfra.gov.in OR site:mca.gov.in) audit accounting standards notification",
+    "tier": "discovery"
+  },
+  {
+    "id": "reg-india",
+    "category": "Regulatory Watch",
+    "query": "(site:rbi.org.in OR site:sebi.gov.in OR site:cbic.gov.in OR site:incometax.gov.in) circular notification regulation",
+    "tier": "discovery"
+  },
+  {
+    "id": "reg-global",
+    "category": "Regulatory Watch",
+    "query": "(site:ifrs.org OR site:iaasb.org) standard amendment consultation accounting audit",
+    "tier": "discovery"
+  },
+  {
+    "id": "technology",
+    "category": "Technology & Analytics",
+    "query": "(Excel OR Power BI OR Power Query OR ERP OR SAP) finance automation analytics updates",
+    "tier": "discovery"
+  },
+  {
+    "id": "corporate",
+    "category": "Corporate Intelligence",
+    "query": "India corporate restructuring acquisition governance financial fraud business strategy",
+    "tier": "discovery"
+  },
+  {
+    "id": "economy",
+    "category": "Economy & Markets",
+    "query": "India economic policy RBI inflation GDP global trade banking finance structural change",
+    "tier": "discovery"
+  },
+  {
+    "id": "career",
+    "category": "Career & Skills",
+    "query": "India chartered accountant hiring finance transformation GCC AI analytics skills jobs",
+    "tier": "discovery"
+  },
+  {
+    "id": "ms-powerbi",
+    "category": "Technology & Analytics",
+    "url": "https://powerbi.microsoft.com/en-us/blog/feed/",
+    "tier": "publisher"
+  },
+  {
+    "id": "rbi-direct",
+    "category": "Regulatory Watch",
+    "url": "https://www.rbi.org.in/Scripts/RSS.aspx?Id=1",
+    "tier": "publisher",
+    "publisher": "Reserve Bank of India"
+  },
+  {
+    "id": "sebi-direct",
+    "category": "Regulatory Watch",
+    "url": "https://www.sebi.gov.in/sebirss.xml",
+    "tier": "publisher",
+    "publisher": "SEBI"
+  },
+  {
+    "id": "sec-direct",
+    "category": "Regulatory Watch",
+    "url": "https://www.sec.gov/news/pressreleases.rss",
+    "tier": "publisher",
+    "publisher": "SEC"
+  },
+  {
+    "id": "fed-direct",
+    "category": "Economy & Markets",
+    "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+    "tier": "publisher",
+    "publisher": "Federal Reserve"
+  },
+  {
+    "id": "ifrs-direct-discovery",
+    "category": "Finance & Accounting",
+    "query": "site:ifrs.org/news-and-events/news IFRS IASB accounting standard amendment consultation",
+    "tier": "discovery"
+  },
+  {
+    "id": "audit-direct-discovery",
+    "category": "Audit & Risk",
+    "query": "(site:iaasb.org OR site:icai.org OR site:nfra.gov.in) audit standard exposure draft amendment assurance",
+    "tier": "discovery"
+  }
 ]
