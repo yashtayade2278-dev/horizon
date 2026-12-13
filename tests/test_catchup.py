@@ -14,16 +14,17 @@ class TestCatchup(unittest.TestCase):
             {'id':'early','published':'2026-11-30','url':'https://example.invalid/e'},
             {'id':'future','published':'2027-12-01','url':'https://example.invalid/f'}]
         self.state={'entries':self.rows,'runs':[{'date':'2026-12-13','successful':17,'total':18}],'reports':{}}
-    def test_study_window(self):
+    def test_rolling_window(self):
         d,rows=c.build_base(self.state,self.day)
-        self.assertEqual({x['id'] for x in rows},{'a','b'})
-        self.assertEqual(d['timeline'][0]['count'],2)
+        self.assertEqual({x['id'] for x in rows},{'a','b','early'})
+        self.assertEqual(d['scope'],'rolling-365')
+        self.assertEqual(d['end'],'2026-12-13')
+        self.assertEqual(d['coverage']['days_in_period'],365)
         self.assertEqual(d['coverage']['days_logged'],1)
-        self.assertFalse(d['complete'])
-        final,_=c.build_base(self.state,dt.date(2027,12,1))
-        self.assertTrue(final['complete'])
-        self.assertEqual(final['end'],'2027-11-30')
-        self.assertEqual(final['archive_count'],2)
+        later,_=c.build_base(self.state,dt.date(2027,12,2))
+        self.assertFalse(later['complete'])
+        self.assertEqual(later['end'],'2027-12-02')
+        self.assertEqual(later['archive_count'],3)
     def test_month_representation_and_cap(self):
         rows=[]
         for m in range(1,13):
@@ -41,13 +42,21 @@ class TestCatchup(unittest.TestCase):
         self.assertEqual(c.validate([good,bad,plan,duplicate],self.rows[:2]),[good,plan])
         with self.assertRaises(ValueError):
             c.validate([bad],self.rows[:2])
-    def test_monthly_cache_and_final_refresh(self):
-        old={'mode':'AI','generated_on':'2026-12-13','last_attempt':'2026-12-13','complete':False}
+    def test_perpetual_monthly_refresh_and_migration(self):
+        old={'scope':c.SCOPE,'mode':'AI','generated_on':'2026-12-13','last_attempt':'2026-12-13','complete':False}
         self.assertFalse(c.due(old,dt.date(2026,12,20)))
         self.assertTrue(c.due(old,dt.date(2027,1,1)))
         self.assertTrue(c.due(old,dt.date(2027,12,1)))
-        self.assertFalse(c.due(dict(old,last_attempt='2027-12-01'),dt.date(2027,12,2)))
-        self.assertFalse(c.due(dict(old,complete=True),dt.date(2027,12,8)))
+        self.assertTrue(c.due(dict(old,complete=True),dt.date(2028,1,1)))
+        self.assertTrue(c.due({'mode':'AI','generated_on':'2026-12-13'},self.day))
+        self.assertFalse(c.due(dict(old,last_attempt='2027-01-01',refresh_status='failed'),dt.date(2027,1,2)))
+    def test_legacy_dossier_retained(self):
+        original={'start':'2026-12-01','end':'2026-12-13','mode':'AI','items':[]}
+        self.state['dossier']=original
+        with patch.dict(c.os.environ,{'GEMINI_API_KEY':''}):
+            self.assertEqual(c.refresh(self.state,self.day,Mock()),'Archive overview')
+        self.assertEqual(self.state['legacy_dossier'],original)
+        self.assertEqual(self.state['dossier']['scope'],c.SCOPE)
     def test_generation_and_preserve_on_failure(self):
         answer=[{'section':'Audit & risk','title':'Audit technology','text':'Consider the reported change in review procedures.','ids':['b'],'stage':''}]
         response={'candidates':[{'content':{'parts':[{'text':json.dumps(answer)}]}}]}
@@ -65,7 +74,7 @@ class TestCatchup(unittest.TestCase):
         call=Mock()
         with patch.dict(c.os.environ,{'GEMINI_API_KEY':''}):
             self.assertEqual(c.refresh(self.state,self.day,call),'Archive overview')
-        self.assertEqual(self.state['dossier']['archive_count'],2)
+        self.assertEqual(self.state['dossier']['archive_count'],3)
         self.assertEqual(self.state['dossier']['items'],[])
         call.assert_not_called()
 
