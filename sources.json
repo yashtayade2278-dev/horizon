@@ -76,7 +76,8 @@
     "category": "Regulatory Watch",
     "url": "https://www.rbi.org.in/Scripts/RSS.aspx?Id=1",
     "tier": "publisher",
-    "publisher": "Reserve Bank of India"
+    "publisher": "Reserve Bank of India",
+    "fallback_query": "(site:rbi.org.in OR site:website.rbi.org.in) (circular OR notification OR press release OR monetary policy OR regulation OR banking OR financial stability)"
   },
   {
     "id": "sebi-direct",
