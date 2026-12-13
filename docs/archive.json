@@ -8,26 +8,29 @@
       "published": "2026-12-12T23:08:15+05:30",
       "category": "Regulatory Watch",
       "tier": "discovery",
-      "score": 19,
+      "score": 10,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Lacks discernible content or actionable regulatory intelligence.",
-      "action": "defer until after exams",
+      "why": "",
+      "action": "",
       "analysis": "AI inference (unverified)",
       "source_id": "reg-icai",
       "review_on": "2026-12-13",
       "keyword_score": 52,
       "original_category": "Regulatory Watch",
       "classification": "Noise",
-      "evaluation_version": 2,
+      "evaluation_version": 3,
       "score_breakdown": [
-        3,
         1,
-        2,
         1,
-        2
+        1,
+        1,
+        1
       ],
-      "selection_reason": "Incomplete or generic ICAI portal link entry."
+      "selection_reason": "",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "source_safeguard": false
     },
     {
       "id": "e059416355a69f33c490",
@@ -1608,28 +1611,29 @@
       "published": "2026-12-10T05:27:09+05:30",
       "category": "AI & Automation",
       "tier": "discovery",
-      "score": 22,
+      "score": 20,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Platform-specific administrative help documentation, not substantive professional content.",
-      "action": "defer until after exams",
+      "why": "",
+      "action": "",
       "analysis": "AI inference (unverified)",
       "source_id": "ai-official",
       "review_on": "2026-12-13",
       "keyword_score": 64,
       "original_category": "AI & Automation",
       "classification": "Noise",
-      "evaluation_version": 2,
+      "evaluation_version": 3,
       "score_breakdown": [
         2,
         2,
-        3,
+        2,
         2,
         2
       ],
-      "selection_reason": "Platform help center article on accessing audit logs.",
+      "selection_reason": "",
       "source_basis": "Discovery feed",
-      "evidence_status": "Headline only"
+      "evidence_status": "Headline only",
+      "source_safeguard": false
     },
     {
       "id": "eb3cb4dcc68b1fcf71a5",
@@ -1642,15 +1646,15 @@
       "score": 20,
       "priority": "Moderate",
       "summary": "Headline only; open the source for details.",
-      "why": "Vendor marketing ranking with negligible relevance to CA curriculum.",
-      "action": "defer until after exams",
+      "why": "",
+      "action": "",
       "analysis": "AI inference (unverified)",
       "source_id": "ai-finance",
       "review_on": "2026-12-13",
       "keyword_score": 72,
       "original_category": "AI & Automation",
       "classification": "Noise",
-      "evaluation_version": 2,
+      "evaluation_version": 3,
       "score_breakdown": [
         2,
         2,
@@ -1658,7 +1662,10 @@
         2,
         2
       ],
-      "selection_reason": "Market report placement for professional services automation software."
+      "selection_reason": "",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "source_safeguard": false
     },
     {
       "id": "65309d8e91c46b296c27",
@@ -2304,7 +2311,7 @@
   "runs": [
     {
       "date": "2026-12-13",
-      "time": "2026-12-13T06:33:14.932655+05:30",
+      "time": "2026-12-13T06:47:21.524210+05:30",
       "successful": 17,
       "total": 18,
       "sources": [
@@ -2312,19 +2319,19 @@
           "id": "ai-finance",
           "ok": true,
           "tier": "discovery",
-          "eligible": 20
+          "eligible": 10
         },
         {
           "id": "ai-official",
           "ok": true,
           "tier": "discovery",
-          "eligible": 1
+          "eligible": 0
         },
         {
           "id": "reporting",
           "ok": true,
           "tier": "discovery",
-          "eligible": 21
+          "eligible": 16
         },
         {
           "id": "audit",
@@ -2336,7 +2343,7 @@
           "id": "reg-icai",
           "ok": true,
           "tier": "discovery",
-          "eligible": 16
+          "eligible": 12
         },
         {
           "id": "reg-india",
@@ -2354,7 +2361,7 @@
           "id": "technology",
           "ok": true,
           "tier": "discovery",
-          "eligible": 3
+          "eligible": 2
         },
         {
           "id": "corporate",
@@ -2378,7 +2385,7 @@
           "id": "ms-powerbi",
           "ok": true,
           "tier": "publisher",
-          "eligible": 2
+          "eligible": 1
         },
         {
           "id": "rbi-direct",
@@ -2389,7 +2396,7 @@
             "id": "rbi-direct-fallback",
             "ok": true,
             "tier": "discovery",
-            "eligible": 1
+            "eligible": 0
           }
         },
         {
@@ -2402,7 +2409,7 @@
           "id": "sec-direct",
           "ok": true,
           "tier": "publisher",
-          "eligible": 2
+          "eligible": 1
         },
         {
           "id": "fed-direct",
@@ -2427,7 +2434,7 @@
       "new": 78,
       "new_this_run": 0,
       "ai": "used",
-      "lookback_days": 7,
+      "lookback_days": 3,
       "daily_ids": [
         "504a86bb237bb082e63d",
         "08c0dced497c342f3049",
@@ -2436,15 +2443,15 @@
       ],
       "selection_version": 3,
       "evidence": {
-        "attempted": 1,
-        "article": 1,
-        "snippet": 1,
-        "headline": 30
+        "attempted": 0,
+        "article": 0,
+        "snippet": 0,
+        "headline": 3
       },
-      "candidates": 1,
-      "shortlisted": 32,
-      "ai_assessed": 32,
-      "noise": 28,
+      "candidates": 0,
+      "shortlisted": 3,
+      "ai_assessed": 3,
+      "noise": 3,
       "archive_only": 0,
       "ai_enriched_daily": 4
     }
@@ -2454,5 +2461,195 @@
       "id": "28c0862c412c27c15c84",
       "date": "2026-12-13"
     }
-  ]
+  ],
+  "reports": {
+    "weekly:2026-12-06": {
+      "key": "weekly:2026-12-06",
+      "kind": "weekly",
+      "start": "2026-12-06",
+      "end": "2026-12-12",
+      "complete": true,
+      "coverage": {
+        "days_logged": 0,
+        "days_in_period": 7,
+        "partial_days": 0,
+        "fallback_days": 0
+      },
+      "archive_count": 36,
+      "domains": {
+        "Regulatory Watch": 9,
+        "Corporate Intelligence": 1,
+        "Audit & Risk": 2,
+        "Finance & Accounting": 10,
+        "Technology & Analytics": 3,
+        "AI & Automation": 10,
+        "Economy & Markets": 1
+      },
+      "generated_on": "2026-12-13",
+      "sample_ids": [
+        "08c0dced497c342f3049",
+        "504a86bb237bb082e63d",
+        "c994b8d692fe979d1b6e",
+        "9370b10ab1010e96cf36",
+        "0fd4280965422a608b2f",
+        "4eb0714255e78c0c7f3e",
+        "eac49986e6733552cd0c",
+        "3be98410a8813a3cecff",
+        "5a2c5ac7e26f47222344",
+        "1772b7242c151cfcd652",
+        "e059416355a69f33c490",
+        "dfb9e66875ebc1ce52df",
+        "9d58a3062209c0a5359e",
+        "163726c1bfa63ef090e8",
+        "c2b5beb7105a3eaf5977",
+        "9c15f0c7fc8188e30260",
+        "5db1374ef32e25653dc5",
+        "c9a68e065c6561c163a5",
+        "54dcd68722fc59b456b7",
+        "197c8dc95c16f82caba6"
+      ],
+      "mode": "AI",
+      "insights": [
+        {
+          "kind": "Theme",
+          "title": "Regulatory Emphasis on Ultimate Accountability in Automated Systems",
+          "text": "Both banking and financial reporting regulators have stressed that automated workflows and AI tools do not diminish human responsibility. Commentary on the RBI's stance indicates that institutions can automate decisions but retain full accountability, a principle echoed by the SEC Chief Accountant regarding AI-assisted financial reports and internal controls.",
+          "ids": [
+            "9370b10ab1010e96cf36",
+            "0fd4280965422a608b2f",
+            "1772b7242c151cfcd652"
+          ]
+        },
+        {
+          "kind": "Deep dive",
+          "title": "Retirement of Standalone Power BI Copilot",
+          "text": "Microsoft announced the retirement of standalone Power BI Copilot on January 15, 2027, transitioning users to Microsoft Copilot in Power BI and Microsoft Fabric. This shift expands preview access to users without dedicated licenses via Fabric IQ, altering how analysts interact with data and build conversational dashboards.",
+          "ids": [
+            "3be98410a8813a3cecff"
+          ]
+        },
+        {
+          "kind": "Interview topic",
+          "title": "Human Accountability in AI-Driven Financial Reporting",
+          "text": "How do management and internal auditors establish appropriate internal controls over AI-assisted financial reporting to ensure corporate accountability under regulatory expectations?",
+          "ids": [
+            "0fd4280965422a608b2f",
+            "1772b7242c151cfcd652"
+          ]
+        },
+        {
+          "kind": "Watch next",
+          "title": "Migration to Microsoft Copilot in Fabric",
+          "text": "Track the January 15, 2027 transition deadline from standalone Power BI Copilot to Microsoft Copilot in Fabric, and evaluate how changes in licensing and Fabric IQ impact existing report-building workflows.",
+          "ids": [
+            "3be98410a8813a3cecff"
+          ]
+        }
+      ],
+      "status": ""
+    },
+    "monthly:2026-12": {
+      "key": "monthly:2026-12",
+      "kind": "monthly",
+      "start": "2026-12-01",
+      "end": "2026-12-13",
+      "complete": false,
+      "coverage": {
+        "days_logged": 1,
+        "days_in_period": 13,
+        "partial_days": 1,
+        "fallback_days": 1
+      },
+      "archive_count": 36,
+      "domains": {
+        "Regulatory Watch": 9,
+        "Corporate Intelligence": 1,
+        "Audit & Risk": 2,
+        "Finance & Accounting": 10,
+        "Technology & Analytics": 3,
+        "AI & Automation": 10,
+        "Economy & Markets": 1
+      },
+      "generated_on": "2026-12-13",
+      "sample_ids": [
+        "08c0dced497c342f3049",
+        "504a86bb237bb082e63d",
+        "c994b8d692fe979d1b6e",
+        "9370b10ab1010e96cf36",
+        "0fd4280965422a608b2f",
+        "4eb0714255e78c0c7f3e",
+        "eac49986e6733552cd0c",
+        "3be98410a8813a3cecff",
+        "5a2c5ac7e26f47222344",
+        "1772b7242c151cfcd652",
+        "e059416355a69f33c490",
+        "dfb9e66875ebc1ce52df",
+        "9d58a3062209c0a5359e",
+        "163726c1bfa63ef090e8",
+        "c2b5beb7105a3eaf5977",
+        "9c15f0c7fc8188e30260",
+        "5db1374ef32e25653dc5",
+        "c9a68e065c6561c163a5",
+        "54dcd68722fc59b456b7",
+        "197c8dc95c16f82caba6",
+        "2167996231fdde352ea5",
+        "73ffa2aa47bf41e0922f",
+        "2e28178146b5e689bb41",
+        "229988c70680faea3e9e",
+        "596e3b63c960b21350f4",
+        "d0e8198c247345d36cd5",
+        "4440ab904be3c0db9832",
+        "bcb68dfe386979a23482"
+      ],
+      "mode": "AI",
+      "insights": [
+        {
+          "kind": "Theme",
+          "title": "Convergence of Global Financial and Sustainability Standards",
+          "text": "Standard-setting bodies and advisory firms are actively addressing the implementation and integration of major reporting changes, including IFRS 18 for financial performance, IFRS 20 for regulatory assets and liabilities, and efforts to unify ESRS and ISSB sustainability reporting frameworks.",
+          "ids": [
+            "9d58a3062209c0a5359e",
+            "163726c1bfa63ef090e8",
+            "c2b5beb7105a3eaf5977",
+            "54dcd68722fc59b456b7"
+          ]
+        },
+        {
+          "kind": "Deep dive",
+          "title": "Agentic Tooling Integration in Analytics",
+          "text": "Power BI Desktop has introduced native discovery and launching capabilities for agentic authoring when working with Power BI Projects in VS Code. This integration streamlines local project editing workflows, bridging desktop visualization design with external code repositories.",
+          "ids": [
+            "504a86bb237bb082e63d"
+          ]
+        },
+        {
+          "kind": "Interview topic",
+          "title": "Impact of New Financial Performance Presentation Standards",
+          "text": "What are the primary operational challenges companies face when restructuring their statement of profit or loss under IFRS 18 compared to legacy presentation formats?",
+          "ids": [
+            "9d58a3062209c0a5359e",
+            "2167996231fdde352ea5",
+            "54dcd68722fc59b456b7"
+          ]
+        },
+        {
+          "kind": "Watch next",
+          "title": "SEBI Review of ESG Rating Providers",
+          "text": "Monitor the progression of SEBI's consultation paper on reviewing the regulatory framework for ESG Rating Providers to understand future compliance obligations for sustainability assurance advisory.",
+          "ids": [
+            "229988c70680faea3e9e"
+          ]
+        },
+        {
+          "kind": "Practical exploration",
+          "title": "Power BI Project (PBIP) VS Code Integration Review",
+          "text": "Spend 60 minutes exploring Power BI Desktop's new VS Code integration launcher for Power BI Projects to understand how local file structures facilitate external version control and agentic authoring workflows.",
+          "ids": [
+            "504a86bb237bb082e63d"
+          ]
+        }
+      ],
+      "status": ""
+    }
+  }
 }
