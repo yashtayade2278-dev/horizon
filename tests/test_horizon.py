@@ -171,4 +171,37 @@ class TestHorizon(unittest.TestCase):
         f.assert_not_called()
         self.assertEqual(counts['headline'],1)
         self.assertEqual(row['source_basis'],'Reported official publisher (discovery)')
+    def test_blank_optional_ai_commentary_is_accepted(self):
+        row=h.parse_feed(self.feed,self.source,self.date,7)[0]
+        response=self.ai_row(row)
+        response['why']=''
+        response.pop('action')
+        response['reason']=None
+        with patch.dict(h.os.environ,{'GEMINI_API_KEY':'test-secret'}),patch.object(h,'gemini_request',return_value=self.ai_response([response])) as request:
+            self.assertEqual(h.evaluate([row]),'used')
+        self.assertEqual(row['classification'],'Must Know')
+        self.assertEqual((row['why'],row['action'],row['selection_reason']),('','',''))
+        self.assertEqual(set(request.call_args.args[2]['generationConfig']['responseSchema']['items']['required']),{'id','category','kind','scores'})
+    def test_rbi_fallback_does_not_count_as_direct_coverage(self):
+        source={'id':'rbi-direct','category':h.CATS[4],'tier':'publisher','url':'https://www.rbi.org.in/feed','publisher':'Reserve Bank of India','fallback_query':'site:rbi.org.in circular'}
+        with patch.object(h,'http',side_effect=[b'<html>unclosed',self.feed]) as fetch:
+            rows,status=h.collect(source,self.date,7)
+        self.assertFalse(status['ok'])
+        self.assertEqual(status['error'],'Invalid RSS/XML')
+        self.assertTrue(status['fallback']['ok'])
+        self.assertEqual(status['fallback']['eligible'],len(rows))
+        self.assertEqual(fetch.call_count,2)
+        self.assertTrue(all(x['tier']=='discovery' and x['source_id']=='rbi-direct-fallback' for x in rows))
+    def test_rbi_double_failure_and_direct_success(self):
+        source=dict(self.source,id='rbi-direct',url='https://www.rbi.org.in/feed',tier='publisher',fallback_query='site:rbi.org.in circular')
+        with patch.object(h,'http',side_effect=[TimeoutError,TimeoutError]):
+            rows,status=h.collect(source,self.date,7)
+        self.assertEqual(rows,[])
+        self.assertFalse(status['ok'])
+        self.assertFalse(status['fallback']['ok'])
+        with patch.object(h,'http',return_value=self.feed) as fetch:
+            rows,status=h.collect(source,self.date,7)
+        self.assertTrue(status['ok'])
+        self.assertNotIn('fallback',status)
+        self.assertEqual(fetch.call_count,1)
 if __name__=='__main__': unittest.main()
