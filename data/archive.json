@@ -120,7 +120,9 @@
         3,
         3
       ],
-      "selection_reason": "FAQs regarding income tax filing forms on the tax department portal."
+      "selection_reason": "FAQs regarding income tax filing forms on the tax department portal.",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only"
     },
     {
       "id": "eac49986e6733552cd0c",
@@ -213,7 +215,9 @@
         3,
         3
       ],
-      "selection_reason": "High-level thought leadership piece on agentic AI control without specific practical implementation details."
+      "selection_reason": "High-level thought leadership piece on agentic AI control without specific practical implementation details.",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only"
     },
     {
       "id": "9d58a3062209c0a5359e",
@@ -274,7 +278,9 @@
         3,
         3
       ],
-      "selection_reason": "General announcement or article on future-ready audit profession by ICAI without new standard text."
+      "selection_reason": "General announcement or article on future-ready audit profession by ICAI without new standard text.",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only"
     },
     {
       "id": "9c15f0c7fc8188e30260",
@@ -400,7 +406,9 @@
         3,
         3
       ],
-      "selection_reason": "General article outlining capabilities and limitations of AI in accounting."
+      "selection_reason": "General article outlining capabilities and limitations of AI in accounting.",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only"
     },
     {
       "id": "cd61785ae22ae2584b83",
@@ -429,7 +437,9 @@
         2,
         3
       ],
-      "selection_reason": "Tech news piece on SMB ledger AI agents."
+      "selection_reason": "Tech news piece on SMB ledger AI agents.",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only"
     },
     {
       "id": "28ea99e8d4cd123ab6b1",
@@ -458,7 +468,9 @@
         4,
         4
       ],
-      "selection_reason": "High-level commentary on AI governance and future security challenges."
+      "selection_reason": "High-level commentary on AI governance and future security challenges.",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only"
     },
     {
       "id": "9037a9fe80a2441539ac",
@@ -487,7 +499,9 @@
         1,
         2
       ],
-      "selection_reason": "Local regional ICAI branch seminar announcement."
+      "selection_reason": "Local regional ICAI branch seminar announcement.",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only"
     },
     {
       "id": "579d715d2c6953d7e6b6",
@@ -516,7 +530,9 @@
         2,
         3
       ],
-      "selection_reason": "Professional body summit announcement focusing on digital skills."
+      "selection_reason": "Professional body summit announcement focusing on digital skills.",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only"
     },
     {
       "id": "7a68a9b9c0d9e89305bd",
@@ -545,7 +561,9 @@
         2,
         2
       ],
-      "selection_reason": "Executive leadership appointment announcement at a public sector enterprise."
+      "selection_reason": "Executive leadership appointment announcement at a public sector enterprise.",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only"
     },
     {
       "id": "3750be7b06e8d903a18b",
@@ -670,7 +688,9 @@
         5,
         5
       ],
-      "selection_reason": "Corporate acquisition announcement in the AI-led finance automation sector."
+      "selection_reason": "Corporate acquisition announcement in the AI-led finance automation sector.",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only"
     },
     {
       "id": "79f77083f7051f8f6aff",
@@ -795,7 +815,9 @@
         3,
         4
       ],
-      "selection_reason": "Third-party product release for financial data processing via MCPs."
+      "selection_reason": "Third-party product release for financial data processing via MCPs.",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only"
     },
     {
       "id": "504a86bb237bb082e63d",
@@ -921,7 +943,9 @@
         3,
         4
       ],
-      "selection_reason": "Vendor product launch announcement for automated financial operations via LLMs."
+      "selection_reason": "Vendor product launch announcement for automated financial operations via LLMs.",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only"
     },
     {
       "id": "1772b7242c151cfcd652",
@@ -1111,7 +1135,9 @@
         4,
         5
       ],
-      "selection_reason": "Discussion on enterprise AI governance frameworks and unit economics."
+      "selection_reason": "Discussion on enterprise AI governance frameworks and unit economics.",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only"
     },
     {
       "id": "d8e90d4654ad7c4c87e3",
@@ -1364,7 +1390,9 @@
         3,
         3
       ],
-      "selection_reason": "General ICAI feature article on the global role of Indian accountants."
+      "selection_reason": "General ICAI feature article on the global role of Indian accountants.",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only"
     },
     {
       "id": "b9b25077973a952034ed",
@@ -1413,7 +1441,9 @@
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
       "source_id": "reg-india",
-      "review_on": "2026-12-13"
+      "review_on": "2026-12-13",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only"
     },
     {
       "id": "1a82df08d6b36067de6c",
@@ -1462,7 +1492,9 @@
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
       "source_id": "audit",
-      "review_on": "2026-12-13"
+      "review_on": "2026-12-13",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only"
     },
     {
       "id": "54dcd68722fc59b456b7",
@@ -1523,7 +1555,9 @@
         5,
         5
       ],
-      "selection_reason": "Deployment of AI audit agents by accounting firms overseas."
+      "selection_reason": "Deployment of AI audit agents by accounting firms overseas.",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only"
     },
     {
       "id": "58e9123abaa461ebc9df",
@@ -1552,7 +1586,9 @@
         2,
         2
       ],
-      "selection_reason": "Platform help center article on accessing audit logs."
+      "selection_reason": "Platform help center article on accessing audit logs.",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only"
     },
     {
       "id": "eb3cb4dcc68b1fcf71a5",
@@ -1610,7 +1646,9 @@
         2,
         3
       ],
-      "selection_reason": "Generic commentary on enterprise automation and autonomous workflows."
+      "selection_reason": "Generic commentary on enterprise automation and autonomous workflows.",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only"
     },
     {
       "id": "614d86b3ecc8485a83c6",
@@ -1643,6 +1681,44 @@
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
       "source_id": "ai-finance"
+    },
+    {
+      "id": "d5d75bb596ed7d33918f",
+      "title": "Corporate reporting: Leadership must own the numbers",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjk4QUpCczhtc2lRc3BNeENxUHFKQTlKZkhfMWNZaF8xWHR4aUNFa016b0hPUE1GV09qa3Z5SzJhRUlYZTRYUHVyWkxaNnROaldaUFJJQ3F3U1pmNzduYW4xb2hNcy1ObUREaWRHc0pRcWkya3dPaVppUlNQN0MyeVY3ZlpQV2xFSUY2UC1xYVpLRDNTRVZ3VmozTy1XNTlFWl83cUxtaXlac1ZHVzRz?oc=5",
+      "publisher": "Deloitte",
+      "published": "2026-12-09T13:30:00+05:30",
+      "category": "Finance & Accounting",
+      "tier": "discovery",
+      "score": 52,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "Consider implications for financial reporting, finance operations and professional judgement.",
+      "action": "Verify original publication if material; otherwise awareness only.",
+      "analysis": "heuristic",
+      "source_id": "reporting",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "archived_on": "2026-12-13"
+    },
+    {
+      "id": "0efe42893c795e3b704a",
+      "title": "European banks can transform their FINREP reporting through data automation",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV2M5UVRWTUtTM2gzekZ5Qzg2a3VwcGFHckVqOVdQWHJ2bWthYjE0THN5YXpFSzlxZVJPMlRZSTc0UGhGUFVZRDhLdFpGdmlULTlQY0tjckZnV2JJemNhUGxCajUzVEpJRDRqRENkUzdmNzNIVzlZMGM4cTBnSEVoTWRrc3BjS1R3YUNaaGhnaEJVdnZnWk1oV01NdkwzdEd3dWl2SDMwcXFnQ3pkd1I1MW1QVdIBuAFBVV95cUxPMlUyckdqd0kyYUdKWF9MaXI3cDMxU1E3ZHBnQ3pnY29ESXlpVmNJMmtaQ0ZReHRGYVctcUZYWlVlb0pQRTJudWxZQjVHLThqdmpWcGk5anBBeU9zbFY3WjVtNmN3RThBeUNvZzRYbm84RjVuSFJPMk9nd1BTNkFjNUhuZlNtTnNPckJ6Mk5CUnZtbVpIWEQtZHBCc01VbHNjQ2FqeFdUSDRRdGltUnJpcDF3eDFhSzVB?oc=5",
+      "publisher": "Consultancy.eu",
+      "published": "2026-12-09T09:39:48+05:30",
+      "category": "Finance & Accounting",
+      "tier": "discovery",
+      "score": 60,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "Consider implications for financial reporting, finance operations and professional judgement.",
+      "action": "Verify original publication if material; otherwise awareness only.",
+      "analysis": "heuristic",
+      "source_id": "reporting",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "archived_on": "2026-12-13"
     },
     {
       "id": "47c87458f3794007e0f4",
@@ -1693,6 +1769,63 @@
       "source_id": "technology"
     },
     {
+      "id": "c782c6c18fcec9c7b783",
+      "title": "SPYR’s Ledjr AI Secures Hotel Finance Automation Contract With Crowne Plaza Toronto and Completes Initial Integration",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVFBUampiUUlHYktFS0dyWHZIOHkyODJaYnBTcFJoUFJ3OC1reXJ0bHduQ01IekhzZk1EMWJZclFDcGE5OXB5c0FGVjhJb0NPeGswN0NFcTdmMzVHbTNDVlBQZVdWRDM5QnNTUzJwT282VFdCVV9lTWdINjJuUTFBd2JIRHNsQ2JMU3pDMFdfdFlCLV9IR2c?oc=5",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-08T21:21:48+05:30",
+      "category": "AI & Automation",
+      "tier": "discovery",
+      "score": 60,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "Consider how the capability could change finance workflows, controls or the need for professional review.",
+      "action": "Verify original publication if material; otherwise awareness only.",
+      "analysis": "heuristic",
+      "source_id": "ai-finance",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "archived_on": "2026-12-13"
+    },
+    {
+      "id": "c9a68e065c6561c163a5",
+      "title": "GST Amendments – Proposed through The Finance Bill, 2026",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQlNlX19STjg4UFJfZmV2UXhZclpnb0pSRnRrc1d1ZUlIRF9OXzNhREZLME5ld1pDaEVMdzdmeGJmUkp4LW5Mai1hX1JIUFdaNWdhanZfOXY4V0ZwQzYwN0dUR2ZvbERNUVZQTzRxbmZRRV94OE5iTWVBYTQtc2RwMWZhMEFQWDI1eWZ4Q0U1MHk4M0djU3FNdVdFVHQ?oc=5",
+      "publisher": "ICAI",
+      "published": "2026-12-08T21:19:16+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 52,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "Check the original notice, legal status, effective date and separately any ICAI examination applicability.",
+      "action": "Verify original publication if material; otherwise awareness only.",
+      "analysis": "heuristic",
+      "source_id": "reg-icai",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "archived_on": "2026-12-13"
+    },
+    {
+      "id": "08c0dced497c342f3049",
+      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+      "publisher": "SEC",
+      "published": "2026-12-08T19:36:33+05:30",
+      "category": "Regulatory Watch",
+      "tier": "publisher",
+      "score": 64,
+      "priority": "Moderate",
+      "summary": "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non…",
+      "why": "Check the original notice, legal status, effective date and separately any ICAI examination applicability.",
+      "action": "Verify original publication if material; otherwise awareness only.",
+      "analysis": "heuristic",
+      "source_id": "sec-direct",
+      "source_basis": "Direct publisher",
+      "evidence_status": "Publisher page excerpt",
+      "archived_on": "2026-12-13"
+    },
+    {
       "id": "52b41dff491fc8f267f7",
       "title": "Preparing for year-end audit",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSmVBb2E2STFzUlp5ZUN5RE9OU3BvX01abzc5YmVSX0JTaThYeldzR0ZWOGY4X2wzWTk5MmVRbmZyaTFLNWlnSXRjODRUd3NMNVNrdnFUTmtwbWdneHBhRWlmOW1qSjZxN1hxdnNISHRqcmh5RFFzcWZMSUoxRVJKdg?oc=5",
@@ -1709,6 +1842,44 @@
       "source_id": "reporting"
     },
     {
+      "id": "fa37217114bf0ff4be34",
+      "title": "Forthcoming batches of the Certificate Course on Concurrent Audit of Banks",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE16djZBRnlOblhxNUtadVVUT05oQjdIN1FUSVFMM0l0ZEVwQjZSaVJuRFBsUHA2aGQ4NjJQcFlReS11VGcw?oc=5",
+      "publisher": "ICAI",
+      "published": "2026-12-08T13:30:00+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 64,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "Check the original notice, legal status, effective date and separately any ICAI examination applicability.",
+      "action": "Verify original publication if material; otherwise awareness only.",
+      "analysis": "heuristic",
+      "source_id": "reg-icai",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "archived_on": "2026-12-13"
+    },
+    {
+      "id": "0e85905c249b46906a78",
+      "title": "10 most powerful ERP vendors today",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95YUxBa0QzOWZSNEVCUUFMSUpCMmFMX1Z6RGREWG1PVmVLVHRhYXZEUW0tQkxUX09HYS02VWtRWXNlekNhSFRZYmNhR0FUaTl3cmlUME9FdEtQLUR4V2N1ZWR5b1JwcHpDT3czTk1qbHNDa3kyTHlyZkNkbnN0RnM?oc=5",
+      "publisher": "CIO",
+      "published": "2026-12-08T13:30:00+05:30",
+      "category": "Technology & Analytics",
+      "tier": "discovery",
+      "score": 52,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "Assess whether the technology could improve finance analysis, reporting or controlled automation.",
+      "action": "Verify original publication if material; otherwise awareness only.",
+      "analysis": "heuristic",
+      "source_id": "technology",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "archived_on": "2026-12-13"
+    },
+    {
       "id": "bcb68dfe386979a23482",
       "title": "Navigating the World of Forensic Accounting: A Practical Guide to Detecting and Preventing Fraud",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTl9PYjRxQkFWc190Mm96N0dLNlNrc1JLaHlqT0Q5dlhreXNmRlB3V21keWtaZ1dBdzA5cTZBOU5SUHBnVU5Iejk5dFFTdGtTQmgwYmI0ZHk4eVZnaUVqWklUdHVoaTE3dnBPUXlxN3g5OF9kT2NJS0tyUU1wZHF3VzZiNUlzMUV5NEp3WE5jWndZUDU5emwwdDg5Q2xhRzBnRnVfbVhwekxrSUZLam9ZZjJBYklWVm5VSDVmU0xNcE9xUDdNZmd5Y3Y3SnphLXJaeDhLMg?oc=5",
@@ -1723,6 +1894,25 @@
       "action": "Review foundational fraud detection techniques outlined in ICAI guidance materials for audit exams.",
       "analysis": "AI inference (unverified)",
       "source_id": "reg-icai"
+    },
+    {
+      "id": "130b31be62dc0f7b9348",
+      "title": "Alibaba and Digits Expand AI Competition in Accounting",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hR3JUNGVYZldWQlVqVS0wTFNLaW11akQ1R3NxRmJmNjY4Z0FaMTB4VVdmUVZTZXlKczZILU9QTk9XNERFUlJUQko2UU4wUnJIVG1OOEJBNXNoZExVWEpJVTk2WThXaFE?oc=5",
+      "publisher": "Demokratis.co.id",
+      "published": "2026-12-08T04:03:00+05:30",
+      "category": "AI & Automation",
+      "tier": "discovery",
+      "score": 52,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "Consider how the capability could change finance workflows, controls or the need for professional review.",
+      "action": "Verify original publication if material; otherwise awareness only.",
+      "analysis": "heuristic",
+      "source_id": "ai-finance",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "archived_on": "2026-12-13"
     },
     {
       "id": "722eb81f3d556409ea3a",
@@ -1757,6 +1947,25 @@
       "source_id": "ai-finance"
     },
     {
+      "id": "2167996231fdde352ea5",
+      "title": "IFRS 18 and the new statement of profit or loss: implications for companies applying IFRS",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVldTTVI1SC11dmU3U3Vhb21tTEMydzczemoyd3A4OWcwWUdMU19lVVdSWTB3LVdsUEEyVjdoeDNxLU1RbGVfcVc0TjFSSzlMWTNfRThzRFRVd1BULVFseVhZSlhVbmpzSXh4NTlfNmItRFRKMXg4bnpLakZHaFkwM29xR01aX0I0Q0tXZWZxSFpJWl9sWDR3UThlRUpwaGM?oc=5",
+      "publisher": "Grant Thornton Greece",
+      "published": "2026-12-08T03:30:00+05:30",
+      "category": "Finance & Accounting",
+      "tier": "discovery",
+      "score": 52,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "Consider implications for financial reporting, finance operations and professional judgement.",
+      "action": "Verify original publication if material; otherwise awareness only.",
+      "analysis": "heuristic",
+      "source_id": "reporting",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "archived_on": "2026-12-13"
+    },
+    {
       "id": "aade41687254bdb37a70",
       "title": "Digits Launches AI Accounting Agents as Alibaba Challenges Claude",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95d1J5a1JoakU5TzV2eXRFX2JwMTBWREJxRjVZcFRYUlJ6MVRBaVpoZzhGNnVRdU9Ldl9kNzVkbUhrXzVFY2RadzhGcENlQlgtSkFRTmVicDlCTldrdmJKaUVWbVRMcG5IVDZIcg?oc=5",
@@ -1771,6 +1980,25 @@
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
       "source_id": "ai-finance"
+    },
+    {
+      "id": "3be98410a8813a3cecff",
+      "title": "Retiring standalone Power BI Copilot in favor of Microsoft Copilot (Preview)",
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Retiring-standalone-Power-BI-Copilot-in-favor-of-Microsoft/ba-p/5454486",
+      "publisher": "ms-powerbi",
+      "published": "2026-12-07T22:30:00+05:30",
+      "category": "Technology & Analytics",
+      "tier": "publisher",
+      "score": 64,
+      "priority": "Moderate",
+      "summary": "We're retiring standalone Power BI Copilot on January 15 , 2027 , in favor of Microsoft Copilot in Power BI and Microsoft Fabric (preview) . We're expanding the preview to people without a Copilot Premium license so they can use Fabric IQ in the Power BI service to find reports and ask questions about their data. For more on why we're moving to Microsoft Copilot, read The future of conversational analytics in Fabric blog post. We plan to end supp",
+      "why": "Assess whether the technology could improve finance analysis, reporting or controlled automation.",
+      "action": "Verify original publication if material; otherwise awareness only.",
+      "analysis": "heuristic",
+      "source_id": "ms-powerbi",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Publisher RSS excerpt",
+      "archived_on": "2026-12-13"
     },
     {
       "id": "d0e8198c247345d36cd5",
@@ -1789,6 +2017,25 @@
       "source_id": "ai-finance"
     },
     {
+      "id": "0efd0f4aa8e75ce10d3a",
+      "title": "Boosting audit quality: a practical approach to journal entry testing",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ19vNFY2eVVOSWY3emxBb3BhaXhqRzNEbTEzbVdMT0tGSEllX3h2NlpGc2tJSlFYLTJNZWt4eEw3M3B6NUp1YmFXZGFVa2t4Uk4waUdjMnlEWWh6a0NxUG5Ja3hNbW4yZGM5SjJsdkVHT1dBVWtYWTBCcEFCWHJPY2I2bWw4VV82T0ljbkx3cDY4QzJndnBDMzM3X2FpaXZlZF9GYTlGckNGZUdtUG0wVzJmVGVBeElPcXZN?oc=5",
+      "publisher": "ICAI",
+      "published": "2026-12-07T20:05:08+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 64,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "Check the original notice, legal status, effective date and separately any ICAI examination applicability.",
+      "action": "Verify original publication if material; otherwise awareness only.",
+      "analysis": "heuristic",
+      "source_id": "reg-icai",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "archived_on": "2026-12-13"
+    },
+    {
       "id": "5aa819501e940c0f292b",
       "title": "When Automation Creates Financial Reporting Errors: What CFOs Need to Know | by Tim Overstreet | Dec, 2026",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSnZqU1Fld3Y1QVJmM3VxZ2NQWWFnWFBHRW9UQXJ4MkxkZkFvTjZUN21jQkxIcjBfVzV0ZTBrOG9NUnhsRUtEY1NzdHc0SDBEYW9HUWRwVmdCLU5PMVppaEpHbEFJaWxCWFl5bXR2TXlQZ2x4Vy1JVG5PRnVMS0NHN0ZITHlPZmhURWxSd0RkYXlmamMwdUx3eFR4X0dLdHY3bFphYXhYeTdyWW82akRWeURQSmlkOTVBMWd2QVBBZkotQQ?oc=5",
@@ -1803,12 +2050,50 @@
       "action": "Verify original publication if material; otherwise awareness only.",
       "analysis": "heuristic",
       "source_id": "ai-finance"
+    },
+    {
+      "id": "9acbc9009e103c1954ab",
+      "title": "The 2028 Sustainability Deadline Is a Board Agenda, Not a Reporting-Team Project",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQemxYdFVCcHhoZ2tZdllKdmdhR1FGUVlMUzRaWkR5WUVrNzFoeTExMmx0bUdyYVNKd3BiV25vU3Nzb2tTWWYtaWg3UF9KRkd6S0VaX2VtbkQxbG1wLW1WTkRfVHAwY1UzZUFjdWFidFo3cWhuYWdmRWs0WE9qWjJhNFhaLV9YMzBXX0IyTnpnUUpaUVRWU1UyYXJVWUpnZUFWM3FSVGVmcTJfR3pWb2RFYUhUblhBdDdyTmlB?oc=5",
+      "publisher": "THISDAYLIVE",
+      "published": "2026-12-07T08:22:39+05:30",
+      "category": "Finance & Accounting",
+      "tier": "discovery",
+      "score": 52,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "Consider implications for financial reporting, finance operations and professional judgement.",
+      "action": "Verify original publication if material; otherwise awareness only.",
+      "analysis": "heuristic",
+      "source_id": "reporting",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "archived_on": "2026-12-13"
+    },
+    {
+      "id": "4e2b647cb79a9243ae07",
+      "title": "Expanding Horizons: The Chartered Accountant’s Journey toward a Ph.D.",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONGpadjRoTnoyRDg1MjNremp6SmYyREJkd1hNTGJhNi1CV3RodWVHMmpaM3FyeldDRnBrYnV2V1lyMGstRkl1NnR5Ulk2NFRGenJuQk9QOFRmR1l0TTFzTHlZT3ZhQXpTNm53MlRrYjR0aXgxYXF4YzBfMExRcHRydkZHVDFKUUMzTFhmTGdHYWJicXYzTW94ZlJJYkE4SkNYcnFmU0NxOTgteUdpMmkxeF9zTFpuODlPdjQ1aTdSbldPUFFUQTNlaVZ3UHI5RzZzQ0htTUpfTTJGTXlMVnc?oc=5",
+      "publisher": "ICAI",
+      "published": "2026-12-06T19:14:48+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 52,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "Check the original notice, legal status, effective date and separately any ICAI examination applicability.",
+      "action": "Verify original publication if material; otherwise awareness only.",
+      "analysis": "heuristic",
+      "source_id": "reg-icai",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "archived_on": "2026-12-13"
     }
   ],
   "runs": [
     {
       "date": "2026-12-13",
-      "time": "2026-12-13T05:14:32.086922+05:30",
+      "time": "2026-12-13T05:48:58.828398+05:30",
       "successful": 17,
       "total": 18,
       "sources": [
@@ -1816,7 +2101,7 @@
           "id": "ai-finance",
           "ok": true,
           "tier": "discovery",
-          "eligible": 10
+          "eligible": 19
         },
         {
           "id": "ai-official",
@@ -1828,7 +2113,7 @@
           "id": "reporting",
           "ok": true,
           "tier": "discovery",
-          "eligible": 16
+          "eligible": 21
         },
         {
           "id": "audit",
@@ -1840,7 +2125,7 @@
           "id": "reg-icai",
           "ok": true,
           "tier": "discovery",
-          "eligible": 10
+          "eligible": 16
         },
         {
           "id": "reg-india",
@@ -1858,7 +2143,7 @@
           "id": "technology",
           "ok": true,
           "tier": "discovery",
-          "eligible": 2
+          "eligible": 3
         },
         {
           "id": "corporate",
@@ -1882,7 +2167,7 @@
           "id": "ms-powerbi",
           "ok": true,
           "tier": "publisher",
-          "eligible": 1
+          "eligible": 2
         },
         {
           "id": "rbi-direct",
@@ -1900,7 +2185,7 @@
           "id": "sec-direct",
           "ok": true,
           "tier": "publisher",
-          "eligible": 1
+          "eligible": 2
         },
         {
           "id": "fed-direct",
@@ -1921,26 +2206,26 @@
           "eligible": 0
         }
       ],
-      "new": 65,
-      "new_this_run": 2,
-      "ai": "used",
-      "lookback_days": 3,
+      "new": 78,
+      "new_this_run": 13,
+      "ai": "fallback: missing or empty AI why",
+      "lookback_days": 7,
       "daily_ids": [
         "504a86bb237bb082e63d",
         "c994b8d692fe979d1b6e"
       ],
       "selection_version": 3,
       "evidence": {
-        "attempted": 2,
+        "attempted": 1,
         "article": 1,
-        "snippet": 2,
-        "headline": 29
+        "snippet": 1,
+        "headline": 30
       },
-      "candidates": 2,
+      "candidates": 13,
       "shortlisted": 32,
-      "ai_assessed": 32,
-      "noise": 12,
-      "archive_only": 1,
+      "ai_assessed": 0,
+      "noise": 0,
+      "archive_only": 0,
       "ai_enriched_daily": 2
     }
   ],
