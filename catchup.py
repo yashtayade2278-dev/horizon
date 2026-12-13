@@ -46,13 +46,17 @@ def due(old,today):
     if not old:return True
     final=today>END
     if final and old.get('complete') and old.get('mode')=='AI':return False
-    if final and not old.get('complete'):return True
+    if final and not old.get('complete'):
+        last=old.get('last_attempt') or old.get('generated_on','')
+        if last<=END.isoformat():return True
+        try:return (today-dt.date.fromisoformat(last)).days>=7
+        except ValueError:return True
     last=old.get('last_attempt') or old.get('generated_on')
     if not last:return True
     try:elapsed=(today-dt.date.fromisoformat(last)).days
     except ValueError:return True
     if elapsed<=0:return False
-    if old.get('mode')!='AI' or (final and not old.get('complete')):return elapsed>=7
+    if old.get('mode')!='AI' or old.get('refresh_status'):return elapsed>=7
     # Refresh monthly, not on every daily collection.
     return old.get('generated_on','')[:7]!=today.isoformat()[:7]
 
