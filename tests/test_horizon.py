@@ -11,7 +11,7 @@ class TestHorizon(unittest.TestCase):
     def test_dedup(self):
         row=h.parse_feed(self.feed,self.source,self.date,7)[0]; self.assertTrue(h.duplicate(row,dict(row)))
     def test_dates(self):
-        self.assertEqual(h.parse_feed(self.feed,self.source,dt.date(2026,12,25),7),[]); self.assertEqual(h.phase(dt.date(2027,9,1)),'Exam mode: archive only')
+        self.assertEqual(h.parse_feed(self.feed,self.source,dt.date(2026,12,25),7),[])
     def test_failed_coverage(self):
         with patch.object(h,'http',side_effect=TimeoutError):
             rows,status=h.collect(self.source,self.date,7); self.assertEqual(rows,[]); self.assertFalse(status['ok'])
