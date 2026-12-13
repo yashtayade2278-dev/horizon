@@ -2093,7 +2093,7 @@
   "runs": [
     {
       "date": "2026-12-13",
-      "time": "2026-12-13T05:48:58.828398+05:30",
+      "time": "2026-12-13T06:22:58.170769+05:30",
       "successful": 17,
       "total": 18,
       "sources": [
@@ -2131,7 +2131,7 @@
           "id": "reg-india",
           "ok": true,
           "tier": "discovery",
-          "eligible": 3
+          "eligible": 4
         },
         {
           "id": "reg-global",
@@ -2207,7 +2207,7 @@
         }
       ],
       "new": 78,
-      "new_this_run": 13,
+      "new_this_run": 0,
       "ai": "fallback: missing or empty AI why",
       "lookback_days": 7,
       "daily_ids": [
@@ -2221,7 +2221,7 @@
         "snippet": 1,
         "headline": 30
       },
-      "candidates": 13,
+      "candidates": 0,
       "shortlisted": 32,
       "ai_assessed": 0,
       "noise": 0,
