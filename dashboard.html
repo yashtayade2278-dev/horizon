@@ -4,7 +4,7 @@
 .synthesis-meta{margin:14px 0}.synthesis-section{margin:20px 0 12px}.synthesis-section>h3{margin:0 0 8px}.synthesis-item{padding:13px 16px}.synthesis-item h3{font-size:17px;margin:0}.synthesis-item p{margin-top:7px}
 .timeline-row{margin:8px 0;padding:12px 15px}.timeline-row summary{cursor:pointer}.timeline-row button{margin-top:8px}
 @media(max-width:540px){#download-dossier{font-size:13px;padding:7px 9px}}
-</style></head><body><header><div class="inner"><div class="brand"><div class="orb" aria-hidden="true"></div><div><h1>HORIZON</h1><p>Stay ahead without falling behind.</p></div></div><small id="phase"></small></div></header><main><div class="stats"><div class="stat"><strong id="total">0</strong><span>Archive entries</span></div><div class="stat"><strong id="fresh">0</strong><span>Latest briefing</span></div><div class="stat"><strong id="coverage">—</strong><span>Feed coverage</span></div></div><details class="panel coverage"><summary id="status">Collection status</summary><div id="statusDetail"></div></details><nav aria-label="Dashboard views" id="nav"></nav><section id="content"></section><footer>Horizon v1.4 • AI insights are interpretive; confirm material claims at the source. <a href="archive.json" download>Export archive JSON</a>.</footer></main><script type="application/json" id="data">__HORIZON_DATA__</script><script>
+</style></head><body><header><div class="inner"><div class="brand"><div class="orb" aria-hidden="true"></div><div><h1>HORIZON</h1><p>Stay ahead without falling behind.</p></div></div><small id="phase"></small></div></header><main><div class="stats"><div class="stat"><strong id="total">0</strong><span>Archive entries</span></div><div class="stat"><strong id="fresh">0</strong><span>Latest briefing</span></div><div class="stat"><strong id="coverage">—</strong><span>Feed coverage</span></div></div><details class="panel coverage"><summary id="status">Collection status</summary><div id="statusDetail"></div></details><nav aria-label="Dashboard views" id="nav"></nav><section id="content"></section><footer>Horizon v2.0 • AI insights are interpretive; confirm material claims at the source. <a href="archive.json" download>Export archive JSON</a>.</footer></main><script type="application/json" id="data">__HORIZON_DATA__</script><script>
 'use strict';const D=JSON.parse(document.querySelector('#data').textContent),ALL=D.entries,E=ALL.filter(x=>x.classification!=='Noise'),R=D.runs,L=R.at(-1),$=s=>document.querySelector(s),C=$('#content');const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const safe=u=>/^https?:\/\//i.test(u)?esc(u):'#';let view='Today',search='',category='',priority='',month='',reportKey='';const tabs=['Today','Weekly','Monthly','Archive','Career radar','Catch-Up','Saved'];let saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('horizon-saved')||'[]'))}catch{};function mark(id){saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('horizon-saved',JSON.stringify([...saved]))}catch{};render()}
 const selected=()=>E.filter(x=>L?.daily_ids?.includes(x.id));function sorted(a){return [...a].sort((a,b)=>b.score-a.score||b.published.localeCompare(a.published))}function best(a,n=5){const out=[],seen=new Set(),ordered=sorted(a);for(const x of ordered)if(!seen.has(x.category)&&out.length<n){out.push(x);seen.add(x.category)}for(const x of ordered)if(out.length<n&&!out.includes(x))out.push(x);return out}
 function normalized(t){return String(t??'').normalize('NFKC').toLowerCase().replace(/[\p{P}\p{S}]+/gu,' ').replace(/\s+/g,' ').trim()}
@@ -37,7 +37,7 @@ function usefulAction(x,shown){
   return t.replace(/\s*(?:[.;]\s*)(?:defer learning (?:until|for) (?:after exams|post qualification upskilling)|defer until after exams|awareness only|verify primary source)\.?$/i,'').trim();
 }
 function articleDetails(x,shown){
-  const labels=['CA career relevance','Long-term significance','Practical applicability','Industry impact','Novelty / urgency'],weights=[30,25,20,15,10],scores=x.score_breakdown||[];
+  const labels=['Professional relevance','Long-term significance','Practical applicability','Industry impact','Novelty / urgency'],weights=[30,25,20,15,10],scores=x.score_breakdown||[];
   const reason=distinctText(x.selection_reason,shown);
   const rawSource=x.source_basis|| (x.tier==='publisher'?'Publisher feed':'Discovery feed');
   const evidence=x.evidence_status||(String(x.summary||'').startsWith('Headline only')?'Headline only':'RSS metadata');
@@ -91,39 +91,61 @@ function reportView(kind){
 }
 
 
+// Personal catch-up dates are browser-local and never sent to the collector.
+let personalRange={start:'',end:''};
+try{const p=JSON.parse(localStorage.getItem('horizon-personal-range')||'{}');if(p&&typeof p.start==='string'&&typeof p.end==='string')personalRange=p}catch{}
+let usePersonalRange=false;
 const dossierSections=['Major developments','AI & technology','Regulation & reporting','Audit & risk','Career & skills','Interview preparation','Learning roadmap'];
 const dossierStages=['Days 1–7','Days 8–14','Days 15–21','Days 22–30'];
 function dossierItems(d,section){
  const a=(d.items||[]).filter(i=>i.section===section);
  return section==='Learning roadmap'?a.sort((a,b)=>dossierStages.indexOf(a.stage)-dossierStages.indexOf(b.stage)):a;
 }
+function validRange(p){
+ return /^\d{4}-\d{2}-\d{2}$/.test(p.start)&&/^\d{4}-\d{2}-\d{2}$/.test(p.end)&&p.start<=p.end;
+}
+function currentDossier(){
+ if(!usePersonalRange||!validRange(personalRange))return D.dossier?.scope==='rolling-365'?D.dossier:{};
+ const end=personalRange.end<day?personalRange.end:day,start=personalRange.start;
+ const rows=E.filter(x=>start<=end&&x.published.slice(0,10)>=start&&x.published.slice(0,10)<=end);
+ const months=[...new Set(rows.map(x=>x.published.slice(0,7)))].sort();
+ const timeline=months.map(m=>{const a=rows.filter(x=>x.published.startsWith(m));return {month:m,count:a.length,priority_count:a.filter(x=>x.classification==='Must Know').length,ids:best(a,4).map(x=>x.id)}});
+ const records=R.filter(x=>x.date>=start&&x.date<=end);
+ const days=Math.max(0,Math.round((Date.parse(end+'T00:00:00Z')-Date.parse(start+'T00:00:00Z'))/86400000)+1);
+ return {start,end,complete:false,scope:'personal-range',mode:'Personal archive overview',generated_on:day,archive_count:rows.length,
+  coverage:{days_logged:new Set(records.map(x=>x.date)).size,days_in_period:days,partial_days:records.filter(x=>x.successful<x.total).length},
+  timeline,sample_ids:best(rows,48).map(x=>x.id),items:[]};
+}
+function rangeControls(){
+ return '<details class="panel synthesis-meta" '+(usePersonalRange?'open':'')+'><summary>Personal catch-up dates (optional)</summary><p class="muted">Choose any study break or time away. Dates stay on this device; no personalised AI requests are made.</p><div class="filters"><label>From <input id="range-start" type="date" value="'+esc(personalRange.start)+'"></label><label>To <input id="range-end" type="date" value="'+esc(personalRange.end)+'"></label></div><div class="row"><button id="apply-range">View my period</button><button id="reset-range">Shared report</button></div><p class="muted" id="range-error"></p></details>';
+}
 function catchupView(){
- const d=D.dossier||{};
- if(!d.start)return '<h2>Professional catch-up</h2><p class="muted">The cumulative dossier will appear once generated.</p>';
+ const d=currentDossier();
+ if(!d.start)return '<h2>Professional catch-up</h2>'+rangeControls()+'<p class="muted">The shared rolling report will appear once generated.</p>';
  const cv=d.coverage||{},items=d.items||[],timeline=d.timeline||[];
  const body=dossierSections.map(section=>{
    const rows=dossierItems(d,section);
    return rows.length?'<section class="synthesis-section"><h3>'+esc(section)+'</h3>'+
-     (section==='Learning roadmap'?'<p class="muted">Optional. Begin only after confirming your exams are over.</p>':'')+
+     (section==='Learning roadmap'?'<p class="muted">Optional. Adapt the roadmap to your available time.</p>':'')+
      rows.map(i=>'<article class="synthesis-item">'+(i.stage?'<div class="tag">'+esc(i.stage)+'</div>':'')+'<h3>'+esc(i.title)+'</h3><p>'+esc(i.text)+'</p>'+reportLinks(i.ids)+'</article>').join('')+'</section>':'';
  }).join('');
  const history=timeline.length?'<section class="synthesis-section"><h3>Month-by-month timeline</h3>'+timeline.map(m=>'<details class="panel timeline-row"><summary><b>'+esc(m.month)+'</b> · '+esc(m.count)+' signals · '+esc(m.priority_count)+' priority</summary>'+reportLinks(m.ids)+(D.reports?.['monthly:'+m.month]?'<button class="small" data-month-report="'+esc('monthly:'+m.month)+'">Open monthly report</button>':'')+'</details>').join('')+'</section>':'';
  const readings=(d.sample_ids||[]).map(id=>ALL.find(x=>x.id===id)).filter(Boolean);
  return '<div class="row"><h2>Professional catch-up</h2><button id="download-dossier">Download report</button></div>'+
- '<p class="muted">'+esc(d.start)+' – '+esc(d.end)+' · '+(d.complete?'Completed study period':'Cumulative preview')+' · '+esc(d.mode)+'</p>'+
+ rangeControls()+'<p class="muted">'+esc(d.start)+' – '+esc(d.end)+' · '+(d.scope==='personal-range'?'Personal date range':'Rolling 12-month snapshot')+' · '+esc(d.mode)+'</p>'+
  '<div class="panel synthesis-meta"><div class="row"><b>'+esc(d.archive_count)+' retained signals</b><span class="muted">'+timeline.length+' months represented</span></div>'+
  '<details class="article-details small"><summary>Coverage & limitations</summary><div>'+esc(cv.days_logged||0)+' / '+esc(cv.days_in_period||0)+' days with collection records · '+esc(cv.partial_days||0)+' partial-coverage days</div>'+
  '<div>'+readings.length+' sampled sources. The dossier is selective and not independently verified.</div><div>Generated: '+esc(d.generated_on||'')+'</div></details></div>'+
  (d.refresh_status?'<p class="muted">Latest refresh: '+esc(d.refresh_status)+'. Showing the available snapshot.</p>':'')+
- (body||'<p class="muted">No AI synthesis available. Browse the timeline and selected source material.</p>')+history+
+ (body||'<p class="muted">Browse the timeline and selected source material.</p>')+history+
  (readings.length?'<details class="panel article-details"><summary>All sampled source material ('+readings.length+')</summary>'+reportLinks(d.sample_ids)+'</details>':'');
 }
 function dossierText(d){
  const cv=d.coverage||{},out=['# Horizon — Professional catch-up dossier','',
-  'Period: '+d.start+' to '+d.end+' ('+(d.complete?'completed period':'cumulative preview')+')',
+  'Period: '+d.start+' to '+d.end+' ('+(d.scope==='personal-range'?'personal date range':'rolling snapshot')+')',
   'Generated: '+d.generated_on+' | '+d.mode,
   'Retained signals: '+d.archive_count+' | Collection days: '+(cv.days_logged||0)+'/'+(cv.days_in_period||0)+' | Partial days: '+(cv.partial_days||0),
-  'Selective archive and AI interpretation; verify material claims at original sources. Begin the learning roadmap only after confirming exams are over.',''];
+  'Selective archive and AI interpretation; verify material claims at original sources. Adapt any learning roadmap to your own schedule.',''];
  if(d.refresh_status)out.push('Latest refresh: '+d.refresh_status,'');
  const addSources=ids=>{
   for(const id of ids||[]){const x=ALL.find(x=>x.id===id);if(x)out.push('- '+x.title+' — '+x.publisher+' ('+String(x.published||'').slice(0,10)+')\n  '+(/^https?:\/\//i.test(x.url)?x.url:'[source URL unavailable]'))}
@@ -139,13 +161,13 @@ function dossierText(d){
  return out.join('\n');
 }
 function downloadDossier(){
- const d=D.dossier||{};if(!d.start)return;
+ const d=currentDossier();if(!d.start)return;
  const blob=new Blob([dossierText(d)],{type:'text/markdown;charset=utf-8'});
  const url=URL.createObjectURL(blob),a=document.createElement('a');
  a.href=url;a.download='Horizon_Catch_Up_'+d.end+'.md';
  document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);
 }
 
-function render(){for(const b of $('#nav').children)b.setAttribute('aria-selected',b.textContent===view);if(view==='Today'){C.innerHTML=`<h2>Daily brief</h2><p class="muted">${L?esc(L.date)+'':'Awaiting first collection'} · 5–10 minutes</p>${L?.ai?.startsWith("fallback")?'<p class="muted">AI unavailable for this run; showing selected signals.</p>':""}${!selected().length&&L?.ai==="used"?'<div class="empty">No priority developments today. Browse the archive for other updates.</div>':cards(best(selected()))}`}else if(view==='Weekly'){C.innerHTML=reportView('weekly')}else if(view==='Monthly'){C.innerHTML=reportView('monthly')}else if(view==='Catch-Up'){C.innerHTML=catchupView()}else if(view==='Career radar'){const a=E.filter(x=>x.category==='Career & Skills');C.innerHTML=`<h2>Career radar</h2><div class="panel"><b>Maintain</b><p>Excel · Power Query · VBA · audit and risk foundations</p><br><b>Monitor for evidence</b><p>Power BI · AI agents · AI assurance · ERP · SQL · Python · FP&A · finance transformation</p><p class="muted">These are baseline watch topics, not measured employer demand. Actual job descriptions must be checked separately.</p></div><h3 style="margin-top:18px">Collected career signals</h3>${cards(best(a,12))}`}else{C.innerHTML=`<h2>${view==='Saved'?'Saved on this device':'Knowledge archive'}</h2>${filters()}<div id="results">${cards(filtered(view==='Saved'?ALL.filter(x=>saved.has(x.id)):E))}</div>`}if($('#download-dossier'))$('#download-dossier').onclick=downloadDossier;for(const b of C.querySelectorAll('[data-month-report]'))b.onclick=()=>{view='Monthly';reportKey=b.dataset.monthReport;render()};if($('#report-period'))$('#report-period').onchange=e=>{reportKey=e.target.value;render()};for(const b of C.querySelectorAll('[data-save]'))b.onclick=()=>mark(b.dataset.save);if($('#query'))$('#query').oninput=e=>{search=e.target.value;$('#results').innerHTML=cards(filtered(view==='Saved'?ALL.filter(x=>saved.has(x.id)):E));for(const b of C.querySelectorAll('[data-save]'))b.onclick=()=>mark(b.dataset.save)};for(const id of ['category','priority','month'])if($('#'+id))$('#'+id).onchange=e=>{if(id==='category')category=e.target.value;if(id==='priority')priority=e.target.value;if(id==='month')month=e.target.value;render()}}
+function render(){for(const b of $('#nav').children)b.setAttribute('aria-selected',b.textContent===view);if(view==='Today'){C.innerHTML=`<h2>Daily brief</h2><p class="muted">${L?esc(L.date)+'':'Awaiting first collection'} · 5–10 minutes</p>${L?.ai?.startsWith("fallback")?'<p class="muted">AI unavailable for this run; showing selected signals.</p>':""}${!selected().length&&L?.ai==="used"?'<div class="empty">No priority developments today. Browse the archive for other updates.</div>':cards(best(selected()))}`}else if(view==='Weekly'){C.innerHTML=reportView('weekly')}else if(view==='Monthly'){C.innerHTML=reportView('monthly')}else if(view==='Catch-Up'){C.innerHTML=catchupView()}else if(view==='Career radar'){const a=E.filter(x=>x.category==='Career & Skills');C.innerHTML=`<h2>Career radar</h2><p class="muted">Evidence-linked career and skill signals for students and working professionals. Actual employer requirements should be checked separately.</p><h3 style="margin-top:18px">Collected career signals</h3>${cards(best(a,12))}`}else{C.innerHTML=`<h2>${view==='Saved'?'Saved on this device':'Knowledge archive'}</h2>${filters()}<div id="results">${cards(filtered(view==='Saved'?ALL.filter(x=>saved.has(x.id)):E))}</div>`}if($('#apply-range'))$('#apply-range').onclick=()=>{const p={start:$('#range-start').value,end:$('#range-end').value};if(!validRange(p)||p.start>day){$('#range-error').textContent='Choose a valid date range starting on or before the latest collection date.';return}personalRange=p;usePersonalRange=true;try{localStorage.setItem('horizon-personal-range',JSON.stringify(p))}catch{}render()};if($('#reset-range'))$('#reset-range').onclick=()=>{usePersonalRange=false;render()};if($('#download-dossier'))$('#download-dossier').onclick=downloadDossier;for(const b of C.querySelectorAll('[data-month-report]'))b.onclick=()=>{view='Monthly';reportKey=b.dataset.monthReport;render()};if($('#report-period'))$('#report-period').onchange=e=>{reportKey=e.target.value;render()};for(const b of C.querySelectorAll('[data-save]'))b.onclick=()=>mark(b.dataset.save);if($('#query'))$('#query').oninput=e=>{search=e.target.value;$('#results').innerHTML=cards(filtered(view==='Saved'?ALL.filter(x=>saved.has(x.id)):E));for(const b of C.querySelectorAll('[data-save]'))b.onclick=()=>mark(b.dataset.save)};for(const id of ['category','priority','month'])if($('#'+id))$('#'+id).onchange=e=>{if(id==='category')category=e.target.value;if(id==='priority')priority=e.target.value;if(id==='month')month=e.target.value;render()}}
 $('#phase').textContent=D.phase;$('#total').textContent=E.length;$('#fresh').textContent=L?.daily_ids?.length||0;$('#coverage').textContent=L?`${L.successful}/${L.total}`:'—';$('#status').textContent=L?`Collection: ${L.date} · ${L.successful===L.total&&L.total?'Feeds reached':'Partial or failed coverage'}`:'Not yet connected to live feeds';$('#statusDetail').innerHTML=L?`<p class="muted">Lookback: ${L.lookback_days} days · AI: ${esc(L.ai)} · Last attempt: ${esc(L.time)}</p>${L.selection_version>=2?`<p class="small">New eligible candidates: ${esc(L.candidates)} · Shortlisted: ${esc(L.shortlisted)} · AI assessed: ${esc(L.ai_assessed)} · Noise identified: ${esc(L.noise)} · New entries archived: ${esc(L.new_this_run)} · Daily picks: ${L.daily_ids.length}</p>${L.evidence?`<p class="small">Publisher pages retrieved with usable excerpts: ${esc(L.evidence.article)} / ${esc(L.evidence.attempted)} attempted · RSS excerpts: ${esc(L.evidence.snippet)} · Headline only: ${esc(L.evidence.headline)}</p><p class="small">Direct feeds reached: ${L.sources.filter(s=>s.tier==="publisher"&&s.ok).length}/${L.sources.filter(s=>s.tier==="publisher").length}</p>`:""}<p class="muted">Counts refer to the latest run; shortlisted items may include previous same-day entries. Feed coverage counts configured feeds only. A discovery fallback does not count as direct-feed success.</p>`:''}`+L.sources.map(s=>`<div class="small">${s.ok?'✓':'⚠'} ${esc(s.id)} ${s.tier?`· ${esc(s.tier)}`:''} ${s.ok?(Number.isInteger(s.eligible)?`· ${s.eligible} eligible`:''):esc(s.error)}${s.fallback?`<div class="muted" style="padding-left:16px">RBI discovery fallback: ${s.fallback.ok?`reached · ${esc(s.fallback.eligible)} eligible`:`unavailable · ${esc(s.fallback.error)}`}</div>`:''}</div>`).join(''):'<p class="muted">The dashboard is initialized, but no live collection has run. No headlines are fabricated.</p>';for(const t of tabs){const b=document.createElement('button');b.textContent=t;b.onclick=()=>{view=t;month='';reportKey='';render()};$('#nav').append(b)}render();
 </script></body></html>
