@@ -226,7 +226,7 @@ def evaluate(items):
             x.setdefault('keyword_score',x['score'])
             x.setdefault('original_category',x['category'])
             x.update(score=score,category=y['category'],priority='High' if decision=='Must Know' else 'Moderate',
-                     classification=decision,evaluation_version=3,score_breakdown=scores,
+                     classification=decision,evaluation_version=3,evaluation_audience='professional',score_breakdown=scores,
                      selection_reason=clean(y['reason'])[:220],why=clean(y['why'])[:300],
                      action=clean(y['action'])[:160],analysis='AI inference (unverified)')
             x['source_safeguard']=protected
@@ -250,11 +250,6 @@ def daily_selection(items,allow_fallback=False):
 def load(path,default): return json.loads(path.read_text()) if path.exists() else default
 def save(path,obj):
     path.parent.mkdir(parents=True,exist_ok=True); tmp=path.with_suffix('.tmp'); tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n'); tmp.replace(path)
-def phase(d):
-    if dt.date(2027,9,1)<=d<=dt.date(2027,11,30): return 'Exam mode: archive only'
-    if dt.date(2027,7,1)<=d<dt.date(2027,9,1): return 'Passive awareness'
-    if d>dt.date(2027,11,30): return 'Post-exam catch-up (confirm exam completion)'
-    return 'Awareness and optional exploration'
 
 def run(root=ROOT,offline=False):
     today=now().date(); path=root/'data'/'archive.json'; state=load(path,{'entries':[],'runs':[]}); sources=load(root/'sources.json',[])
