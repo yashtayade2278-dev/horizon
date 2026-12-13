@@ -52,7 +52,7 @@ def prepare(state,today):
         if not rows and not cov['days_logged']:continue
         old=reports.get(p['key'])
         if old:
-            if old.get('generated_on')==day and old.get('complete')==p['complete']:continue
+            if (old.get('generated_on')==day or old.get('last_refresh_attempt')==day) and old.get('complete')==p['complete']:continue
             # Do not regenerate completed AI reports; refresh month-to-date on Sundays.
             if old.get('mode')=='AI' and old.get('complete') and p['complete']:continue
             if not p['complete'] and old.get('mode')=='AI' and today.weekday()!=6:continue
