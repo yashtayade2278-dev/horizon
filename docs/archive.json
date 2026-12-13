@@ -2311,7 +2311,7 @@
   "runs": [
     {
       "date": "2026-12-13",
-      "time": "2026-12-13T06:47:21.524210+05:30",
+      "time": "2026-12-13T07:07:27.352223+05:30",
       "successful": 17,
       "total": 18,
       "sources": [
@@ -2343,7 +2343,7 @@
           "id": "reg-icai",
           "ok": true,
           "tier": "discovery",
-          "eligible": 12
+          "eligible": 10
         },
         {
           "id": "reg-india",
@@ -2433,7 +2433,7 @@
       "fallback_reached": 1,
       "new": 78,
       "new_this_run": 0,
-      "ai": "used",
+      "ai": "no candidates",
       "lookback_days": 3,
       "daily_ids": [
         "504a86bb237bb082e63d",
@@ -2446,12 +2446,12 @@
         "attempted": 0,
         "article": 0,
         "snippet": 0,
-        "headline": 3
+        "headline": 0
       },
       "candidates": 0,
-      "shortlisted": 3,
-      "ai_assessed": 3,
-      "noise": 3,
+      "shortlisted": 0,
+      "ai_assessed": 0,
+      "noise": 0,
       "archive_only": 0,
       "ai_enriched_daily": 4
     }
@@ -2651,5 +2651,82 @@
       ],
       "status": ""
     }
+  },
+  "dossier": {
+    "start": "2026-12-01",
+    "end": "2026-12-13",
+    "complete": false,
+    "generated_on": "2026-12-13",
+    "archive_count": 36,
+    "domains": {
+      "Regulatory Watch": 9,
+      "Corporate Intelligence": 1,
+      "Audit & Risk": 2,
+      "Finance & Accounting": 10,
+      "Technology & Analytics": 3,
+      "AI & Automation": 10,
+      "Economy & Markets": 1
+    },
+    "coverage": {
+      "days_logged": 1,
+      "days_in_period": 13,
+      "partial_days": 1,
+      "fallback_days": 1
+    },
+    "timeline": [
+      {
+        "month": "2026-12",
+        "count": 36,
+        "priority_count": 4,
+        "ids": [
+          "08c0dced497c342f3049",
+          "504a86bb237bb082e63d",
+          "c994b8d692fe979d1b6e",
+          "9370b10ab1010e96cf36"
+        ]
+      }
+    ],
+    "sample_ids": [
+      "08c0dced497c342f3049",
+      "504a86bb237bb082e63d",
+      "c994b8d692fe979d1b6e",
+      "3be98410a8813a3cecff",
+      "5a2c5ac7e26f47222344",
+      "9370b10ab1010e96cf36",
+      "0fd4280965422a608b2f",
+      "4eb0714255e78c0c7f3e",
+      "eac49986e6733552cd0c",
+      "1772b7242c151cfcd652",
+      "e059416355a69f33c490",
+      "dfb9e66875ebc1ce52df",
+      "9d58a3062209c0a5359e",
+      "163726c1bfa63ef090e8",
+      "c2b5beb7105a3eaf5977",
+      "9c15f0c7fc8188e30260",
+      "5db1374ef32e25653dc5",
+      "c9a68e065c6561c163a5",
+      "54dcd68722fc59b456b7",
+      "197c8dc95c16f82caba6",
+      "2167996231fdde352ea5",
+      "73ffa2aa47bf41e0922f",
+      "2e28178146b5e689bb41",
+      "229988c70680faea3e9e",
+      "596e3b63c960b21350f4",
+      "d0e8198c247345d36cd5",
+      "4440ab904be3c0db9832",
+      "bcb68dfe386979a23482",
+      "722eb81f3d556409ea3a",
+      "df7d1ddc3abcd63a9961",
+      "aade41687254bdb37a70",
+      "5aa819501e940c0f292b",
+      "614d86b3ecc8485a83c6",
+      "47c87458f3794007e0f4",
+      "a63b962e543344e59775",
+      "52b41dff491fc8f267f7"
+    ],
+    "mode": "Archive overview",
+    "items": [],
+    "last_attempt": "2026-12-13",
+    "refresh_status": "AI dossier unavailable: HTTPError"
   }
 }
