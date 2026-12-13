@@ -2,6 +2,14 @@
 
 A subscription-independent professional intelligence utility for an Indian CA Final student preparing for November 2027. This version requires no ChatGPT account or paid AI API. Python's standard library collects RSS metadata, ranks and deduplicates signals, writes a durable archive and renders a mobile-friendly static dashboard. GitHub Actions schedules the process.
 
+## v1.4 — Professional Catch-Up Dossier
+
+The Catch-Up tab presents a cumulative study-period snapshot from 1 December 2026 through 30 November 2027. The first eligible run generates a preview, normal refreshes occur monthly, and the first eligible run after 30 November 2027 attempts the completed-period dossier. Failed AI refreshes retain the prior successful snapshot with its actual date range and retry at most weekly. After successful final generation the study-period dossier is cached. Collection continues independently.
+
+The dossier counts all eligible retained signals in the period, groups them by publication month and selects up to 48 source records with representation across observed months. Gemini can return up to 16 evidence-linked insights across significant developments, AI and technology, regulation and reporting, audit and risk, career and skills, interview preparation and a four-stage optional 30-day learning roadmap. The roadmap is intended only after the student confirms exams have ended; no assumption of qualification or completion. Every displayed AI item must cite 1–4 sampled source IDs. Empty sections are omitted. Monthly report summaries are included as context only when their supporting IDs are in the sample.
+
+The timeline links to actual archived sources and available monthly reports. Download report exports the available dossier as a portable Markdown file with source URLs. The source archive remains separately downloadable. No new secrets, service or notification is required. If AI is unavailable, the dossier provides a labelled archive overview, or retains the last successful preview. A sample-based synthesis is not exhaustive, independent fact verification, legal advice or evidence of employer demand. The final period boundary is a planning assumption, not confirmation of examination completion.
+
 ## v1.3 — Knowledge Synthesis
 
 Weekly intelligence covers the completed Sunday–Saturday week and is generated on Sunday or the next successful run that has relevant archived material. Monthly intelligence covers the previous completed calendar month and a current month-to-date preview; previews refresh on Sundays and the completed month replaces the preview after month-end. Reports are saved in the existing archive JSON and exposed through the Weekly and Monthly tabs with historical period selection. There is no new service, secret or notification.
