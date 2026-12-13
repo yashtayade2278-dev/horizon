@@ -4,6 +4,7 @@ import argparse, concurrent.futures, datetime as dt, email.utils, hashlib, html,
 import time
 import source_intelligence as si
 import knowledge_synthesis as ks
+import catchup as cu
 from collections import Counter
 from urllib.error import HTTPError
 from zoneinfo import ZoneInfo
@@ -336,7 +337,7 @@ def run(root=ROOT,offline=False):
 
 def render(root=ROOT,state=None):
     state=state if state is not None else load(root/'data'/'archive.json',{'entries':[],'runs':[]}); today=now().date()
-    payload={'entries':state['entries'],'runs':state['runs'],'reports':state.get('reports',{}),'generated':now().isoformat(),'phase':phase(today),'categories':CATS}
+    payload={'entries':state['entries'],'runs':state['runs'],'reports':state.get('reports',{}),'dossier':state.get('dossier',{}),'generated':now().isoformat(),'phase':phase(today),'categories':CATS}
     template=(root/'dashboard.html').read_text(); encoded=json.dumps(payload,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
     (root/'docs').mkdir(exist_ok=True); (root/'docs'/'index.html').write_text(template.replace('__HORIZON_DATA__',encoded)); save(root/'docs'/'archive.json',state)
 
@@ -364,6 +365,11 @@ def main():
             save(ROOT/'data'/'archive.json',state)
         except Exception as e:
             print('Knowledge synthesis skipped:',type(e).__name__,file=sys.stderr)
+        try:
+            print('Catch-up dossier:',cu.refresh(state,now().date(),gemini_request))
+            save(ROOT/'data'/'archive.json',state)
+        except Exception as e:
+            print('Catch-up dossier skipped:',type(e).__name__,file=sys.stderr)
     render(state=state)
     if args.notify and not args.offline: notify(state)
     if state['runs']: print('Latest:',state['runs'][-1]['date'],state['runs'][-1]['successful'],'/',state['runs'][-1]['total'],'feeds; new:',state['runs'][-1]['new'])
