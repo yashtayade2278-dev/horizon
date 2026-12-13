@@ -2311,7 +2311,7 @@
   "runs": [
     {
       "date": "2026-12-13",
-      "time": "2026-12-13T07:28:55.649151+05:30",
+      "time": "2026-12-13T07:40:46.547348+05:30",
       "successful": 17,
       "total": 18,
       "sources": [
@@ -2319,7 +2319,7 @@
           "id": "ai-finance",
           "ok": true,
           "tier": "discovery",
-          "eligible": 9
+          "eligible": 8
         },
         {
           "id": "ai-official",
@@ -2343,7 +2343,7 @@
           "id": "reg-icai",
           "ok": true,
           "tier": "discovery",
-          "eligible": 11
+          "eligible": 10
         },
         {
           "id": "reg-india",
