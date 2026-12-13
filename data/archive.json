@@ -2311,7 +2311,7 @@
   "runs": [
     {
       "date": "2026-12-13",
-      "time": "2026-12-13T08:24:29.727253+05:30",
+      "time": "2026-12-13T21:58:26.358020+05:30",
       "successful": 17,
       "total": 18,
       "sources": [
@@ -2319,7 +2319,7 @@
           "id": "ai-finance",
           "ok": true,
           "tier": "discovery",
-          "eligible": 8
+          "eligible": 9
         },
         {
           "id": "ai-official",
@@ -2331,19 +2331,19 @@
           "id": "reporting",
           "ok": true,
           "tier": "discovery",
-          "eligible": 16
+          "eligible": 11
         },
         {
           "id": "audit",
           "ok": true,
           "tier": "discovery",
-          "eligible": 4
+          "eligible": 3
         },
         {
           "id": "reg-icai",
           "ok": true,
           "tier": "discovery",
-          "eligible": 10
+          "eligible": 8
         },
         {
           "id": "reg-india",
@@ -2361,7 +2361,7 @@
           "id": "technology",
           "ok": true,
           "tier": "discovery",
-          "eligible": 2
+          "eligible": 1
         },
         {
           "id": "corporate",
@@ -2433,7 +2433,7 @@
       "fallback_reached": 1,
       "new": 78,
       "new_this_run": 0,
-      "ai": "no candidates",
+      "ai": "used",
       "lookback_days": 3,
       "daily_ids": [
         "504a86bb237bb082e63d",
@@ -2446,12 +2446,12 @@
         "attempted": 0,
         "article": 0,
         "snippet": 0,
-        "headline": 0
+        "headline": 3
       },
-      "candidates": 0,
-      "shortlisted": 0,
-      "ai_assessed": 0,
-      "noise": 0,
+      "candidates": 3,
+      "shortlisted": 3,
+      "ai_assessed": 3,
+      "noise": 3,
       "archive_only": 0,
       "ai_enriched_daily": 4
     }
@@ -2459,6 +2459,18 @@
   "rejected": [
     {
       "id": "28c0862c412c27c15c84",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "96d0416e9a13732fabab",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "688ef780c1da5528e059",
+      "date": "2026-12-13"
+    },
+    {
+      "id": "5060479cb758dd0ec596",
       "date": "2026-12-13"
     }
   ],
