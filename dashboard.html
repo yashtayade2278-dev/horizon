@@ -25,6 +25,7 @@ function distinctText(text,shown=[]){
 function usefulWhy(x,shown){
   if(!String(x.analysis??'').startsWith('AI'))return '';
   const t=distinctText(x.why,shown),n=normalized(t);
+  if(/\b(core syllabus|ca final exams?|exam applicability|required for ca final|november 2027|nov 2027)\b/.test(n))return '';
   if(!t||/^(consider how the capability could change|consider implications for financial reporting|consider control design|assess whether the technology could improve|check the original notice|consider the business rationale|consider the implications for indian businesses|treat this as a career signal)\b/.test(n))return '';
   if(/^(international (disclosure context|financial reporting updates)|career and industry scope awareness|useful for internal audit risk advisory practices|general awareness|relevant for ca students|relevant to ca final students|relevant for finance professionals|useful for finance professionals)$/.test(n))return '';
   return t;
@@ -37,7 +38,7 @@ function usefulAction(x,shown){
   return t.replace(/\s*(?:[.;]\s*)(?:defer learning (?:until|for) (?:after exams|post qualification upskilling)|defer until after exams|awareness only|verify primary source)\.?$/i,'').trim();
 }
 function articleDetails(x,shown){
-  const labels=['Professional relevance','Long-term significance','Practical applicability','Industry impact','Novelty / urgency'],weights=[30,25,20,15,10],scores=x.score_breakdown||[];
+  const labels=[x.evaluation_audience==='professional'?'Professional relevance':'Original CA-career relevance','Long-term significance','Practical applicability','Industry impact','Novelty / urgency'],weights=[30,25,20,15,10],scores=x.score_breakdown||[];
   const reason=distinctText(x.selection_reason,shown);
   const rawSource=x.source_basis|| (x.tier==='publisher'?'Publisher feed':'Discovery feed');
   const evidence=x.evidence_status||(String(x.summary||'').startsWith('Headline only')?'Headline only':'RSS metadata');
