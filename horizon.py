@@ -70,10 +70,24 @@ def parse_feed(raw,source,today,days):
     return rows
 
 def collect(source,today,days):
+    status={'id':source['id'],'ok':False,'tier':source['tier']}
     try:
         rows=parse_feed(http(get_url(source,days)),source,today,days)
-        return rows,{'id':source['id'],'ok':True,'tier':source['tier'],'eligible':len(rows)}
-    except Exception as e: return [],{'id':source['id'],'ok':False,'tier':source['tier'],'error':type(e).__name__} # no secret or raw response in logs
+        status.update(ok=True,eligible=len(rows))
+        return rows,status
+    except Exception as e:
+        status['error']=('HTTP '+str(e.code) if isinstance(e,HTTPError)
+                         else 'Invalid RSS/XML' if isinstance(e,ET.ParseError)
+                         else 'Not RSS/Atom' if isinstance(e,ValueError) and str(e)=='Not an RSS or Atom feed'
+                         else type(e).__name__)
+    # Discovery is a degraded fallback, never counted as direct publisher success.
+    if source.get('fallback_query'):
+        alternate={'id':source['id']+'-fallback','category':source['category'],
+                   'query':source['fallback_query'],'tier':'discovery'}
+        rows,alternate_status=collect(alternate,today,days)
+        status['fallback']=alternate_status
+        return rows,status
+    return [],status
 
 def duplicate(a,b):
     if a['id']==b['id'] or a['url']==b['url']: return True
@@ -158,7 +172,9 @@ def evaluate(items):
         'For EVERY input ID exactly once return an object with id, category (one of '+json.dumps(CATS)+'), '
         'kind (development, background, or noise), scores (five integers 0-10 in order: CA career relevance, long-term significance, '
         'practical applicability, industry impact, novelty/urgency), reason (brief selection rationale), '
-        'why (conditional CA implication), action (awareness, verify primary source, or defer until after exams). '
+        'Optional commentary: why (specific, useful conditional CA implication) and action (specific actionable next step). '
+        'Leave why or action blank or omit them if there is nothing useful to add. Never generate generic awareness, '
+        'verify source, defer learning, or boilerplate advice merely to fill fields. Reason is optional if no distinct rationale is available. '
         'Generic tutorials, SEO, promotional pieces and repetitive commentary are background or noise, not developments. '
         'Use development only if the metadata identifies a concrete recent change; treat uncertainty conservatively. '
         'For regulatory category require actual regulation, standard, consultation or official change, not generic accounting articles. '
@@ -169,7 +185,7 @@ def evaluate(items):
         'kind':{'type':'STRING','enum':['development','background','noise']},
         'scores':{'type':'ARRAY','items':{'type':'INTEGER','minimum':0,'maximum':10},'minItems':5,'maxItems':5},
         'reason':{'type':'STRING'},'why':{'type':'STRING'},'action':{'type':'STRING'},'update':{'type':'STRING'}},
-        'required':['id','category','kind','scores','reason','why','action']}}
+        'required':['id','category','kind','scores']}}
     request={'contents':[{'parts':[{'text':instruction}]}],
              'generationConfig':{'responseMimeType':'application/json','responseSchema':schema,
                                  'temperature':0.1,'maxOutputTokens':8192}}
@@ -196,10 +212,10 @@ def evaluate(items):
                 return 'fallback: invalid AI score count'
             if any(type(v) not in (int,float) or not 0<=v<=10 or int(v)!=v for v in scores):
                 return 'fallback: invalid AI score value'
-            for k in ('reason','why','action'):
-                if not isinstance(y.get(k),str) or not clean(y[k]):
-                    return 'fallback: missing or empty AI '+k
-            mapping[y['id']]=dict(y,category=category,kind=kind,scores=[int(v) for v in scores])
+            # Essential decision fields stay strict; commentary must never invalidate a valid score.
+            commentary={k:clean(y[k]) if isinstance(y.get(k),str) else ''
+                        for k in ('reason','why','action','update')}
+            mapping[y['id']]=dict(y,category=category,kind=kind,scores=[int(v) for v in scores],**commentary)
         for x in items:
             y=mapping[x['id']]; scores=y['scores']; score=round(sum(a*b for a,b in zip(scores,WEIGHTS))/10)
             kind=y['kind']
@@ -242,7 +258,10 @@ def phase(d):
 def run(root=ROOT,offline=False):
     today=now().date(); path=root/'data'/'archive.json'; state=load(path,{'entries':[],'runs':[]}); sources=load(root/'sources.json',[])
     if offline: return state
-    last=next((x['date'] for x in reversed(state['runs']) if x.get('successful',0)==x.get('total',-1) and x.get('total',0)>0),None)
+    # A reached discovery fallback bounds routine lookback without pretending direct coverage was restored.
+    last=next((x['date'] for x in reversed(state['runs']) if x.get('total',0)>0 and
+               (x.get('successful',0)==x.get('total',-1) or
+                (len(x.get('sources',[]))==x['total'] and all(z.get('ok') or z.get('fallback',{}).get('ok') for z in x['sources'])))),None)
     days=max(3,min(30,(today-dt.date.fromisoformat(last)).days+2)) if last else 7
     candidates=[]; coverage=[]
     with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
@@ -304,7 +323,7 @@ def run(root=ROOT,offline=False):
         selected=daily_selection(daily_pool,allow_fallback=True)
     state['rejected']=rejected
     status={'date':day,'time':now().isoformat(),'successful':sum(x['ok'] for x in coverage),'total':len(coverage),
-            'sources':coverage,'new':len(new)+(prior.get('new',0) if prior else 0),'new_this_run':len(new),
+            'sources':coverage,'fallback_reached':sum(bool(x.get('fallback',{}).get('ok')) for x in coverage),'new':len(new)+(prior.get('new',0) if prior else 0),'new_this_run':len(new),
             'ai':ai,'lookback_days':days,'daily_ids':[x['id'] for x in selected],'selection_version':3,'evidence':evidence,
             'candidates':len(unique),'shortlisted':len(shortlist),'ai_assessed':len(shortlist) if passed else 0,
             'noise':sum(x.get('classification')=='Noise' for x in shortlist) if passed else 0,
