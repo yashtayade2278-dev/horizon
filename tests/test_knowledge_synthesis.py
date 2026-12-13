@@ -63,5 +63,11 @@ class TestKnowledgeSynthesis(unittest.TestCase):
         res=k.validate([{'key':week['key'],'insights':[good,bad]}],[week],dt.date(2027,9,1))
         self.assertEqual(res[week['key']],[good])
 
+    def test_monthly_exploration_is_not_tied_to_exam_calendar(self):
+        month=next(p for p in k.prepare(self.state,self.day) if p['kind']=='monthly')
+        item={'kind':'Practical exploration','title':'Optional analysis','text':'Try a 30-minute review of the change.','ids':['a']}
+        result=k.validate([{'key':month['key'],'insights':[item]}],[month],dt.date(2028,1,1))
+        self.assertEqual(result[month['key']],[item])
+
 if __name__=='__main__':
     unittest.main()
