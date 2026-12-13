@@ -1,6 +1,16 @@
 # HORIZON — Stay ahead without falling behind
 
-A subscription-independent professional intelligence utility for an Indian CA Final student preparing for November 2027. This version requires no ChatGPT account or paid AI API. Python's standard library collects RSS metadata, ranks and deduplicates signals, writes a durable archive and renders a mobile-friendly static dashboard. GitHub Actions schedules the process.
+A subscription-independent professional intelligence utility for CA students, qualified accountants, and finance, audit, risk, analytics and business technology professionals. This version requires no ChatGPT account or paid AI API. Python's standard library collects RSS metadata, ranks and deduplicates signals, writes a durable archive and renders a mobile-friendly static dashboard. GitHub Actions schedules the process.
+
+## v2.0 — Shared professional intelligence
+
+Horizon is now intended for a broad professional audience, independent of examination dates. Daily relevance scoring and weekly/monthly synthesis use a general professional editorial profile. Career discovery includes finance analysts, internal audit, FP&A and chartered accountants. The public dashboard no longer changes phase or limits collection based on November 2027.
+
+The shared Catch-Up dossier covers a rolling 365-day publication window, refreshes monthly, and continues beyond 2027. Earlier personal dossiers are preserved as legacy records, not used as the shared rolling report. Original archived article scores and historical reports are retained; newly evaluated scores use professional relevance. The latest collection remains selective.
+
+Visitors can use the shared report without signing in or enter optional personal catch-up dates. Personal dates are stored locally in their browser and are not transmitted to Gemini or GitHub. The date-range view filters existing retained articles and links to available reports; it is not a custom AI synthesis. The archive and report exports remain downloadable. No extra credentials or per-visitor AI calls are required. The published repository and archive are public, including earlier historical commits; do not store sensitive information in them.
+
+The fixed examination dates and study rules documented in earlier version notes below are superseded by v2.0.
 
 ## v1.4 — Professional Catch-Up Dossier
 
