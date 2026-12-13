@@ -2,6 +2,14 @@
 
 A subscription-independent professional intelligence utility for an Indian CA Final student preparing for November 2027. This version requires no ChatGPT account or paid AI API. Python's standard library collects RSS metadata, ranks and deduplicates signals, writes a durable archive and renders a mobile-friendly static dashboard. GitHub Actions schedules the process.
 
+## v1.3 — Knowledge Synthesis
+
+Weekly intelligence covers the completed Sunday–Saturday week and is generated on Sunday or the next successful run that has relevant archived material. Monthly intelligence covers the previous completed calendar month and a current month-to-date preview; previews refresh on Sundays and the completed month replaces the preview after month-end. Reports are saved in the existing archive JSON and exposed through the Weekly and Monthly tabs with historical period selection. There is no new service, secret or notification.
+
+Reports use up to 20 eligible archived signals per weekly period and 28 per monthly period. Noise and out-of-period records are excluded. One structured Gemini batch handles due reports; completed AI reports are cached. Missing/invalid AI responses produce a clearly labelled archive overview, retryable on a subsequent day. Existing successful previews are preserved if a refresh fails. Every accepted insight references 1–4 actual sampled archive IDs; themes require at least two. Sections are only shown if there is a supported insight. Coverage notes disclose collection days and gaps, with direct links to supporting sources. The report may include connections, deeper analysis, career signals, interview questions, concrete monitoring topics, and one optional <=90-minute exploration in monthly reports before July 2027.
+
+These are AI interpretations of selected archived metadata and publisher excerpts, not independent fact verification, measured job demand or exhaustive coverage. The first deployment can create reports only for periods with existing archive entries or collection records; it does not fabricate older history. Gemini quota/availability may affect synthesis, but collection and archiving continue without it.
+
 ## v1.2.1 — Reliability and editorial cleanup
 
 The RBI direct feed remains configured and is attempted first. If it cannot be retrieved or parsed, Horizon performs a targeted Google News RSS search restricted to RBI domains. The fallback is labelled discovery, shown separately under collection status, and never counted as a successful direct feed. No claim of equivalent or complete RBI coverage is made. If both attempts fail, the source remains unavailable. Feed error labels distinguish invalid XML, non-feed documents and HTTP failures. Routine lookback may reset when every configured source or its explicitly reported fallback was reached; this is retrieval continuity, not full coverage.
