@@ -2,6 +2,12 @@
 
 A subscription-independent professional intelligence utility for an Indian CA Final student preparing for November 2027. This version requires no ChatGPT account or paid AI API. Python's standard library collects RSS metadata, ranks and deduplicates signals, writes a durable archive and renders a mobile-friendly static dashboard. GitHub Actions schedules the process.
 
+## v1.2.1 — Reliability and editorial cleanup
+
+The RBI direct feed remains configured and is attempted first. If it cannot be retrieved or parsed, Horizon performs a targeted Google News RSS search restricted to RBI domains. The fallback is labelled discovery, shown separately under collection status, and never counted as a successful direct feed. No claim of equivalent or complete RBI coverage is made. If both attempts fail, the source remains unavailable. Feed error labels distinguish invalid XML, non-feed documents and HTTP failures. Routine lookback may reset when every configured source or its explicitly reported fallback was reached; this is retrieval continuity, not full coverage.
+
+Gemini must return a valid unique ID, category, kind and five scores for every shortlisted item. Selection rationale, professional implication, next step and evidence paraphrase are optional; omitted, empty or non-string commentary becomes empty rather than failing a valid batch. Generic advice is discouraged and suppressed in the dashboard. No scoring or source verification requirements are relaxed. Existing archive records remain intact.
+
 ## v1.2 — Source intelligence
 
 Four candidate direct publisher RSS URLs (RBI, SEBI, SEC and Federal Reserve) and two targeted discovery queries for IFRS and audit standards extend the configured sources from 12 to 18. Direct-feed endpoint availability is not assumed: the next live run will report individual successes or errors; HTML or non-feed XML is not counted as success. Discovery queries are still Google News RSS, not direct official retrieval.
