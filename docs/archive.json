@@ -1,6 +1,108 @@
 {
   "entries": [
     {
+      "id": "2ee059bb5c71a80321ee",
+      "title": "Power BI September 2026 Feature Summary",
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-September-2026-Feature-Summary/ba-p/5325831",
+      "publisher": "ms-powerbi",
+      "published": "2026-12-16T02:43:54+05:30",
+      "category": "Technology & Analytics",
+      "tier": "publisher",
+      "score": 85,
+      "priority": "High",
+      "summary": "As the Power BI, Microsoft Fabric, data, and analytics community gathers in Barcelona for the European Microsoft Fabric + SQL Community Conference, this month is packed with news. From new Copilot and AI experiences to reporting, modeling, data connectivity, developer enhancements, and mobile updates, we're sharing the latest innovations designed to help you build, analyze, and act on your data more effectively. Whether you're joining us in perso",
+      "why": "Directly impacts how finance and analytics professionals build and automate management dashboards and data models.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ms-powerbi",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Publisher RSS excerpt",
+      "keyword_score": 64,
+      "original_category": "Technology & Analytics",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        9,
+        8,
+        9,
+        8,
+        8
+      ],
+      "selection_reason": "Official Microsoft feature summary for Power BI highlighting Copilot and advanced analytics updates.",
+      "source_safeguard": false,
+      "reported_update": "The official feature summary details new Copilot experiences, reporting, modeling, and connectivity updates.",
+      "archived_on": "2026-12-16"
+    },
+    {
+      "id": "9e293ac8ae47c2eeed02",
+      "title": "Power BI December 2026 Feature Summary",
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242",
+      "publisher": "ms-powerbi",
+      "published": "2026-12-16T00:20:48+05:30",
+      "category": "Technology & Analytics",
+      "tier": "publisher",
+      "score": 85,
+      "priority": "High",
+      "summary": "Welcome to the December 2026 Power BI Feature Summary! As we close out the year, we’re bringing you another packed month of updates designed to make it easier to build, customize, manage, and deliver insights with Power BI. This month, you’ll find a wide range of reporting enhancements, including more flexible formatting and authoring experiences, along with continued improvements to the new Power Query experience. We’re also introducing new capa",
+      "why": "Crucial for financial analysts optimizing data ingestion workflows and visual reporting.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ms-powerbi",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Publisher RSS excerpt",
+      "keyword_score": 64,
+      "original_category": "Technology & Analytics",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        9,
+        8,
+        9,
+        8,
+        8
+      ],
+      "selection_reason": "Official Microsoft feature summary detailing December Power BI reporting and Power Query enhancements.",
+      "source_safeguard": false,
+      "reported_update": "Official publisher overview of new formatting, authoring experiences, and Power Query improvements.",
+      "archived_on": "2026-12-16"
+    },
+    {
+      "id": "a903cd9d07253b6d0a6a",
+      "title": "Build apps from your semantic models with Power BI Desktop for Apps (Preview)",
+      "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Build-apps-from-your-semantic-models-with-Power-BI-Desktop-for/ba-p/5464415",
+      "publisher": "ms-powerbi",
+      "published": "2026-12-15T23:30:00+05:30",
+      "category": "Technology & Analytics",
+      "tier": "publisher",
+      "score": 81,
+      "priority": "High",
+      "summary": "In Power BI's next chapter , we shared a direction for creating purpose-built experiences grounded in trusted semantic models. Power BI Desktop for Apps brings that idea into an app-building experience: describe what you need, build a Fabric app using an existing Power BI semantic model, and refine the result through chat or manual edits. You can now publish your app to a Power BI Pro workspace or a workspace on Fabric capacity. The agent helps y",
+      "why": "Allows finance teams to quickly deploy custom analytical applications directly on top of trusted data models.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ms-powerbi",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Publisher RSS excerpt",
+      "keyword_score": 64,
+      "original_category": "Technology & Analytics",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        8,
+        8,
+        8,
+        9
+      ],
+      "selection_reason": "Official announcement of Power BI Desktop for Apps preview enabling app generation from semantic models.",
+      "source_safeguard": false,
+      "reported_update": "Introduces agent-assisted app building using existing Power BI semantic models with chat or manual refinement.",
+      "archived_on": "2026-12-16"
+    },
+    {
       "id": "003654b9e49a3f18db0a",
       "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
@@ -2730,6 +2832,151 @@
       "noise": 5,
       "archive_only": 3,
       "ai_enriched_daily": 1
+    },
+    {
+      "date": "2026-12-16",
+      "time": "2026-12-16T03:29:46.136112+05:30",
+      "successful": 17,
+      "total": 18,
+      "sources": [
+        {
+          "id": "ai-finance",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 15
+        },
+        {
+          "id": "ai-official",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "reporting",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 8
+        },
+        {
+          "id": "audit",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 5
+        },
+        {
+          "id": "reg-icai",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 8
+        },
+        {
+          "id": "reg-india",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "reg-global",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "technology",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 2
+        },
+        {
+          "id": "corporate",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "economy",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "career",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "ms-powerbi",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 3
+        },
+        {
+          "id": "rbi-direct",
+          "ok": false,
+          "tier": "publisher",
+          "error": "Invalid RSS/XML",
+          "fallback": {
+            "id": "rbi-direct-fallback",
+            "ok": true,
+            "tier": "discovery",
+            "eligible": 0
+          }
+        },
+        {
+          "id": "sebi-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "sec-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 2
+        },
+        {
+          "id": "fed-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "ifrs-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "audit-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        }
+      ],
+      "fallback_reached": 1,
+      "new": 3,
+      "new_this_run": 3,
+      "ai": "used",
+      "lookback_days": 4,
+      "daily_ids": [
+        "2ee059bb5c71a80321ee",
+        "9e293ac8ae47c2eeed02",
+        "a903cd9d07253b6d0a6a"
+      ],
+      "selection_version": 3,
+      "evidence": {
+        "attempted": 0,
+        "article": 0,
+        "snippet": 3,
+        "headline": 17
+      },
+      "candidates": 20,
+      "shortlisted": 20,
+      "ai_assessed": 20,
+      "noise": 17,
+      "archive_only": 0,
+      "ai_enriched_daily": 3
     }
   ],
   "rejected": [
@@ -2768,6 +3015,74 @@
     {
       "id": "4136f1e95d8b2d86aa15",
       "date": "2026-12-14"
+    },
+    {
+      "id": "aab70b9c2bac673e5eb7",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "f9fe9d39d515f6fa7267",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "51dd7b2d75ae2d0377ee",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "6d74188b9b072cc46d48",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "d867925015505b3b500a",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "2c612ee3c897511fc04d",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "d0e4aebee52d22a8d916",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "c72d704ce6f6ab413377",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "80490f9a730ebded9a4b",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "f97f432bcb990db56a49",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "7c9117d4bb85dc4e1dd3",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "e4919c0339590e71d432",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "bfb69cdfc62848f98b13",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "8b238ca494f422064289",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "b73e999bbb7b67cd8e6f",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "217fe0d4bbc0e44460bf",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "287f81ac173461e8a978",
+      "date": "2026-12-16"
     }
   ],
   "reports": {
