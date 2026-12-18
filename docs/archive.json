@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "e93228b1ed12596d41fd",
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "publisher": "Federal Reserve",
+      "published": "2026-12-18T02:00:00+05:30",
+      "category": "Economy & Markets",
+      "tier": "publisher",
+      "score": 64,
+      "priority": "Moderate",
+      "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "fed-direct",
+      "source_basis": "Direct publisher",
+      "evidence_status": "Publisher RSS excerpt",
+      "keyword_score": 70,
+      "original_category": "Economy & Markets",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        7,
+        6,
+        6,
+        6,
+        7
+      ],
+      "selection_reason": "Federal Reserve proposal inviting comment on updating fixed-dollar thresholds across banking regulations.",
+      "source_safeguard": false,
+      "reported_update": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "archived_on": "2026-12-18"
+    },
+    {
       "id": "08d9572bcca34be1547d",
       "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
@@ -3287,6 +3321,147 @@
       "noise": 4,
       "archive_only": 0,
       "ai_enriched_daily": 1
+    },
+    {
+      "date": "2026-12-18",
+      "time": "2026-12-18T14:09:17.094742+05:30",
+      "successful": 17,
+      "total": 18,
+      "sources": [
+        {
+          "id": "ai-finance",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 23
+        },
+        {
+          "id": "ai-official",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 2
+        },
+        {
+          "id": "reporting",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 10
+        },
+        {
+          "id": "audit",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 4
+        },
+        {
+          "id": "reg-icai",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 8
+        },
+        {
+          "id": "reg-india",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 5
+        },
+        {
+          "id": "reg-global",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "technology",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "corporate",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "economy",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "career",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 2
+        },
+        {
+          "id": "ms-powerbi",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 3
+        },
+        {
+          "id": "rbi-direct",
+          "ok": false,
+          "tier": "publisher",
+          "error": "Invalid RSS/XML",
+          "fallback": {
+            "id": "rbi-direct-fallback",
+            "ok": true,
+            "tier": "discovery",
+            "eligible": 0
+          }
+        },
+        {
+          "id": "sebi-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "sec-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 1
+        },
+        {
+          "id": "fed-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 1
+        },
+        {
+          "id": "ifrs-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "audit-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        }
+      ],
+      "fallback_reached": 1,
+      "new": 1,
+      "new_this_run": 1,
+      "ai": "used",
+      "lookback_days": 3,
+      "daily_ids": [],
+      "selection_version": 3,
+      "evidence": {
+        "attempted": 1,
+        "article": 0,
+        "snippet": 1,
+        "headline": 24
+      },
+      "candidates": 25,
+      "shortlisted": 25,
+      "ai_assessed": 25,
+      "noise": 24,
+      "archive_only": 1,
+      "ai_enriched_daily": 0
     }
   ],
   "rejected": [
@@ -3441,6 +3616,102 @@
     {
       "id": "e0e15db8cd4f1039497a",
       "date": "2026-12-17"
+    },
+    {
+      "id": "da9ec0a9fa9665975237",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "27cdb90f09dec054315c",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "b68ed656ed10dac73134",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "c097a7b8da50841e725c",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "f8d77043f2eec7cfe285",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "0fd0ff4ffc293e65274b",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "f18c36f98024d8816e1f",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "c54c56e2d79fc2b32615",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "b0314de92791e58e9256",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "6f6c154a2f2912d552c3",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "654cf1063ffe8c357841",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "643e8386e1316295e2e0",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "1f87fbd3cc5e3e12ae55",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "1ec28a527684f0352c2b",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "789adfe0f0e3a06dc0c7",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "32d64235c2333540e309",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "c5bbfab05a94ecdacfd7",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "7bc5c675290fb86bc1ca",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "b6a0aa49d09cf70b6d44",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "e0926c4c0d1bb74a2e8a",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "cda2ce0772eb2dad82bc",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "597ecea18480c9d7d9ce",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "43a125a27fd64e2e61a3",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "5f8496f2060595635bab",
+      "date": "2026-12-18"
     }
   ],
   "reports": {
