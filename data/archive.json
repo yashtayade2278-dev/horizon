@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "e58c07d6b5f7dbc3b10a",
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "publisher": "SEC",
+      "published": "2026-12-19T02:42:39+05:30",
+      "category": "Regulatory Watch",
+      "tier": "publisher",
+      "score": 68,
+      "priority": "Moderate",
+      "summary": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
+      "why": "Relevant for professionals tracking global market regulation trends and market structure evolution.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "sec-direct",
+      "source_basis": "Direct publisher",
+      "evidence_status": "Publisher page excerpt",
+      "keyword_score": 76,
+      "original_category": "Regulatory Watch",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        7,
+        8,
+        5,
+        7,
+        7
+      ],
+      "selection_reason": "SEC amended rules to rescind Regulation NMS Rules 611 and 610(e), shifting towards market-based execution solutions.",
+      "source_safeguard": false,
+      "reported_update": "The SEC adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS, removing trade-through restrictions and locking quotations rules due to evolved market structures.",
+      "archived_on": "2026-12-19"
+    },
+    {
       "id": "e93228b1ed12596d41fd",
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
@@ -3462,6 +3496,147 @@
       "noise": 24,
       "archive_only": 1,
       "ai_enriched_daily": 0
+    },
+    {
+      "date": "2026-12-19",
+      "time": "2026-12-19T13:51:34.819805+05:30",
+      "successful": 17,
+      "total": 18,
+      "sources": [
+        {
+          "id": "ai-finance",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 25
+        },
+        {
+          "id": "ai-official",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 4
+        },
+        {
+          "id": "reporting",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 14
+        },
+        {
+          "id": "audit",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 2
+        },
+        {
+          "id": "reg-icai",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 8
+        },
+        {
+          "id": "reg-india",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 3
+        },
+        {
+          "id": "reg-global",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "technology",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "corporate",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "economy",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "career",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "ms-powerbi",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 2
+        },
+        {
+          "id": "rbi-direct",
+          "ok": false,
+          "tier": "publisher",
+          "error": "Invalid RSS/XML",
+          "fallback": {
+            "id": "rbi-direct-fallback",
+            "ok": true,
+            "tier": "discovery",
+            "eligible": 0
+          }
+        },
+        {
+          "id": "sebi-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "sec-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 2
+        },
+        {
+          "id": "fed-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 1
+        },
+        {
+          "id": "ifrs-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "audit-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        }
+      ],
+      "fallback_reached": 1,
+      "new": 1,
+      "new_this_run": 1,
+      "ai": "used",
+      "lookback_days": 3,
+      "daily_ids": [],
+      "selection_version": 3,
+      "evidence": {
+        "attempted": 1,
+        "article": 1,
+        "snippet": 0,
+        "headline": 20
+      },
+      "candidates": 21,
+      "shortlisted": 21,
+      "ai_assessed": 21,
+      "noise": 20,
+      "archive_only": 1,
+      "ai_enriched_daily": 0
     }
   ],
   "rejected": [
@@ -3712,6 +3887,86 @@
     {
       "id": "5f8496f2060595635bab",
       "date": "2026-12-18"
+    },
+    {
+      "id": "628a894402f8e492476f",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "533392991f27a9b02aa1",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "a42a5860186786d1f3be",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "c4dd6168bad2c00c7ad5",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "c2609c365def5d14de21",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "dc3127b8d9b597942dd4",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "29a03ef01f62b167666f",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "a0df779e8fc98ae76ed6",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "279388479a653ada88fa",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "21980c818f6036ba3454",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "4857ca0a5c3deec8dccd",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "97dcc3e94a1e720476ed",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "bd9c14c01717a1089ac4",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "5ddd09f738970e9eabf9",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "4990307e6e473a771b06",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "659f0e29710f59b5e7e4",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "8dcdbec0065520592326",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "a38f7fe94b4cf05a8571",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "43e6b75143d3a09b25a8",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "b763b94bb82e33b36828",
+      "date": "2026-12-19"
     }
   ],
   "reports": {
