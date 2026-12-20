@@ -1,6 +1,39 @@
 {
   "entries": [
     {
+      "id": "5b38118ef829ce7243ba",
+      "title": "Sustainability Reporting, Auditing and Assurance: A path to the Green Economy",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT1R6Sm9reDBFc2duZHdzVzJNRjZiN3hoakVUN0tOeThlN1B1Yy1UVy1xb1d0bFlwNkZYUWZ2dEtzQllKZ21lbXRZS0wtd2NQZ1JJQm5sdGs1Wm1OTGNTa0tuQlE4QTEyb2RSRERzWGJIdWFpUlE5NFc2RjVGMzhnZFp5dVZ2Zmxyb3JMbjZJdU14Z3JLSE44dUFaem90TnI3dV9NVnFNMS1namREUF96NTk2UEJ6eUxHdEE?oc=5",
+      "publisher": "ICAI",
+      "published": "2026-12-19T18:12:49+05:30",
+      "category": "Audit & Risk",
+      "tier": "discovery",
+      "score": 65,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "Relevant for chartered accountants looking to build competencies in ESG assurance frameworks.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-icai",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "keyword_score": 52,
+      "original_category": "Regulatory Watch",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        7,
+        7,
+        6,
+        7,
+        4
+      ],
+      "selection_reason": "ICAI publication regarding sustainability reporting, auditing, and assurance.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-20"
+    },
+    {
       "id": "e58c07d6b5f7dbc3b10a",
       "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
@@ -3637,6 +3670,147 @@
       "noise": 20,
       "archive_only": 1,
       "ai_enriched_daily": 0
+    },
+    {
+      "date": "2026-12-20",
+      "time": "2026-12-20T14:06:37.313699+05:30",
+      "successful": 17,
+      "total": 18,
+      "sources": [
+        {
+          "id": "ai-finance",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 19
+        },
+        {
+          "id": "ai-official",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 2
+        },
+        {
+          "id": "reporting",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 11
+        },
+        {
+          "id": "audit",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "reg-icai",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 7
+        },
+        {
+          "id": "reg-india",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 3
+        },
+        {
+          "id": "reg-global",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "technology",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "corporate",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "economy",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "career",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "ms-powerbi",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "rbi-direct",
+          "ok": false,
+          "tier": "publisher",
+          "error": "Invalid RSS/XML",
+          "fallback": {
+            "id": "rbi-direct-fallback",
+            "ok": true,
+            "tier": "discovery",
+            "eligible": 0
+          }
+        },
+        {
+          "id": "sebi-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "sec-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 1
+        },
+        {
+          "id": "fed-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 1
+        },
+        {
+          "id": "ifrs-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "audit-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        }
+      ],
+      "fallback_reached": 1,
+      "new": 1,
+      "new_this_run": 1,
+      "ai": "used",
+      "lookback_days": 3,
+      "daily_ids": [],
+      "selection_version": 3,
+      "evidence": {
+        "attempted": 0,
+        "article": 0,
+        "snippet": 0,
+        "headline": 2
+      },
+      "candidates": 2,
+      "shortlisted": 2,
+      "ai_assessed": 2,
+      "noise": 1,
+      "archive_only": 1,
+      "ai_enriched_daily": 0
     }
   ],
   "rejected": [
@@ -3967,6 +4141,10 @@
     {
       "id": "b763b94bb82e33b36828",
       "date": "2026-12-19"
+    },
+    {
+      "id": "31302bd00f637dc37760",
+      "date": "2026-12-20"
     }
   ],
   "reports": {
@@ -4059,100 +4237,175 @@
       "key": "monthly:2026-12",
       "kind": "monthly",
       "start": "2026-12-01",
-      "end": "2026-12-13",
+      "end": "2026-12-20",
       "complete": false,
       "coverage": {
-        "days_logged": 1,
-        "days_in_period": 13,
-        "partial_days": 1,
-        "fallback_days": 1
+        "days_logged": 7,
+        "days_in_period": 20,
+        "partial_days": 7,
+        "fallback_days": 7
       },
-      "archive_count": 36,
+      "archive_count": 51,
       "domains": {
-        "Regulatory Watch": 9,
-        "Corporate Intelligence": 1,
-        "Audit & Risk": 2,
-        "Finance & Accounting": 10,
-        "Technology & Analytics": 3,
-        "AI & Automation": 10,
-        "Economy & Markets": 1
+        "Audit & Risk": 5,
+        "Regulatory Watch": 14,
+        "Economy & Markets": 2,
+        "AI & Automation": 12,
+        "Technology & Analytics": 6,
+        "Finance & Accounting": 11,
+        "Corporate Intelligence": 1
       },
-      "generated_on": "2026-12-13",
+      "generated_on": "2026-12-20",
       "sample_ids": [
-        "08c0dced497c342f3049",
-        "504a86bb237bb082e63d",
+        "08d9572bcca34be1547d",
+        "2ee059bb5c71a80321ee",
         "c994b8d692fe979d1b6e",
         "9370b10ab1010e96cf36",
         "0fd4280965422a608b2f",
         "4eb0714255e78c0c7f3e",
         "eac49986e6733552cd0c",
+        "08c0dced497c342f3049",
+        "9e293ac8ae47c2eeed02",
+        "a903cd9d07253b6d0a6a",
+        "7415e9c1b841cbdfab1f",
+        "504a86bb237bb082e63d",
         "3be98410a8813a3cecff",
+        "38d218128a0478403a59",
+        "e58c07d6b5f7dbc3b10a",
+        "003654b9e49a3f18db0a",
         "5a2c5ac7e26f47222344",
         "1772b7242c151cfcd652",
+        "7925539256b5ec097440",
+        "381a8c5e817a42f8b60b",
+        "d6ac980b56a8177df8be",
         "e059416355a69f33c490",
         "dfb9e66875ebc1ce52df",
         "9d58a3062209c0a5359e",
         "163726c1bfa63ef090e8",
         "c2b5beb7105a3eaf5977",
-        "9c15f0c7fc8188e30260",
-        "5db1374ef32e25653dc5",
-        "c9a68e065c6561c163a5",
-        "54dcd68722fc59b456b7",
-        "197c8dc95c16f82caba6",
-        "2167996231fdde352ea5",
-        "73ffa2aa47bf41e0922f",
-        "2e28178146b5e689bb41",
-        "229988c70680faea3e9e",
-        "596e3b63c960b21350f4",
-        "d0e8198c247345d36cd5",
-        "4440ab904be3c0db9832",
-        "bcb68dfe386979a23482"
+        "5b38118ef829ce7243ba",
+        "e93228b1ed12596d41fd"
       ],
       "mode": "AI",
       "insights": [
         {
           "kind": "Theme",
-          "title": "Convergence of Global Financial and Sustainability Standards",
-          "text": "Standard-setting bodies and advisory firms are actively addressing the implementation and integration of major reporting changes, including IFRS 18 for financial performance, IFRS 20 for regulatory assets and liabilities, and efforts to unify ESRS and ISSB sustainability reporting frameworks.",
+          "title": "Executive Accountability in AI-Assisted Financial Reporting",
+          "text": "Regulatory messaging across jurisdictions stresses that corporate entities and financial institutions maintain ultimate accountability for automated and AI-assisted financial reports, as emphasized by statements from the SEC Chief Accountant (0fd4280965422a608b2f, 1772b7242c151cfcd652) and RBI governance expectations (9370b10ab1010e96cf36).",
           "ids": [
-            "9d58a3062209c0a5359e",
-            "163726c1bfa63ef090e8",
-            "c2b5beb7105a3eaf5977",
-            "54dcd68722fc59b456b7"
+            "0fd4280965422a608b2f",
+            "9370b10ab1010e96cf36",
+            "1772b7242c151cfcd652"
           ]
         },
         {
           "kind": "Deep dive",
-          "title": "Agentic Tooling Integration in Analytics",
-          "text": "Power BI Desktop has introduced native discovery and launching capabilities for agentic authoring when working with Power BI Projects in VS Code. This integration streamlines local project editing workflows, bridging desktop visualization design with external code repositories.",
+          "title": "Transition from Standalone Power BI Copilot to Fabric",
+          "text": "Microsoft's retirement of standalone Power BI Copilot in favor of Microsoft Copilot in Power BI and Fabric (preview) scheduled for January 15, 2027 (3be98410a8813a3cecff), combined with native agentic authoring launchers for VS Code (504a86bb237bb082e63d), requires analytics teams to migrate their embedded prompt workflows and adjust licensing models.",
           "ids": [
-            "504a86bb237bb082e63d"
+            "504a86bb237bb082e63d",
+            "3be98410a8813a3cecff"
           ]
         },
         {
           "kind": "Interview topic",
-          "title": "Impact of New Financial Performance Presentation Standards",
-          "text": "What are the primary operational challenges companies face when restructuring their statement of profit or loss under IFRS 18 compared to legacy presentation formats?",
+          "title": "Internal Controls for AI-Generated Financial Statements",
+          "text": "What specific internal control frameworks should an audit committee implement to validate financial statements and disclosures generated or assisted by artificial intelligence tools?",
           "ids": [
-            "9d58a3062209c0a5359e",
-            "2167996231fdde352ea5",
-            "54dcd68722fc59b456b7"
+            "0fd4280965422a608b2f",
+            "1772b7242c151cfcd652"
           ]
         },
         {
           "kind": "Watch next",
-          "title": "SEBI Review of ESG Rating Providers",
-          "text": "Monitor the progression of SEBI's consultation paper on reviewing the regulatory framework for ESG Rating Providers to understand future compliance obligations for sustainability assurance advisory.",
+          "title": "Migration Pathways for Microsoft Copilot Integration",
+          "text": "Track organizational readiness and license provisioning shifts ahead of the January 15, 2027 deadline for retiring standalone Power BI Copilot in favor of Microsoft Copilot in Fabric (3be98410a8813a3cecff).",
           "ids": [
-            "229988c70680faea3e9e"
+            "3be98410a8813a3cecff"
           ]
         },
         {
           "kind": "Practical exploration",
-          "title": "Power BI Project (PBIP) VS Code Integration Review",
-          "text": "Spend 60 minutes exploring Power BI Desktop's new VS Code integration launcher for Power BI Projects to understand how local file structures facilitate external version control and agentic authoring workflows.",
+          "title": "Reviewing Power BI Desktop Agentic Launchers",
+          "text": "Spend 60 minutes reviewing the new agentic authoring launcher integration with Power BI Projects (PBIP) and VS Code to assess how local project version control can improve dashboard deployment pipelines.",
           "ids": [
             "504a86bb237bb082e63d"
+          ]
+        }
+      ],
+      "status": ""
+    },
+    "weekly:2026-12-13": {
+      "key": "weekly:2026-12-13",
+      "kind": "weekly",
+      "start": "2026-12-13",
+      "end": "2026-12-19",
+      "complete": true,
+      "coverage": {
+        "days_logged": 6,
+        "days_in_period": 7,
+        "partial_days": 6,
+        "fallback_days": 6
+      },
+      "archive_count": 14,
+      "domains": {
+        "Audit & Risk": 3,
+        "Regulatory Watch": 4,
+        "Economy & Markets": 1,
+        "AI & Automation": 2,
+        "Technology & Analytics": 3,
+        "Finance & Accounting": 1
+      },
+      "generated_on": "2026-12-20",
+      "sample_ids": [
+        "08d9572bcca34be1547d",
+        "2ee059bb5c71a80321ee",
+        "7925539256b5ec097440",
+        "381a8c5e817a42f8b60b",
+        "e93228b1ed12596d41fd",
+        "0c994901e984d1927638",
+        "9e293ac8ae47c2eeed02",
+        "a903cd9d07253b6d0a6a",
+        "38d218128a0478403a59",
+        "e58c07d6b5f7dbc3b10a",
+        "003654b9e49a3f18db0a",
+        "d6ac980b56a8177df8be",
+        "5b38118ef829ce7243ba",
+        "e5248474e5979a4bce24"
+      ],
+      "mode": "AI",
+      "insights": [
+        {
+          "kind": "Theme",
+          "title": "Corporate Governance and Beneficial Ownership Enforcement",
+          "text": "Regulatory bodies have intensified scrutiny on transparency, as highlighted by SEC settled charges against RTW Investments for hidden beneficial ownership stakes and hedging during contested director elections (08d9572bcca34be1547d), aligning with concurrent updates in capital markets and vaulting frameworks such as SEBI's Electronic Gold Receipts guidelines (38d218128a0478403a59).",
+          "ids": [
+            "08d9572bcca34be1547d",
+            "38d218128a0478403a59"
+          ]
+        },
+        {
+          "kind": "Deep dive",
+          "title": "Power BI Desktop App-Building Capabilities",
+          "text": "Microsoft's introduction of Power BI Desktop for Apps allows finance teams to generate custom analytical applications directly from trusted semantic models using conversational descriptions and chat refinement, streamlining reporting workflows in Pro workspaces (a903cd9d07253b6d0a6a).",
+          "ids": [
+            "a903cd9d07253b6d0a6a"
+          ]
+        },
+        {
+          "kind": "Interview topic",
+          "title": "Schedule 13D Compliance in Proxy Contests",
+          "text": "How do investment advisers ensure proper disclosure of hidden beneficial ownership positions and hedging strategies during contested director elections to comply with Schedule 13D mandates?",
+          "ids": [
+            "08d9572bcca34be1547d"
+          ]
+        },
+        {
+          "kind": "Watch next",
+          "title": "Adoption of ICAI ESG Assurance Frameworks",
+          "text": "Monitor upcoming implementation guidelines and practical toolkits from ICAI regarding sustainability reporting, auditing, and assurance for the green economy (5b38118ef829ce7243ba).",
+          "ids": [
+            "5b38118ef829ce7243ba"
           ]
         }
       ],
@@ -4161,55 +4414,68 @@
   },
   "dossier": {
     "scope": "rolling-365",
-    "start": "2025-12-14",
-    "end": "2026-12-13",
+    "start": "2025-12-21",
+    "end": "2026-12-20",
     "complete": false,
-    "generated_on": "2026-12-13",
-    "archive_count": 36,
+    "generated_on": "2026-12-20",
+    "archive_count": 51,
     "domains": {
-      "Regulatory Watch": 9,
-      "Corporate Intelligence": 1,
-      "Audit & Risk": 2,
-      "Finance & Accounting": 10,
-      "Technology & Analytics": 3,
-      "AI & Automation": 10,
-      "Economy & Markets": 1
+      "Audit & Risk": 5,
+      "Regulatory Watch": 14,
+      "Economy & Markets": 2,
+      "AI & Automation": 12,
+      "Technology & Analytics": 6,
+      "Finance & Accounting": 11,
+      "Corporate Intelligence": 1
     },
     "coverage": {
-      "days_logged": 1,
+      "days_logged": 7,
       "days_in_period": 365,
-      "partial_days": 1,
-      "fallback_days": 1
+      "partial_days": 7,
+      "fallback_days": 7
     },
     "timeline": [
       {
         "month": "2026-12",
-        "count": 36,
-        "priority_count": 4,
+        "count": 51,
+        "priority_count": 10,
         "ids": [
-          "08c0dced497c342f3049",
-          "504a86bb237bb082e63d",
+          "08d9572bcca34be1547d",
+          "2ee059bb5c71a80321ee",
           "c994b8d692fe979d1b6e",
           "9370b10ab1010e96cf36"
         ]
       }
     ],
     "sample_ids": [
-      "08c0dced497c342f3049",
-      "504a86bb237bb082e63d",
+      "08d9572bcca34be1547d",
+      "2ee059bb5c71a80321ee",
       "c994b8d692fe979d1b6e",
-      "3be98410a8813a3cecff",
-      "5a2c5ac7e26f47222344",
+      "08c0dced497c342f3049",
+      "9e293ac8ae47c2eeed02",
       "9370b10ab1010e96cf36",
       "0fd4280965422a608b2f",
       "4eb0714255e78c0c7f3e",
+      "e93228b1ed12596d41fd",
       "eac49986e6733552cd0c",
+      "a903cd9d07253b6d0a6a",
+      "7415e9c1b841cbdfab1f",
+      "504a86bb237bb082e63d",
+      "3be98410a8813a3cecff",
+      "38d218128a0478403a59",
+      "e58c07d6b5f7dbc3b10a",
+      "003654b9e49a3f18db0a",
+      "5a2c5ac7e26f47222344",
       "1772b7242c151cfcd652",
+      "7925539256b5ec097440",
+      "381a8c5e817a42f8b60b",
+      "d6ac980b56a8177df8be",
       "e059416355a69f33c490",
       "dfb9e66875ebc1ce52df",
       "9d58a3062209c0a5359e",
       "163726c1bfa63ef090e8",
       "c2b5beb7105a3eaf5977",
+      "5b38118ef829ce7243ba",
       "9c15f0c7fc8188e30260",
       "5db1374ef32e25653dc5",
       "c9a68e065c6561c163a5",
@@ -4217,7 +4483,9 @@
       "197c8dc95c16f82caba6",
       "2167996231fdde352ea5",
       "73ffa2aa47bf41e0922f",
+      "0c994901e984d1927638",
       "2e28178146b5e689bb41",
+      "e5248474e5979a4bce24",
       "229988c70680faea3e9e",
       "596e3b63c960b21350f4",
       "d0e8198c247345d36cd5",
@@ -4227,14 +4495,11 @@
       "df7d1ddc3abcd63a9961",
       "aade41687254bdb37a70",
       "5aa819501e940c0f292b",
-      "614d86b3ecc8485a83c6",
-      "47c87458f3794007e0f4",
-      "a63b962e543344e59775",
-      "52b41dff491fc8f267f7"
+      "614d86b3ecc8485a83c6"
     ],
     "mode": "Archive overview",
     "items": [],
-    "last_attempt": "2026-12-13",
+    "last_attempt": "2026-12-20",
     "refresh_status": "AI dossier unavailable: HTTPError"
   },
   "legacy_dossier": {
