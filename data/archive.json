@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "16b0fb14bf0e006468a8",
+      "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+      "publisher": "SEC",
+      "published": "2026-12-21T22:22:41+05:30",
+      "category": "Audit & Risk",
+      "tier": "publisher",
+      "score": 62,
+      "priority": "Moderate",
+      "summary": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
+      "why": "Highlights severe valuation, governance, and compliance risks related to hidden brokerage fees and kickbacks in fund management structures.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "sec-direct",
+      "source_basis": "Direct publisher",
+      "evidence_status": "Publisher page excerpt",
+      "keyword_score": 76,
+      "original_category": "Regulatory Watch",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        7,
+        6,
+        5,
+        6,
+        7
+      ],
+      "selection_reason": "SEC charged firms and executives in a $68 million ETF fraud involving undisclosed brokerage costs and kickbacks.",
+      "source_safeguard": false,
+      "reported_update": "The SEC charged Broad Street Capital Markets, SRN Advisors, and executives for orchestrating a scheme overcharging ETFs for trading costs and paying kickbacks.",
+      "archived_on": "2026-12-22"
+    },
+    {
       "id": "37d193528de936b1d2bc",
       "title": "Under E-Pay Tax → Foreign Assets of Small Taxpayers Disclosure Scheme 2026 - User Manual",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZlZlU2J2ZzFKbmRhUFRMUzRqX1pFYlVmTHJ1d1lKLTlSRFNoencyMDMxLTJpVldHdURBLVhESEFSaUI5VzBnZ05YcFA4U2dlRUc3SDNVbUdhOGVqZFZlVFR0QUMzRHp1RC1KMzZaUm1ubmZiVjYtLS1YWE1DeEU3My1SS0cycnBfUVViRXM3M2lsa0RDQ0dOYWhBRVd0RlllTEw2QjYtZw?oc=5",
@@ -4221,6 +4255,147 @@
       "noise": 1,
       "archive_only": 4,
       "ai_enriched_daily": 4
+    },
+    {
+      "date": "2026-12-22",
+      "time": "2026-12-22T14:53:36.306184+05:30",
+      "successful": 17,
+      "total": 18,
+      "sources": [
+        {
+          "id": "ai-finance",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 5
+        },
+        {
+          "id": "ai-official",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "reporting",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 11
+        },
+        {
+          "id": "audit",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "reg-icai",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 6
+        },
+        {
+          "id": "reg-india",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 2
+        },
+        {
+          "id": "reg-global",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "technology",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "corporate",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "economy",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "career",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "ms-powerbi",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "rbi-direct",
+          "ok": false,
+          "tier": "publisher",
+          "error": "Invalid RSS/XML",
+          "fallback": {
+            "id": "rbi-direct-fallback",
+            "ok": true,
+            "tier": "discovery",
+            "eligible": 0
+          }
+        },
+        {
+          "id": "sebi-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "sec-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 2
+        },
+        {
+          "id": "fed-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "ifrs-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "audit-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        }
+      ],
+      "fallback_reached": 1,
+      "new": 1,
+      "new_this_run": 1,
+      "ai": "used",
+      "lookback_days": 3,
+      "daily_ids": [],
+      "selection_version": 3,
+      "evidence": {
+        "attempted": 1,
+        "article": 1,
+        "snippet": 0,
+        "headline": 9
+      },
+      "candidates": 10,
+      "shortlisted": 10,
+      "ai_assessed": 10,
+      "noise": 9,
+      "archive_only": 1,
+      "ai_enriched_daily": 0
     }
   ],
   "rejected": [
@@ -4559,6 +4734,42 @@
     {
       "id": "95618cc1759ab47a29d8",
       "date": "2026-12-21"
+    },
+    {
+      "id": "b5051ae9d1beb46e39e0",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "5334c83b9062e6df7793",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "dd72dbcf3d7371b68342",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "b74bcdb2f70e08b34797",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "a9c1957ad92301799f2a",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "d6bb49c18c27a9144909",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "1e3cfb76bb09cf28d550",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "720087dff2a12ac42424",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "ad2500e71860f3b6e6f0",
+      "date": "2026-12-22"
     }
   ],
   "reports": {
