@@ -1,6 +1,204 @@
 {
   "entries": [
     {
+      "id": "cbd4048c1cccd24e73d8",
+      "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQemR6cmNmME1va0cyb3FtdkhuVU1OcTl5QTVtQlNiRTFibGVUOEx4dmU4MkY2RUwwRWxSZHhPaC1KZDVVWVJBel9xOUhuOTFXV0dxMFRORXpHQW05NTd2a2FyZWlwNU9VOHZ0Z1BWYnlRd0dnMGQxMnBQamFHNWhPTlRfRk5pVHJLR21zOU9TdkhQR3pKcW9GV2VHalVEdkQxbEg4SFJn?oc=5",
+      "publisher": "TaxGuru",
+      "published": "2026-12-25T10:53:32+05:30",
+      "category": "Audit & Risk",
+      "tier": "discovery",
+      "score": 77,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Mandates updated compliance frameworks for fintechs and payment operators.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 52,
+      "original_category": "Audit & Risk",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        8,
+        7,
+        8,
+        7
+      ],
+      "selection_reason": "New RBI operational governance directions for payment systems.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-25"
+    },
+    {
+      "id": "8a1ebcda881e2d60e75d",
+      "title": "RBI Payment System Rules: QR Codes, Offline Payments & More",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPM2h2aWFGSFNQQm5QUWx3VnFXWUtZMzBBVmlQOEkyeG5TVm9EQWNSc3ZQLW5pNW84aHMxN2U5TWNnYVRtYkM1NE9xS3ZtcmEwZzV3c3lWdU1xWmp5QXR4UkJLUTRXZWRvNUJ6OWtQMnN2QzhvdnU5OXNMdThDUUl3NVIxbEU2UDJsSEpzUjJ0QTBXNUNOalF4ODNLUzVWSmZQWXVoMzBTaWJKT0t2V3otTVVwUGt1eUkxRlV2VGZRZzRfLVdOaVItRW9qRTlVVGc5TlhVajU4YmJJaU9jTGdYS2s3YmdrcUcwaVFlVDRpbDNPd1E5SG5DcHd2YjZ1cEE?oc=5",
+      "publisher": "CAclubindia",
+      "published": "2026-12-25T10:43:00+05:30",
+      "category": "Audit & Risk",
+      "tier": "discovery",
+      "score": 69,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "Useful for compliance teams auditing digital transaction infrastructure.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 52,
+      "original_category": "Audit & Risk",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        7,
+        7,
+        7,
+        7,
+        6
+      ],
+      "selection_reason": "Summary of updated RBI payment system regulations covering QR codes and offline payments.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-25"
+    },
+    {
+      "id": "70fbce5431a0d282b1d3",
+      "title": "How RBI has redrawn the power equations at banks",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX29IZ2hESEJYMFBQRi15N2VEQmVrbXNKWktTOWtxV1UwQWhIOTBrVlpacE9TeUo5RklVZDVVck55S3N5UXQyeVp0VGU3bTdLYWo3OFUzbWVKZFUyZVR0QlpYYklqb2pqd2VBZ2VsQUwydlJMRzI1OWp6Z0FDUzZEbGF2V0E3bl9la3RQR2M3M05kb1d3RTYtVV9YVll1LXZyMU42Wkh2cjBiaHBNeDhKU21jV2g1d9IBvAFBVV95cUxPblMxX25zZWVaWUZCUjJyMWxuQmFHNXdWcGpHOXFmajN4MlFXeDhlS3A3ZWxMbmxVZlZEODRTYS0zUjZYRWlkZ3lBek1oaE04U1VYN0FQRDdpLXRGWWFuZkd5UU5WRjlKS3JqUUhKdzBsYS1mVll6VnZNLU1zVW9CY2ZHMzVDaUY0ZzNYalU3N1dERE1Vc3J3WVpaQkdDVmo4VnRkeWxjalVFM2VnZXhHSEFWM21QZkRsaXROMQ?oc=5",
+      "publisher": "The Financial Express",
+      "published": "2026-12-25T07:56:13+05:30",
+      "category": "Audit & Risk",
+      "tier": "discovery",
+      "score": 57,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 52,
+      "original_category": "Audit & Risk",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        6,
+        6,
+        5,
+        6,
+        5
+      ],
+      "selection_reason": "Editorial commentary on structural governance changes and power dynamics in Indian banks.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-25"
+    },
+    {
+      "id": "c507d1a6714866e00615",
+      "title": "Transitioning to Ind AS 118: New Accounting Standard for Financial Reporting Effective 1 April 2027",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTWp5YzU2QThJd2JyajlwWGVSZm15a2t2eHpqZ05YLWNTYUEtaUFmLV9uY1M3SVl3OF9KNk16N0hLLXBvQ3JuUURzdmNPYW16d1BscFlWSzlZUmUyN2huUVZGR3dLeGdvb2VfdlJMTmxJOFl5TW9JVklsV3JEZ3RMQTljTVhmdV9jV2dJZ2U0TVB5Snh0TTJ2SlQ4bHI1b1R3cU1tSnNFZ21aelhY?oc=5",
+      "publisher": "India Briefing",
+      "published": "2026-12-24T18:42:39+05:30",
+      "category": "Finance & Accounting",
+      "tier": "discovery",
+      "score": 82,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Impacts long-term revenue recognition and accounting policies for reporting entities.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reporting",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 86,
+      "original_category": "Finance & Accounting",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        9,
+        8,
+        8,
+        7
+      ],
+      "selection_reason": "Ind AS standard transition requires advance preparation for financial reporting adjustments.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-25"
+    },
+    {
+      "id": "b9370ad8c8c462bbee7c",
+      "title": "Responsible AI in Finance: Understanding the RBI’s RAAI Guidance, 2026",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXVWMmZNRXF4VmhNYmRYelZwTU1SWHdQX0s4aHBVZGNZb3RmejhnMlJidDJlVkhwVWYwd2FxZzY5WlhoUGpyNmFLemxGYzhXUXFLc1NlQWtWY1Rfa1Y3SHBObXgzZUxIazNwbU5FUVkxbDIwSFpDbW4zYWhjQ09QS1hsVzZLanRtVW9idm5WM3NUZnZId0Z4OWRwRkhzNzR3UmJYdXRfcw?oc=5",
+      "publisher": "IndiaLaw LLP",
+      "published": "2026-12-24T15:48:47+05:30",
+      "category": "Audit & Risk",
+      "tier": "discovery",
+      "score": 77,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Provides critical compliance baselines for deploying AI models within financial institutions.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 60,
+      "original_category": "Audit & Risk",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        8,
+        7,
+        8,
+        7
+      ],
+      "selection_reason": "Analysis of RBI's Responsible AI guidance for the financial sector.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-25"
+    },
+    {
+      "id": "3f735c0523704b5f99df",
+      "title": "RBI’s Revised Bank Governance Framework: Key Changes for CROs, CCOs, and Internal Audit Heads",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcFI1bjJETnQyM1IxcjN3SzFCaGxSYUszeHBocy1RYUh2aXoxZ3p2ZmhWWEI1alhtRXIyOFFENHJqd2RLWlRRZS1GblJWTi1CaWlNUkdMQVpCR0NXV3FvbVZYaXV5YkdTbmF5cC1iQjdwTUN2WWNBd0tHWm92UUJvQ2hydFJjcUtJU2k5Z3FVQmRCaTI5TUxpMnNUY09kVjZUUVNDSnlkRUU5OHh4X3FuV200cHF2ZENjWm5ZTFBrUXE4dWtTNFFrRDA0ZTVZMjdX0gHWAUFVX3lxTE1XRFVIbU45X3BOVzZiNWs3c0l0QkpJbVNNQ05XdDk2YjhTVS02bm1wOEhCdGptRDg2YzkyNXk5Z1Fhc3NGM3ItWVpubFB1V29yaFNvcG5wbW1VLU5WeTlzQW9nTDZ4X2E4Z1QxemtaWDNtM2U5VEJnS29memhGSGR2TkJ4d292SE5MOE5uNE5FWlZ1N3I1WGkxQU5WSDZQVy1neWNWR3NaWUZPcVJhMDhFenk1RjM5ZzVkdGxmZkNNRTVxRzBaMEVNX010VlY5UktGZDlZTWc?oc=5",
+      "publisher": "PSU India",
+      "published": "2026-12-24T12:39:45+05:30",
+      "category": "Audit & Risk",
+      "tier": "discovery",
+      "score": 77,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Redefines risk management independence and reporting accountability within regulated banks.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 80,
+      "original_category": "Audit & Risk",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        8,
+        7,
+        8,
+        7
+      ],
+      "selection_reason": "Revised bank governance frameworks alter reporting lines for CROs and internal auditors.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-25"
+    },
+    {
       "id": "fc4a5c4cddb9ae70ba59",
       "title": "RBI Bars Banks From Outsourcing Risk, Compliance And Audit Functions",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdkUyNnk0YlNFQ1lVYzIyVFVkVUJJVklobFhZU3FjNld0a3dFQjV0TVJGb2R1ZFd2V2dTZlY1LVl0RjBhSzdmLWVodmtKZTRidVlQR3MzWnhHNmFzU19YeE5TQjRQVEhuajhBaDBEYWI2QzZUamllc09obmRZTEhUdGtXNmdkdjZNdjRqXzA0bkhKcklYUS02bklXYkhVWWd1VWtHdWp6NTMxaDdPR2tOZw?oc=5",
@@ -133,6 +331,72 @@
       "archived_on": "2026-12-24"
     },
     {
+      "id": "b5a51ddd25e708bec8df",
+      "title": "RBI Bars Banks, NBFCs from Linking Risk Staff Pay to Profit",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50M3Q2cmZmWnNVSmtFcHJfcDR3ZTNLNlFkQUZ6M01KeWZJY2tWbTliUmtOanJPRU40ODM5djF1SU5YeU5NYTZEa3FKZF9oNzlfN0hMZEZqSV9Eam1LNmJmaVYwYlZKRklzZHoteUJPUkE1N0h6?oc=5",
+      "publisher": "Adda247",
+      "published": "2026-12-23T12:15:06+05:30",
+      "category": "Audit & Risk",
+      "tier": "discovery",
+      "score": 79,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Removes conflict of interest in risk management structures across banking entities.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 60,
+      "original_category": "Audit & Risk",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        8,
+        8,
+        8,
+        7
+      ],
+      "selection_reason": "Regulatory restriction preventing banks from linking risk staff remuneration directly to profits.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-25"
+    },
+    {
+      "id": "dff1455dbffcafbafd7f",
+      "title": "RBI Notification No. RBI/DOR/2026-27/344 - All India Financial Institutions: risk, compliance and audit function rules",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbVBPaWVrdEwzWm1PYnJ0WDB1ekxOaUVMUGhyNjdXQU9uQWYydzZUUFFpWkpJU283dl90UV8yVUVxRFdEYjFXLUZiLUpuQTdmdWVNYVk0Wk5aUWUxcVhuZzFzQ1pjb3gta2ZWVm1DeFVvUXRFZU1uSG0xUE1sWkN3SnRsREMya0Z0dF9WazRKSmtTSXJ6azJIVEdqRk1RR1FYVVNKY1RGTW5hZ2xZTnd5SV9PR01WUnJqdHhjcF9sZ1JVemg3dmFaY3B3TFRfT1c1NkNQZ21kWGZWUThvUXhtSmROeTBIejhHZ2x3VWFLdjhTSW1WdzVtZWI4a0M?oc=5",
+      "publisher": "CAclubindia",
+      "published": "2026-12-23T10:14:00+05:30",
+      "category": "Audit & Risk",
+      "tier": "discovery",
+      "score": 77,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Internal auditors and risk professionals must align compliance structures with updated rules.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 86,
+      "original_category": "Audit & Risk",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        8,
+        7,
+        8,
+        7
+      ],
+      "selection_reason": "New RBI risk and compliance guidelines directly affect financial institution governance.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-25"
+    },
+    {
       "id": "a74bc94f7e8008f44581",
       "title": "Bank Boards Face Greater Responsibility Under RBI’s New Governance Framework",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15cVY3SGVlWFhLcWFzT2ZuQnd5eUZRYTB2UllFVzlXYml3eGV1NFdtQVVqOFNwZnV3MkFVZFBLZGlXLXFNMkNHaXVmOEhfV1hnYWZKaS1fMnhKY2RfaE5v?oc=5",
@@ -164,6 +428,39 @@
       "selection_reason": "Enhanced governance regulations increase fiduciary and oversight liabilities for bank boards.",
       "source_safeguard": false,
       "archived_on": "2026-12-23"
+    },
+    {
+      "id": "b92ca1332c4170dc189d",
+      "title": "Almirall scales agentic procurement support with Microsoft Copilot Studio",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRFY1UmNxVHdpNmYzQXBVWHR1eXRYM3htc25VVTFMSE1wSGsxbFU0Uk5QbU4wOGwtTzdnTzk3UXVIWjFUd3BPXzdMdG9PRG01d0NnQkhzNjAyY2tqWDBBeUpOb2NKTDRjNHhBcHRRUVpSaEk2dUEweVpsOExZSVdzeXpvZ05tbDZFQ0licA?oc=5",
+      "publisher": "Microsoft",
+      "published": "2026-12-23T09:43:08+05:30",
+      "category": "Technology & Analytics",
+      "tier": "discovery",
+      "score": 71,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Demonstrates practical enterprise automation patterns for procurement and supply chain functions.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "technology",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "keyword_score": 64,
+      "original_category": "Technology & Analytics",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        7,
+        7,
+        8,
+        7,
+        6
+      ],
+      "selection_reason": "Enterprise deployment of agentic AI procurement workflows using Microsoft tools.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-25"
     },
     {
       "id": "5f87c1493c2ca0e6d402",
@@ -230,6 +527,39 @@
       "selection_reason": "Overview of international trade and environmental tax implications.",
       "source_safeguard": false,
       "archived_on": "2026-12-24"
+    },
+    {
+      "id": "05adddd71f9d4ca1d46d",
+      "title": "A.M. Castle shortens its financial close by 20% with Microsoft Fabric",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaVo3R1dUUWR0MDBwREpDd0hjN096NV9uYWRmVm9hOXVXcG0wOF9qcVRCR0hGNm1KOUVTNWxvcWxodnk2S1ZKMFlpSnNaLW1aZmlLaEMyU0RmT2JnQnlra3lsM0RDUnVRVkdteWxhejZLOWg1RXJveV82dDVfMk8tV2pDamdjcHZhbTl6eTZNZEprUnJY?oc=5",
+      "publisher": "Microsoft",
+      "published": "2026-12-23T01:43:21+05:30",
+      "category": "Technology & Analytics",
+      "tier": "discovery",
+      "score": 71,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Highlights practical data architecture improvements for accelerating corporate reporting.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "technology",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "keyword_score": 52,
+      "original_category": "Technology & Analytics",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        7,
+        7,
+        8,
+        7,
+        6
+      ],
+      "selection_reason": "Case study on reducing financial close cycle times using analytics platforms.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-25"
     },
     {
       "id": "56a8eaeac5fec5cd8595",
@@ -824,6 +1154,39 @@
       "selection_reason": "Mandate requires banks to establish in-house risk, compliance, and audit units by specific timelines.",
       "source_safeguard": false,
       "archived_on": "2026-12-23"
+    },
+    {
+      "id": "5419d7f859f10ac70032",
+      "title": "RBI strengthens bank control functions; CROs, CCOs to report directly to Board",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM0VENjJpR1FNbGx0UDNxbEVpTWYxWEVJcmlzMnRTQXk3Skw2QjF5Yk5uQW5xRmcwbEgtdmRiSHhsaTNCLUNwaTdhczY0YzFVanRGUUlySkdTWUlIem5ZQ1A2d1lnMVVSZ0dHdktRczJ5dHF1Uk9LU2Jkd20tQnpYbVFvMnZiUVBEazQ5N0FhcjZnbjF5QmhwelVQOWpabFZzRFFEMGNMSkR2RDJlRXl4eEc3eHI3cEptalBWM2U0WVpoeDNnaGE3b05hb0ZVZTJsUm9j0gHYAUFVX3lxTE01MnRlbDZXd0NwaVhNcnNDa0FsTG9KTS1KcmdKb01pWm02R1loMjJld1RTUVdrRkhCM3VtMHlPUWcxM1JKUF9rRG9oQm9TbWpXTE5UNHg5WGFTdEJPUVotcXNZdzU3ZFdyallSUjJEYjlsLXo4elhHRmJNYlFtNG1rT3dTWHFOYTJBc3V6Qy1Ba05HdldTSFFfLXRIbDBiaDZIcGV5dlBHbVNwa0lhcDhZOFIybnNKRWNyc25pY0M4NGlwQjhsT2dRelJYYmxzVHg0d041M2tvUg?oc=5",
+      "publisher": "bfsi.economictimes.indiatimes.com",
+      "published": "2026-12-22T18:10:27+05:30",
+      "category": "Audit & Risk",
+      "tier": "discovery",
+      "score": 79,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Strengthens internal control authority by ensuring independent board communication lines.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 60,
+      "original_category": "Audit & Risk",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        8,
+        8,
+        8,
+        7
+      ],
+      "selection_reason": "Direct reporting mandate for bank control functions enhances governance accountability.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-25"
     },
     {
       "id": "a1e450074fc8ef124d04",
@@ -5743,6 +6106,153 @@
       "noise": 6,
       "archive_only": 8,
       "ai_enriched_daily": 2
+    },
+    {
+      "date": "2026-12-25",
+      "time": "2026-12-25T14:51:40.722993+05:30",
+      "successful": 16,
+      "total": 18,
+      "sources": [
+        {
+          "id": "ai-finance",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 7
+        },
+        {
+          "id": "ai-official",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "reporting",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 7
+        },
+        {
+          "id": "audit",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 27
+        },
+        {
+          "id": "reg-icai",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 5
+        },
+        {
+          "id": "reg-india",
+          "ok": false,
+          "tier": "discovery",
+          "error": "HTTP 429"
+        },
+        {
+          "id": "reg-global",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "technology",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 2
+        },
+        {
+          "id": "corporate",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "economy",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 2
+        },
+        {
+          "id": "career",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 2
+        },
+        {
+          "id": "ms-powerbi",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "rbi-direct",
+          "ok": false,
+          "tier": "publisher",
+          "error": "Invalid RSS/XML",
+          "fallback": {
+            "id": "rbi-direct-fallback",
+            "ok": true,
+            "tier": "discovery",
+            "eligible": 0
+          }
+        },
+        {
+          "id": "sebi-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "sec-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "fed-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "ifrs-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "audit-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        }
+      ],
+      "fallback_reached": 1,
+      "new": 11,
+      "new_this_run": 11,
+      "ai": "used",
+      "lookback_days": 3,
+      "daily_ids": [
+        "c507d1a6714866e00615",
+        "b5a51ddd25e708bec8df",
+        "b92ca1332c4170dc189d",
+        "5419d7f859f10ac70032",
+        "cbd4048c1cccd24e73d8"
+      ],
+      "selection_version": 3,
+      "evidence": {
+        "attempted": 0,
+        "article": 0,
+        "snippet": 0,
+        "headline": 16
+      },
+      "candidates": 16,
+      "shortlisted": 16,
+      "ai_assessed": 16,
+      "noise": 5,
+      "archive_only": 2,
+      "ai_enriched_daily": 5
     }
   ],
   "rejected": [
@@ -6169,6 +6679,26 @@
     {
       "id": "75817cb4b366575a7032",
       "date": "2026-12-24"
+    },
+    {
+      "id": "092cbfdb33a658cdf7e0",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "3a49d642eab6d2f99447",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "cbf29d447e6371bef412",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "5c31ec00154482811fb1",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "e1a096bfacff090999d9",
+      "date": "2026-12-25"
     }
   ],
   "reports": {
