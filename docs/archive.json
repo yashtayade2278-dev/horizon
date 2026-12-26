@@ -1,6 +1,72 @@
 {
   "entries": [
     {
+      "id": "99d3750d66b527c266d3",
+      "title": "RBI’s Digital Payment Rules Require Rs 100 for Refund Delays",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMkloOUVUVnBXV1NseElaYmpFQUJPSnFPWktuUXJSYUg5VVM0cDY5MU9KRFdmTEZSaUFCLWpmbTdLeTl4amF0cWoyWGxDcmRJU0ZFdndFSTYzMHhKQ1JvQ1c4ZTlna1NKUUk1T1dmTmkyUDJIUFgtN3BXdDg2M1VCdlltUlEtT2t5QW5QaURYT1dabHBIU0E?oc=5",
+      "publisher": "JournalArta",
+      "published": "2026-12-26T08:57:00+05:30",
+      "category": "Audit & Risk",
+      "tier": "discovery",
+      "score": 70,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Demands operational compliance checks on digital payment turnaround times and refund logs.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 52,
+      "original_category": "Audit & Risk",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "selection_reason": "Report on RBI digital payment rules requiring financial penalties for refund delays.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-26"
+    },
+    {
+      "id": "53a18480a9d318040fe7",
+      "title": "Framework for monitoring Financial Conglomerates",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96TFEyN2x4bUtRRlZaNmtCUUVjVGdpV3hScEhnYnJXbm1EVFlUX2V2UW1mX1E5ZGM2TzVSYnBtMDFSZjhCRGtWeUluT2g2QmpRYnpEU3BVMUZsYTNVX3dFaHlUbm0td3JZYWVaSS0wWk1QZGMwVVlCc0tLb0daZw?oc=5",
+      "publisher": "Reserve Bank of India",
+      "published": "2026-12-25T15:07:05+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 78,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Crucial for compliance and risk teams handling cross-entity financial structures.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-india",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "keyword_score": 52,
+      "original_category": "Regulatory Watch",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        8,
+        7,
+        8,
+        8
+      ],
+      "selection_reason": "RBI framework for monitoring financial conglomerates establishes new supervisory norms.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-26"
+    },
+    {
       "id": "cbd4048c1cccd24e73d8",
       "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQemR6cmNmME1va0cyb3FtdkhuVU1OcTl5QTVtQlNiRTFibGVUOEx4dmU4MkY2RUwwRWxSZHhPaC1KZDVVWVJBel9xOUhuOTFXV0dxMFRORXpHQW05NTd2a2FyZWlwNU9VOHZ0Z1BWYnlRd0dnMGQxMnBQamFHNWhPTlRfRk5pVHJLR21zOU9TdkhQR3pKcW9GV2VHalVEdkQxbEg4SFJn?oc=5",
@@ -395,6 +461,105 @@
       "selection_reason": "New RBI risk and compliance guidelines directly affect financial institution governance.",
       "source_safeguard": false,
       "archived_on": "2026-12-25"
+    },
+    {
+      "id": "e3fd041e55ed4e4ca8cb",
+      "title": "RBI Notification No. RBI/DOR/2026-27/341 - Payments banks: Board risk committee and control function rules",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZjc3R092bG5DN0lSS0VBN0VxSXl3UWZLY3BvbnZ6cmFjQ1piRThYb2Y3RG14d1UwaFlYS2tKQ1pNWm5ucm11cWR3bDFHMWlycEtrbzR0SF9ORDF1cEZOQ2VWZDlzb3ZheEtTS3VfNWFfcGhPTGt6UVRiM3V4S2ZzRHBldHMxNmdzbWZzLUVtY0J2VTdiTXI1ZVBSd3ljd0ZlQUxpQW9KTGVzUzRsR1k5amNvZzlvNU9kT3BHVnBiR2NBXzNSaFgtNU8yeEN6QXRDQ0hCTGxxdXllRmU0YVVmaUhkNWhuLXVfaERQd19R?oc=5",
+      "publisher": "CAclubindia",
+      "published": "2026-12-23T10:14:00+05:30",
+      "category": "Audit & Risk",
+      "tier": "discovery",
+      "score": 70,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Requires review of risk governance structures if advising or managing payments banks.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 80,
+      "original_category": "Audit & Risk",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "selection_reason": "New RBI rules for board risk committees and control functions in payments banks.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-26"
+    },
+    {
+      "id": "c52991fc2e738707334e",
+      "title": "RBI Notification No. RBI/DOR/2026-27/342 - Local area banks: rules for risk, compliance and audit functions",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeG1ZZ2JuaUo5dWxfcmdjWmdUN1Q5eXgxQkRXM1hHOENIZlNJOXBFNHBEbHlpRW03ZGJHM2FfTnB2MVBNWllUcG9vVzlIeDcwZzM5UVRfV244R0JZRjNyelZWcjl4SUpUN0c1VVFfTWZCV2t2Q3YxUFIyT3dlUHd6M0xxZ2tBenE0TWFyeUh5elNwWkZYR3otbnBGcGJTUmk3LWVpSE53cExINnpzdjF5Umd0UExhcFNTM3JPeXZ4MTlFeUQzT0ZTTUlZMlh2eWxwTTBkNUZKaHhFMWNaM2lxelM3cjRmaFRsRmNTYUtn?oc=5",
+      "publisher": "CAclubindia",
+      "published": "2026-12-23T10:14:00+05:30",
+      "category": "Audit & Risk",
+      "tier": "discovery",
+      "score": 68,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "Mandates alignment for internal audit scopes and compliance frameworks in local banks.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 80,
+      "original_category": "Audit & Risk",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        7,
+        7,
+        7,
+        6,
+        7
+      ],
+      "selection_reason": "RBI notification introduces new risk, compliance, and audit rules for local area banks.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-26"
+    },
+    {
+      "id": "328c2a254dbbfe19df9c",
+      "title": "RBI Notification No. RBI/DOR/2026-27/348 - Credit information companies: compliance and internal audit rules",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcEpVTjBXdmNzNmxrSGhGM2hhVmFLNXcxcXJoYldhS2RoQjd0SnhsVW9FYWx6bDZlU2RGQXlDelZIZnBNQk5JUF9hSUU4d0M2VDltU24tdnZrZHF6TDdaaGxqLXQyMVI2UWdfQUNOTkJUWDhyRm1SM2hvNWllcFdpdHIxYlBqd3gtc3NPdjZhUHVabi11T2xPa1JyVlZIS1FpMmt4ajFQOS1ZYnBzTTc5OERYb1lxMng0VFFHeVhJV1I1RHFqZ1U0N3cwLUFYaGEwdDJCa2FzSGlTaDVWLXZNdmhjRHFYb09ZRy12Qzd2NFU?oc=5",
+      "publisher": "CAclubindia",
+      "published": "2026-12-23T10:14:00+05:30",
+      "category": "Audit & Risk",
+      "tier": "discovery",
+      "score": 68,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "Impacts internal audit planning and statutory compliance testing for credit bureaus.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 72,
+      "original_category": "Audit & Risk",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        7,
+        7,
+        7,
+        6,
+        7
+      ],
+      "selection_reason": "RBI issues compliance and internal audit rules for credit information companies.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-26"
     },
     {
       "id": "a74bc94f7e8008f44581",
@@ -6253,6 +6418,151 @@
       "noise": 5,
       "archive_only": 2,
       "ai_enriched_daily": 5
+    },
+    {
+      "date": "2026-12-26",
+      "time": "2026-12-26T14:25:48.032968+05:30",
+      "successful": 17,
+      "total": 18,
+      "sources": [
+        {
+          "id": "ai-finance",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 6
+        },
+        {
+          "id": "ai-official",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 2
+        },
+        {
+          "id": "reporting",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 7
+        },
+        {
+          "id": "audit",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 29
+        },
+        {
+          "id": "reg-icai",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 5
+        },
+        {
+          "id": "reg-india",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 2
+        },
+        {
+          "id": "reg-global",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "technology",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "corporate",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "economy",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 2
+        },
+        {
+          "id": "career",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 3
+        },
+        {
+          "id": "ms-powerbi",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "rbi-direct",
+          "ok": false,
+          "tier": "publisher",
+          "error": "Invalid RSS/XML",
+          "fallback": {
+            "id": "rbi-direct-fallback",
+            "ok": true,
+            "tier": "discovery",
+            "eligible": 0
+          }
+        },
+        {
+          "id": "sebi-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "sec-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "fed-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "ifrs-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "audit-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        }
+      ],
+      "fallback_reached": 1,
+      "new": 5,
+      "new_this_run": 5,
+      "ai": "used",
+      "lookback_days": 4,
+      "daily_ids": [
+        "53a18480a9d318040fe7",
+        "99d3750d66b527c266d3",
+        "e3fd041e55ed4e4ca8cb"
+      ],
+      "selection_version": 3,
+      "evidence": {
+        "attempted": 0,
+        "article": 0,
+        "snippet": 0,
+        "headline": 7
+      },
+      "candidates": 7,
+      "shortlisted": 7,
+      "ai_assessed": 7,
+      "noise": 2,
+      "archive_only": 2,
+      "ai_enriched_daily": 3
     }
   ],
   "rejected": [
@@ -6699,6 +7009,14 @@
     {
       "id": "e1a096bfacff090999d9",
       "date": "2026-12-25"
+    },
+    {
+      "id": "6b12ebe9478f5619d492",
+      "date": "2026-12-26"
+    },
+    {
+      "id": "9a9b966b126686c48789",
+      "date": "2026-12-26"
     }
   ],
   "reports": {
