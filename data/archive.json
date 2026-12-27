@@ -6563,6 +6563,147 @@
       "noise": 2,
       "archive_only": 2,
       "ai_enriched_daily": 3
+    },
+    {
+      "date": "2026-12-27",
+      "time": "2026-12-27T14:45:11.130668+05:30",
+      "successful": 17,
+      "total": 18,
+      "sources": [
+        {
+          "id": "ai-finance",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 2
+        },
+        {
+          "id": "ai-official",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "reporting",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 4
+        },
+        {
+          "id": "audit",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 5
+        },
+        {
+          "id": "reg-icai",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 6
+        },
+        {
+          "id": "reg-india",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 3
+        },
+        {
+          "id": "reg-global",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "technology",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "corporate",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "economy",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "career",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 2
+        },
+        {
+          "id": "ms-powerbi",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "rbi-direct",
+          "ok": false,
+          "tier": "publisher",
+          "error": "Invalid RSS/XML",
+          "fallback": {
+            "id": "rbi-direct-fallback",
+            "ok": true,
+            "tier": "discovery",
+            "eligible": 0
+          }
+        },
+        {
+          "id": "sebi-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "sec-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "fed-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "ifrs-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "audit-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        }
+      ],
+      "fallback_reached": 1,
+      "new": 0,
+      "new_this_run": 0,
+      "ai": "used",
+      "lookback_days": 3,
+      "daily_ids": [],
+      "selection_version": 3,
+      "evidence": {
+        "attempted": 0,
+        "article": 0,
+        "snippet": 0,
+        "headline": 3
+      },
+      "candidates": 3,
+      "shortlisted": 3,
+      "ai_assessed": 3,
+      "noise": 3,
+      "archive_only": 0,
+      "ai_enriched_daily": 0
     }
   ],
   "rejected": [
@@ -7017,6 +7158,18 @@
     {
       "id": "9a9b966b126686c48789",
       "date": "2026-12-26"
+    },
+    {
+      "id": "d41ffabbdee1e2450ff3",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "b277b026358904722810",
+      "date": "2026-12-27"
+    },
+    {
+      "id": "f9402a160a43fad45e01",
+      "date": "2026-12-27"
     }
   ],
   "reports": {
@@ -7109,99 +7262,115 @@
       "key": "monthly:2026-12",
       "kind": "monthly",
       "start": "2026-12-01",
-      "end": "2026-12-20",
+      "end": "2026-12-27",
       "complete": false,
       "coverage": {
-        "days_logged": 7,
-        "days_in_period": 20,
-        "partial_days": 7,
-        "fallback_days": 7
+        "days_logged": 14,
+        "days_in_period": 27,
+        "partial_days": 14,
+        "fallback_days": 14
       },
-      "archive_count": 51,
+      "archive_count": 108,
       "domains": {
-        "Audit & Risk": 5,
-        "Regulatory Watch": 14,
-        "Economy & Markets": 2,
-        "AI & Automation": 12,
-        "Technology & Analytics": 6,
-        "Finance & Accounting": 11,
+        "Audit & Risk": 41,
+        "Regulatory Watch": 24,
+        "Finance & Accounting": 17,
+        "Technology & Analytics": 8,
+        "Economy & Markets": 3,
+        "AI & Automation": 14,
         "Corporate Intelligence": 1
       },
-      "generated_on": "2026-12-20",
+      "generated_on": "2026-12-27",
       "sample_ids": [
         "08d9572bcca34be1547d",
+        "6c2360405dcfb665cabd",
+        "0940f53d9d71106e2ae2",
         "2ee059bb5c71a80321ee",
         "c994b8d692fe979d1b6e",
-        "9370b10ab1010e96cf36",
         "0fd4280965422a608b2f",
-        "4eb0714255e78c0c7f3e",
         "eac49986e6733552cd0c",
         "08c0dced497c342f3049",
+        "bcb191cf8d5a2bc698d7",
+        "6f1696bda5c79230e1d9",
+        "9e4443285242d1761026",
         "9e293ac8ae47c2eeed02",
+        "840cfe1b1c865c85f2a2",
+        "5f87c1493c2ca0e6d402",
+        "196bb1b63f6711442816",
+        "ae83444370dde08f429d",
+        "9a5216b3d223556deee7",
+        "c507d1a6714866e00615",
+        "576d518daad3611effd9",
+        "634cde4f32d11fdb59b6",
         "a903cd9d07253b6d0a6a",
+        "b5a51ddd25e708bec8df",
+        "5419d7f859f10ac70032",
+        "53a18480a9d318040fe7",
         "7415e9c1b841cbdfab1f",
         "504a86bb237bb082e63d",
         "3be98410a8813a3cecff",
-        "38d218128a0478403a59",
-        "e58c07d6b5f7dbc3b10a",
-        "003654b9e49a3f18db0a",
-        "5a2c5ac7e26f47222344",
-        "1772b7242c151cfcd652",
-        "7925539256b5ec097440",
-        "381a8c5e817a42f8b60b",
-        "d6ac980b56a8177df8be",
-        "e059416355a69f33c490",
-        "dfb9e66875ebc1ce52df",
-        "9d58a3062209c0a5359e",
-        "163726c1bfa63ef090e8",
-        "c2b5beb7105a3eaf5977",
-        "5b38118ef829ce7243ba",
-        "e93228b1ed12596d41fd"
+        "cbd4048c1cccd24e73d8"
       ],
       "mode": "AI",
       "insights": [
         {
           "kind": "Theme",
-          "title": "Executive Accountability in AI-Assisted Financial Reporting",
-          "text": "Regulatory messaging across jurisdictions stresses that corporate entities and financial institutions maintain ultimate accountability for automated and AI-assisted financial reports, as emphasized by statements from the SEC Chief Accountant (0fd4280965422a608b2f, 1772b7242c151cfcd652) and RBI governance expectations (9370b10ab1010e96cf36).",
+          "title": "Convergence of Corporate Governance and Regulatory Oversight in Financial Reporting",
+          "text": "Developments across the archive highlight stricter enforcement of corporate governance, reporting compliance, and independent control frameworks. Regulatory actions by the SEC regarding beneficial ownership disclosures run parallel to domestic banking mandates requiring independent risk and compliance functions (08d9572bcca34be1547d, 9a5216b3d223556deee7). Furthermore, updates in data analytics capabilities via Power BI feature releases and the ongoing evolution of accounting standards indicate that finance functions must adapt to both tighter regulatory scrutiny and advanced digital tooling (",
           "ids": [
-            "0fd4280965422a608b2f",
-            "9370b10ab1010e96cf36",
-            "1772b7242c151cfcd652"
+            "08d9572bcca34be1547d",
+            "9a5216b3d223556deee7",
+            "2ee059bb5c71a80321ee",
+            "9e293ac8ae47c2eeed02"
           ]
         },
         {
           "kind": "Deep dive",
-          "title": "Transition from Standalone Power BI Copilot to Fabric",
-          "text": "Microsoft's retirement of standalone Power BI Copilot in favor of Microsoft Copilot in Power BI and Fabric (preview) scheduled for January 15, 2027 (3be98410a8813a3cecff), combined with native agentic authoring launchers for VS Code (504a86bb237bb082e63d), requires analytics teams to migrate their embedded prompt workflows and adjust licensing models.",
+          "title": "Implications of Direct Board Reporting for Control Function Officers",
+          "text": "The consolidation of control functions and the mandate for direct reporting lines to the board significantly alter organizational hierarchies in regulated institutions. By legally insulating risk and compliance officers from profitability-linked compensation and enforcing independent structures, firms must overhaul internal governance frameworks, altering how control deficits are escalated and resolved.",
           "ids": [
-            "504a86bb237bb082e63d",
-            "3be98410a8813a3cecff"
+            "840cfe1b1c865c85f2a2",
+            "5f87c1493c2ca0e6d402",
+            "5419d7f859f10ac70032"
+          ]
+        },
+        {
+          "kind": "Career signal",
+          "title": "Governance and Compliance Skill Requirements in NBFCs and Banks",
+          "text": "Regulatory actions tightening governance norms for NBFCs and commercial banks necessitate specialized professional skill sets in independent risk management, compliance auditing, and regulatory reporting.",
+          "ids": [
+            "6c2360405dcfb665cabd",
+            "bcb191cf8d5a2bc698d7",
+            "9a5216b3d223556deee7",
+            "576d518daad3611effd9"
           ]
         },
         {
           "kind": "Interview topic",
-          "title": "Internal Controls for AI-Generated Financial Statements",
-          "text": "What specific internal control frameworks should an audit committee implement to validate financial statements and disclosures generated or assisted by artificial intelligence tools?",
+          "title": "Assessing Corporate Transparency and Beneficial Ownership Compliance",
+          "text": "What specific internal control procedures can investment advisers and corporate entities implement to prevent repeated beneficial ownership reporting violations during contested proxy or director elections?",
           "ids": [
-            "0fd4280965422a608b2f",
-            "1772b7242c151cfcd652"
+            "08d9572bcca34be1547d",
+            "eac49986e6733552cd0c"
           ]
         },
         {
           "kind": "Watch next",
-          "title": "Migration Pathways for Microsoft Copilot Integration",
-          "text": "Track organizational readiness and license provisioning shifts ahead of the January 15, 2027 deadline for retiring standalone Power BI Copilot in favor of Microsoft Copilot in Fabric (3be98410a8813a3cecff).",
+          "title": "Transition to Microsoft Copilot in Power BI Service",
+          "text": "Track the retirement of standalone Power BI Copilot scheduled for January 15, 2027, and evaluate the organizational migration path to Microsoft Copilot in Power BI and Fabric.",
           "ids": [
+            "2ee059bb5c71a80321ee",
+            "9e293ac8ae47c2eeed02",
             "3be98410a8813a3cecff"
           ]
         },
         {
           "kind": "Practical exploration",
-          "title": "Reviewing Power BI Desktop Agentic Launchers",
-          "text": "Spend 60 minutes reviewing the new agentic authoring launcher integration with Power BI Projects (PBIP) and VS Code to assess how local project version control can improve dashboard deployment pipelines.",
+          "title": "Reviewing Power Query Enhancements in Power BI Desktop",
+          "text": "Spend 60 minutes reviewing the December 2026 Power BI feature summary to test new Power Query authoring improvements and formatting flexibility within an existing internal financial reporting model.",
           "ids": [
-            "504a86bb237bb082e63d"
+            "2ee059bb5c71a80321ee",
+            "9e293ac8ae47c2eeed02"
           ]
         }
       ],
@@ -7282,96 +7451,197 @@
         }
       ],
       "status": ""
+    },
+    "weekly:2026-12-20": {
+      "key": "weekly:2026-12-20",
+      "kind": "weekly",
+      "start": "2026-12-20",
+      "end": "2026-12-26",
+      "complete": true,
+      "coverage": {
+        "days_logged": 7,
+        "days_in_period": 7,
+        "partial_days": 7,
+        "fallback_days": 7
+      },
+      "archive_count": 55,
+      "domains": {
+        "Audit & Risk": 36,
+        "Regulatory Watch": 8,
+        "Finance & Accounting": 6,
+        "Technology & Analytics": 2,
+        "Economy & Markets": 1,
+        "AI & Automation": 2
+      },
+      "generated_on": "2026-12-27",
+      "sample_ids": [
+        "6c2360405dcfb665cabd",
+        "0940f53d9d71106e2ae2",
+        "196bb1b63f6711442816",
+        "b92ca1332c4170dc189d",
+        "3244570cc57a778ba21c",
+        "56a8eaeac5fec5cd8595",
+        "bcb191cf8d5a2bc698d7",
+        "6f1696bda5c79230e1d9",
+        "9e4443285242d1761026",
+        "840cfe1b1c865c85f2a2",
+        "5f87c1493c2ca0e6d402",
+        "ae83444370dde08f429d",
+        "9a5216b3d223556deee7",
+        "c507d1a6714866e00615",
+        "576d518daad3611effd9",
+        "634cde4f32d11fdb59b6",
+        "b5a51ddd25e708bec8df",
+        "5419d7f859f10ac70032",
+        "53a18480a9d318040fe7",
+        "cbd4048c1cccd24e73d8"
+      ],
+      "mode": "AI",
+      "insights": [
+        {
+          "kind": "Theme",
+          "title": "Regulatory Consolidation of Banking and Non-Banking Control Functions",
+          "text": "Regulatory updates across financial reporting and banking oversight signal a shift toward stricter control structures. The Reserve Bank of India issued directives harmonizing control functions and requiring independent risk, compliance, and audit units within regulated entities by 2027, alongside prohibiting the linkage of risk staff pay to commercial profitability (6c2360405dcfb665cabd, bcb191cf8d5a2bc698d7, 840cfe1b1c865c85f2a2, 5f87c1493c2ca0e6d402, 9a5216b3d223556deee7). Concurrently, updates from the Ministry of Corporate Affairs and media reports outline new accounting standards impactin",
+          "ids": [
+            "6c2360405dcfb665cabd",
+            "bcb191cf8d5a2bc698d7",
+            "840cfe1b1c865c85f2a2",
+            "9e4443285242d1761026"
+          ]
+        },
+        {
+          "kind": "Deep dive",
+          "title": "Enhancing Board-Level Oversight in Regulated Financial Entities",
+          "text": "The RBI's requirement for Chief Risk Officers and Chief Compliance Officers to report directly to the board, paired with mandates separating control function compensation from profitability metrics, establishes formal operational independence. For audit and risk professionals, this structural adjustment means control functions operate with distinct lines of accountability, directly transforming internal audit charters and risk reporting procedures.",
+          "ids": [
+            "840cfe1b1c865c85f2a2",
+            "5f87c1493c2ca0e6d402",
+            "5419d7f859f10ac70032",
+            "634cde4f32d11fdb59b6"
+          ]
+        },
+        {
+          "kind": "Career signal",
+          "title": "Mandated Establishment of In-House Risk and Compliance Units",
+          "text": "With the requirement for banks and NBFCs to establish independent in-house risk, compliance, and internal audit units by specified timelines, organizations face restructuring needs that elevate demand for specialized governance and audit talent.",
+          "ids": [
+            "bcb191cf8d5a2bc698d7",
+            "9a5216b3d223556deee7",
+            "576d518daad3611effd9"
+          ]
+        },
+        {
+          "kind": "Interview topic",
+          "title": "Evaluating Independence in Risk Management Structures",
+          "text": "How does prohibiting the linkage of risk and compliance officers' pay to commercial profitability alter the execution of internal audits and risk evaluations within regulated lending institutions?",
+          "ids": [
+            "840cfe1b1c865c85f2a2",
+            "b5a51ddd25e708bec8df",
+            "5419d7f859f10ac70032"
+          ]
+        },
+        {
+          "kind": "Watch next",
+          "title": "Detailed Operational Guidelines for FY28 Accounting Standards",
+          "text": "Monitor upcoming notifications and transitional circulars from regulatory bodies regarding the operationalization of the new income and expense reporting standards effective in FY28.",
+          "ids": [
+            "0940f53d9d71106e2ae2",
+            "9e4443285242d1761026",
+            "c507d1a6714866e00615"
+          ]
+        }
+      ],
+      "status": ""
     }
   },
   "dossier": {
     "scope": "rolling-365",
-    "start": "2025-12-21",
-    "end": "2026-12-20",
+    "start": "2025-12-28",
+    "end": "2026-12-27",
     "complete": false,
-    "generated_on": "2026-12-20",
-    "archive_count": 51,
+    "generated_on": "2026-12-27",
+    "archive_count": 108,
     "domains": {
-      "Audit & Risk": 5,
-      "Regulatory Watch": 14,
-      "Economy & Markets": 2,
-      "AI & Automation": 12,
-      "Technology & Analytics": 6,
-      "Finance & Accounting": 11,
+      "Audit & Risk": 41,
+      "Regulatory Watch": 24,
+      "Finance & Accounting": 17,
+      "Technology & Analytics": 8,
+      "Economy & Markets": 3,
+      "AI & Automation": 14,
       "Corporate Intelligence": 1
     },
     "coverage": {
-      "days_logged": 7,
+      "days_logged": 14,
       "days_in_period": 365,
-      "partial_days": 7,
-      "fallback_days": 7
+      "partial_days": 14,
+      "fallback_days": 14
     },
     "timeline": [
       {
         "month": "2026-12",
-        "count": 51,
-        "priority_count": 10,
+        "count": 108,
+        "priority_count": 45,
         "ids": [
           "08d9572bcca34be1547d",
-          "2ee059bb5c71a80321ee",
-          "c994b8d692fe979d1b6e",
-          "9370b10ab1010e96cf36"
+          "6c2360405dcfb665cabd",
+          "0940f53d9d71106e2ae2",
+          "2ee059bb5c71a80321ee"
         ]
       }
     ],
     "sample_ids": [
       "08d9572bcca34be1547d",
+      "6c2360405dcfb665cabd",
+      "0940f53d9d71106e2ae2",
+      "08c0dced497c342f3049",
+      "bcb191cf8d5a2bc698d7",
+      "6f1696bda5c79230e1d9",
       "2ee059bb5c71a80321ee",
       "c994b8d692fe979d1b6e",
-      "08c0dced497c342f3049",
-      "9e293ac8ae47c2eeed02",
-      "9370b10ab1010e96cf36",
       "0fd4280965422a608b2f",
-      "4eb0714255e78c0c7f3e",
-      "e93228b1ed12596d41fd",
       "eac49986e6733552cd0c",
+      "9e4443285242d1761026",
+      "9e293ac8ae47c2eeed02",
+      "840cfe1b1c865c85f2a2",
+      "5f87c1493c2ca0e6d402",
+      "196bb1b63f6711442816",
+      "ae83444370dde08f429d",
+      "9a5216b3d223556deee7",
+      "c507d1a6714866e00615",
+      "576d518daad3611effd9",
+      "634cde4f32d11fdb59b6",
       "a903cd9d07253b6d0a6a",
+      "b5a51ddd25e708bec8df",
+      "5419d7f859f10ac70032",
+      "53a18480a9d318040fe7",
       "7415e9c1b841cbdfab1f",
       "504a86bb237bb082e63d",
       "3be98410a8813a3cecff",
+      "cbd4048c1cccd24e73d8",
+      "b9370ad8c8c462bbee7c",
+      "3f735c0523704b5f99df",
+      "fc4a5c4cddb9ae70ba59",
+      "092c3d1dab22ff743d23",
+      "f8e7c9b05b17cb0012c1",
+      "dff1455dbffcafbafd7f",
+      "a74bc94f7e8008f44581",
+      "7dd83ceb686cbae335d3",
+      "93d2c573bff526ad31a7",
+      "a1e450074fc8ef124d04",
+      "bf83c75b986eeab1bf2e",
+      "f131bbcfe9a70d0831d8",
       "38d218128a0478403a59",
-      "e58c07d6b5f7dbc3b10a",
-      "003654b9e49a3f18db0a",
-      "5a2c5ac7e26f47222344",
-      "1772b7242c151cfcd652",
-      "7925539256b5ec097440",
-      "381a8c5e817a42f8b60b",
-      "d6ac980b56a8177df8be",
-      "e059416355a69f33c490",
-      "dfb9e66875ebc1ce52df",
-      "9d58a3062209c0a5359e",
-      "163726c1bfa63ef090e8",
-      "c2b5beb7105a3eaf5977",
-      "5b38118ef829ce7243ba",
-      "9c15f0c7fc8188e30260",
-      "5db1374ef32e25653dc5",
-      "c9a68e065c6561c163a5",
-      "54dcd68722fc59b456b7",
-      "197c8dc95c16f82caba6",
-      "2167996231fdde352ea5",
-      "73ffa2aa47bf41e0922f",
-      "0c994901e984d1927638",
-      "2e28178146b5e689bb41",
-      "e5248474e5979a4bce24",
-      "229988c70680faea3e9e",
-      "596e3b63c960b21350f4",
-      "d0e8198c247345d36cd5",
-      "4440ab904be3c0db9832",
-      "bcb68dfe386979a23482",
-      "722eb81f3d556409ea3a",
-      "df7d1ddc3abcd63a9961",
-      "aade41687254bdb37a70",
-      "5aa819501e940c0f292b",
-      "614d86b3ecc8485a83c6"
+      "e5fcf8b9777f13e4cabf",
+      "37d193528de936b1d2bc",
+      "b92ca1332c4170dc189d",
+      "05adddd71f9d4ca1d46d",
+      "99d3750d66b527c266d3",
+      "e3fd041e55ed4e4ca8cb",
+      "e58c07d6b5f7dbc3b10a"
     ],
     "mode": "Archive overview",
     "items": [],
-    "last_attempt": "2026-12-20",
+    "last_attempt": "2026-12-27",
     "refresh_status": "AI dossier unavailable: HTTPError"
   },
   "legacy_dossier": {
