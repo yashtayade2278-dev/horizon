@@ -1,6 +1,105 @@
 {
   "entries": [
     {
+      "id": "f0eb1f9591414db0ca77",
+      "title": "Economists peg India's FY27 GDP growth at 7.5%, see inflation averaging 5.3%: Ficci survey",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObERFcGw3SENZbnNwT2tMbGZfN25KcERYTjVmQ0RoVWtxeWlSSjNYVlZ3bWd2aHR2a3Z2WWZmS2kyZW1LaHhaVjZwei1EUGYwS0wyREs5Rm81OEJSdHUyS013VE9JWnBaUFdtaFgyejZtYVIwS1RJNURobDhEcmtIMVdTdS1lSXppcll6YlUtcG9FYk9kNTFHMGlFTmhnS2VWWjI5eE40Y2tIN2RfbTU3QWV5SXEzbGFCWEhDbExVX3ZiSEhuYTBNZW9NbXozNnVYLTk40gHYAUFVX3lxTFBNRDVFQXgyM00xcmRfQTQxaHJVc1M2dWZhRlJCS3Z2ZHNCN3BqVjdCcDRLZ2hfSzBFajktUkk3aGp5bTBEVHRid2VGVkZDaFlQajQ5NF9qdzEzdzA5T2dxZG93VDEwUXlmWm5KMnpkcTBmTmJibm9sVElIdjZYZVBfSGhMZlRUWFQwU19VY1Ztd19tM1RHbTdHdWFDS1p2N2hrYTFLOFg0TVpkNnNJSEtUOFlqcXFNVFpnZkF0WkM1SXZ1NWVmcWNRZkY2M1VBQlBPMWZsMWxoNA?oc=5",
+      "publisher": "The Economic Times",
+      "published": "2026-12-28T15:18:45+05:30",
+      "category": "Economy & Markets",
+      "tier": "discovery",
+      "score": 57,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "economy",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 54,
+      "original_category": "Economy & Markets",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        6,
+        6,
+        5,
+        6,
+        5
+      ],
+      "selection_reason": "FICCI survey projects FY27 Indian GDP growth and inflation metrics.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-28"
+    },
+    {
+      "id": "2ff6d803d7c445d1a05d",
+      "title": "Big Four ride India's growth wave as AI disruption, global integration and audit rotation set up a pivotal",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOLXdvV0xraU9feGRlWXZpRzRVUVhHd1BmaWRndmlqemhxTWkyOVBaNWh1RU5mVnVvQUZaSzFZcU14Y2VrdjRpUjVhT3pOZVF0YkgzRG8tV1lINWQwZkZuZjZnZ2lqY1g4alFQRzQzWHBNSy03a0djYVRzSm9hNFltSnBGZkxxRk9rOVdfRGdzMmtXYkJuWnpMVTluSU9iNGREN0R4TENrSGVNcTVERm9HOWJSMHMwWk9WNFNGVkNaa0ZoZHdNckdLMFNfQVZuaGtBdkp1N29uSkt5SlNtZ1lVVi1hN0dqQzNMbDNmVWNidnQ5eEc0b2FlSkx3TEphaEMxSC1nbzJ2ZVkwR0UzM1BKYUNtTk5jSHpwbGotd1FaSWhPcDl4T3hpYtIBrgJBVV95cUxOeVFvZGVQa0trSnk1eWhkUmhYU0t1NXg0LTFvbzluWlRGT2k3elplNkxsWXhueHViSHplOFMtUmZWbWxoR3VKZXViUWFHYnpoODFZX21Rb0M1cGhvdUxNR1ZJMjVucWl2Y0pxT2I0UHc3MVRwWThqcW1vSFNiU0oySUlocWUtaE1IWktMR0UzQkpvVzF4dk9ETmxMeDBybFgyTDVJbnVsRXRRUnVqLUJUZUQ1TDVHMGVqeFlkVF9MUVc3QnR2VXpWd2tmZTB4ZTVRTTRBVmhhVlpWS3dZVzJjQUMtRGo0S2ZsM01IN3NSNVZiS0JHSnRMXzJJcmIzWW91RVpWWEtuckExaXBfcEN5TVpPM2pyX1FjQXJxNm5BWTlhaGRmdFhEMUR5TU1nZw?oc=5",
+      "publisher": "The Economic Times",
+      "published": "2026-12-27T23:38:01+05:30",
+      "category": "AI & Automation",
+      "tier": "discovery",
+      "score": 56,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ai-finance",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 64,
+      "original_category": "AI & Automation",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        6,
+        6,
+        4,
+        7,
+        5
+      ],
+      "selection_reason": "General market overview of Big Four growth driven by AI and audit rotation.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-28"
+    },
+    {
+      "id": "b100a394450b74b8fda4",
+      "title": "India considers three-year restriction on consulting for former audit clients",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVWxDVXA2c1o0Y1dBTHI5cHpoVjM2RFNLWFBtNkwyR0JUY0ZVS3JoZmsxMzlfQ3VwOXRvdFk0Z3VqWnVxV1dyRjh3TU1vLVZfbGlnVG94UnBnZ1BvMHZ5V3FlMi1VdGpoMUhJNmhlMGhHeFZOdnJSS1ZheUdjaFc0NUFwN3hHTVhaaDZz?oc=5",
+      "publisher": "https://www.big4news.com/",
+      "published": "2026-12-27T17:29:21+05:30",
+      "category": "Audit & Risk",
+      "tier": "discovery",
+      "score": 77,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "If enacted, firms must restructure client advisory allocations and independence protocols.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 64,
+      "original_category": "Audit & Risk",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        8,
+        7,
+        8,
+        7
+      ],
+      "selection_reason": "Potential regulatory restriction on consulting for former audit clients could reshape firm business models.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-28"
+    },
+    {
       "id": "99d3750d66b527c266d3",
       "title": "RBI’s Digital Payment Rules Require Rs 100 for Refund Delays",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMkloOUVUVnBXV1NseElaYmpFQUJPSnFPWktuUXJSYUg5VVM0cDY5MU9KRFdmTEZSaUFCLWpmbTdLeTl4amF0cWoyWGxDcmRJU0ZFdndFSTYzMHhKQ1JvQ1c4ZTlna1NKUUk1T1dmTmkyUDJIUFgtN3BXdDg2M1VCdlltUlEtT2t5QW5QaURYT1dabHBIU0E?oc=5",
@@ -6704,6 +6803,149 @@
       "noise": 3,
       "archive_only": 0,
       "ai_enriched_daily": 0
+    },
+    {
+      "date": "2026-12-28",
+      "time": "2026-12-28T15:39:29.089149+05:30",
+      "successful": 17,
+      "total": 18,
+      "sources": [
+        {
+          "id": "ai-finance",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 2
+        },
+        {
+          "id": "ai-official",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "reporting",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "audit",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 4
+        },
+        {
+          "id": "reg-icai",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 5
+        },
+        {
+          "id": "reg-india",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "reg-global",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "technology",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "corporate",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "economy",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "career",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "ms-powerbi",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "rbi-direct",
+          "ok": false,
+          "tier": "publisher",
+          "error": "Invalid RSS/XML",
+          "fallback": {
+            "id": "rbi-direct-fallback",
+            "ok": true,
+            "tier": "discovery",
+            "eligible": 0
+          }
+        },
+        {
+          "id": "sebi-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "sec-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "fed-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "ifrs-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "audit-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        }
+      ],
+      "fallback_reached": 1,
+      "new": 3,
+      "new_this_run": 3,
+      "ai": "used",
+      "lookback_days": 3,
+      "daily_ids": [
+        "b100a394450b74b8fda4"
+      ],
+      "selection_version": 3,
+      "evidence": {
+        "attempted": 0,
+        "article": 0,
+        "snippet": 0,
+        "headline": 6
+      },
+      "candidates": 6,
+      "shortlisted": 6,
+      "ai_assessed": 6,
+      "noise": 3,
+      "archive_only": 2,
+      "ai_enriched_daily": 1
     }
   ],
   "rejected": [
@@ -7170,6 +7412,18 @@
     {
       "id": "f9402a160a43fad45e01",
       "date": "2026-12-27"
+    },
+    {
+      "id": "3cef70949d106abc4dcb",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "28c21efb480388eedeff",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "1948de5afbe23d2b70ef",
+      "date": "2026-12-28"
     }
   ],
   "reports": {
