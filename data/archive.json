@@ -1,6 +1,336 @@
 {
   "entries": [
     {
+      "id": "5ebcff36893fa570b149",
+      "title": "RBI's Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector, 2026",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR1NfVkZraGQ1NllwNFFfY0tNOWFLRjZMdldGMzR5T1R1Ml9jUEdaRW5YZ2FmeVc1azNlV3hpako5LUNoeGtLWVd5YTlEdU04MDJSQkRHc3VBXzAxVjRGZGl4Z01ZLWxZSEM4UHRGck84SmM3RVl0NXdHd1lWd0UtWUNzVk5CZXF3dGhuSmFWM2ROYVdYZzNfbVBkU1R2RDgtTXEwWmxQczY2ODM4NElhdXhrQUJEbmlVZ1BxVWhIRXk?oc=5",
+      "publisher": "Nasscom",
+      "published": "2026-12-29T13:03:31+05:30",
+      "category": "Audit & Risk",
+      "tier": "discovery",
+      "score": 87,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Essential for auditors and risk professionals evaluating AI deployments against central bank compliance expectations.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 72,
+      "original_category": "Audit & Risk",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        9,
+        9,
+        8,
+        9,
+        8
+      ],
+      "selection_reason": "RBI guidance on responsible AI adoption directly impacts risk management and compliance frameworks for Indian financial institutions.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-29"
+    },
+    {
+      "id": "77334c2a389f99e69e3e",
+      "title": "HUG Builds 'AI Audit Innovation Platform' With AI Advisers From Multiple Fields",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54WW9LUGlGdkNlSkZxYVNMeXVUQ085QTl4ZWR0VFZUZHYzVnVCdF9JZ0xia1hkeHJiRWtNZTcyS3pwUUVUMDFlWTVHLUk1VlpOUUF1ZUZCRVE?oc=5",
+      "publisher": "파이낸셜뉴스",
+      "published": "2026-12-29T06:36:10+05:30",
+      "category": "AI & Automation",
+      "tier": "discovery",
+      "score": 61,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ai-finance",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 64,
+      "original_category": "AI & Automation",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        6,
+        6,
+        6,
+        6,
+        7
+      ],
+      "selection_reason": "Development of specialized AI audit platforms indicates ongoing shifts in automated testing capabilities.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-29"
+    },
+    {
+      "id": "1b87bc00844d182cbaf4",
+      "title": "Run Finance launches the first dedicated finance operations platform for e-commerce and retail brands, without replacing their existing ERP",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY0huV3RDUEI1eDNESXBKSzNIdjVxSFFfcXpyOUlsNUpVN2xoVG1vQ1NBY244Q3llVFVEZUhPZGNaZnJRRFhGOVVMWnE5bUdQVy0yTENyZXpnVTdhVkRnYkprc2xBS2FzdWZJWDR0MzBjOE5ENVp1ZkNjQ1ptMGlUbkhDSFVaWXpXZFBOV25lTDR3N0NHVUwxa2w2cGFZZw?oc=5",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-28T21:30:00+05:30",
+      "category": "AI & Automation",
+      "tier": "discovery",
+      "score": 62,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "Relevant for finance professionals managing retail and e-commerce tech stacks without disrupting core ERPs.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ai-finance",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 72,
+      "original_category": "AI & Automation",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        6,
+        6,
+        7,
+        6,
+        6
+      ],
+      "selection_reason": "Launch of a niche finance operations platform targeting e-commerce financial workflows.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-29"
+    },
+    {
+      "id": "ae518fab1f86fb531945",
+      "title": "How AI Procurement Solutions Support Compliance, Governance, and Operational Control",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSmUwNE5zV3NNR3ZUSm5tcWhFRFk0Zm4wX1ZSSmRZMTNmLS1tejRUYW5zd2xhRENrX3lYOVBwV1E0c0xmT2hORGFOaWgwX3dKLS12TnU2MGdfM2cyc1pPUDNfQnpDZ3c1WEljTE1SQ3gtbmh6VFZtRU9fMkluZm5UZV9qeFc0dWt3RGtsMTV6VWNyY3RjRG1ZZWd6MWpYYVl0TmEtcW94eWR0UWc?oc=5",
+      "publisher": "Techloy",
+      "published": "2026-12-28T20:49:40+05:30",
+      "category": "Audit & Risk",
+      "tier": "discovery",
+      "score": 59,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 60,
+      "original_category": "Audit & Risk",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        6,
+        6,
+        6,
+        6,
+        5
+      ],
+      "selection_reason": "General discussion on how AI procurement solutions assist internal compliance and operational control.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-29"
+    },
+    {
+      "id": "3da9dfc14f11fa5ca740",
+      "title": "RBI’s New NBFC Governance Framework 2026: CCO, HIA, CRO and Compliance Requirements",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYkV0OEhrVUQ1X2VyMnVjXzVMdUJnVmJmU2xWYURLNHhWTVZVVHBKNmY5bTVwcm5hZ1cxWHRMaUtVVXB6SDlZa0R3X2s4RGYtVndwbXZlQ2dKaDdWaVJYamx3LTlJZ1VSX0ZId05VTTJpZTZIbXhYM0FJX1U1YWd1M21wVERsV1ZlYWV1NTBPTWN2akpXVTQ2ZXhkNzdfUkl3?oc=5",
+      "publisher": "TaxGuru",
+      "published": "2026-12-28T20:29:34+05:30",
+      "category": "Audit & Risk",
+      "tier": "discovery",
+      "score": 85,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Critical for compliance officers and internal auditors reviewing governance mandates within non-banking financial companies.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 60,
+      "original_category": "Audit & Risk",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        9,
+        8,
+        9,
+        8,
+        8
+      ],
+      "selection_reason": "RBI governance framework updates for NBFCs mandate specific compliance structures for key internal roles.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-29"
+    },
+    {
+      "id": "e9ce5d4266a97a117d7f",
+      "title": "Companies (Indian Accounting Standards) Second Amendment Rules, 2026",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTHJtaElUQ3llb3NFUHhJeGR0QndvNG1PWU4zTU1PeTYyVFVBMW1ubl9BNHUyWmNVVnJlTFJ2N3lZbkVxWDVEUVVXdWt6UjBSM2czUXBQSldLM0tkYm8yM0JNUlRtUy1sNkxrdmV3RUNfTjhLcS1rRkcyQ2RKUWxpblJORjF6RDJ4LXNDRkFhVlA5a1V0TkduZTl3?oc=5",
+      "publisher": "TaxGuru",
+      "published": "2026-12-28T19:06:45+05:30",
+      "category": "Finance & Accounting",
+      "tier": "discovery",
+      "score": 84,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Requires immediate review by corporate accountants and statutory auditors to ensure accurate financial statement disclosures.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reporting",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 72,
+      "original_category": "Finance & Accounting",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        9,
+        8,
+        9,
+        8,
+        7
+      ],
+      "selection_reason": "New amendment rules for Indian Accounting Standards directly alter financial reporting and compliance obligations for corporate entities.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-29"
+    },
+    {
+      "id": "0fbec553ce8a07b4c82d",
+      "title": "Enterprise AI ROI in 2027: Five Customer Case Studies Reveal Hidden Costs, Rework and Automation Challenges",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNW9fd1g0WjdoSzlkMGhYZ3o1MUs1RElmV0xqNXVKRWxSemkyd0V6aUJKZVloMzNLZG0zZkVaU1EtWVN5aUhNU05zdmFhcnlaeDFTSC10eElZVUR5WVFVNzU2dmk3dXBhWFNFY1Q1c3UzcDZMTzJ5N2p3aWFob1FYNkJNTl9uYmlGZ05YNnhhOWtIb0YwN0Z6N256UVQ1LU9wc2tKWlkyUEtzYzlZdldDTVhnMUxOcG9R0gHAAUFVX3lxTE8ta0tPQm0zS0dHMHREY182UGlxTkpMUF9WdjNzbjU4YnZCMFkxQWw2bkdRZ01HMFNobU9CUmh2clkxUkJmTzQwLUxBVGw5a2lvSEN3Y09pZmExb2tXOUNzVGl5TEJzVmRWMkpKcXBOLU91LUI4NU10UWFlcXZYSzBibWMwdUdCTkdSaXRqN21SN0JNNkFSaVZKQnpIVzQxOFNBb1lQVFB2a3BUR3ZkQ2dsUnlHeDVzMThjbkYyMUg1WA?oc=5",
+      "publisher": "InfotechLead",
+      "published": "2026-12-28T17:47:49+05:30",
+      "category": "AI & Automation",
+      "tier": "discovery",
+      "score": 68,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ai-finance",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 52,
+      "original_category": "AI & Automation",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        7,
+        7,
+        7,
+        6,
+        6
+      ],
+      "selection_reason": "Case studies exploring enterprise AI return on investment and practical deployment roadblocks.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-29"
+    },
+    {
+      "id": "8dc9f5bf609643abd7ec",
+      "title": "Advice for CFOs in 2027: automate finance and govern the agents",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMl9BZTJINWJtekhuUGZGUTRjdG1wZXVIVDl3Rzl5VzNoa1pkQlZtZXVkM0NmN0JmcVBLbkJ6TUdMdVRYMFY0SmF3YlhCTXoybXVvbXNpc294VXRQeUNNTnp4WEF0cV9iX01rRTRkdVBvUGF2bUNjUkhQbF95MGZyZi1mLVJacnFyMGdCV2Zn?oc=5",
+      "publisher": "FutureCFO",
+      "published": "2026-12-28T16:48:48+05:30",
+      "category": "AI & Automation",
+      "tier": "discovery",
+      "score": 68,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ai-finance",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 72,
+      "original_category": "AI & Automation",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        7,
+        7,
+        7,
+        6,
+        6
+      ],
+      "selection_reason": "Advisory commentary for CFOs regarding finance automation and agent governance.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-29"
+    },
+    {
+      "id": "748c767507fe8683b005",
+      "title": "RBI Repo Rate Forecast 2027: Economists See Rates at 6% to 6.25% Amid Inflation",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5hZkVTeF9ZMWdBa29vejdUR2NkbG1DVnA4bVdtZWJqNmNVa1dNV1lySzZDd2lrWmtuLVdv?oc=5",
+      "publisher": "Howl.Link",
+      "published": "2026-12-28T16:23:00+05:30",
+      "category": "Economy & Markets",
+      "tier": "discovery",
+      "score": 57,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "economy",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 54,
+      "original_category": "Economy & Markets",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        6,
+        6,
+        5,
+        6,
+        5
+      ],
+      "selection_reason": "Forecasts regarding RBI repo rates provide macroeconomic context but lack immediate operational mandates.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-29"
+    },
+    {
+      "id": "cfa17581f072c493b8de",
+      "title": "India To Grow 7.5% In FY27, But Inflation May Breach RBI Red Line: What Ficci Survey Says",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUo4LTJ2V3Y5c3NDNVExWGpacU1YWFpqQUFsVDZtcVctbXc5ekhPWklUS1MyWURkX0xTV3YyTmgwbl9nSlJ4QWFQTGIxdlBBX09MbVJaa3Jac1FJSUtTM2hEOUFoSTlzTTFMZk1kZ1l5WkNRUGFZZUdJYXloa0VrUVZGM25WTDNWQVFUajdGemxPVzNnZUg4dzlxb3puME5oN3FQdzNEOUNKekZESWpsdUdTblQtekcwQW85dExNMnJ5b2VaaTBDck9n0gHSAUFVX3lxTE9ad29hWC1NUFJzT1hPelBSdk5SWTVzcFN4MERkUzQ5UnF4ZVoxLXRvS0hHSXJQalR0ZS1yTGZXWktsUDV3UTdZTF9zZXBULUktVWdVQ1dEZDgzQlhIMUpZY3ZwbEJVUW5nTVpsRFFzNnlHNWxMUDJZbXdPOXMtWnNVRXVrQVlickFuX1BSakt5THpnelBCQ0J2WHJiSnJSU1FBZWxFd09tNjZDLVhuTklHcVZIQTJMaHJnMW1XUGc5eHN5c2ZfN3o3Q3N1Uy1jX2JYdw?oc=5",
+      "publisher": "NDTV Profit",
+      "published": "2026-12-28T16:16:31+05:30",
+      "category": "Economy & Markets",
+      "tier": "discovery",
+      "score": 57,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "economy",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 54,
+      "original_category": "Economy & Markets",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        6,
+        6,
+        5,
+        6,
+        5
+      ],
+      "selection_reason": "Survey projections detailing GDP growth estimates and inflation concerns for the Indian economy.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-29"
+    },
+    {
       "id": "f0eb1f9591414db0ca77",
       "title": "Economists peg India's FY27 GDP growth at 7.5%, see inflation averaging 5.3%: Ficci survey",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObERFcGw3SENZbnNwT2tMbGZfN25KcERYTjVmQ0RoVWtxeWlSSjNYVlZ3bWd2aHR2a3Z2WWZmS2kyZW1LaHhaVjZwei1EUGYwS0wyREs5Rm81OEJSdHUyS013VE9JWnBaUFdtaFgyejZtYVIwS1RJNURobDhEcmtIMVdTdS1lSXppcll6YlUtcG9FYk9kNTFHMGlFTmhnS2VWWjI5eE40Y2tIN2RfbTU3QWV5SXEzbGFCWEhDbExVX3ZiSEhuYTBNZW9NbXozNnVYLTk40gHYAUFVX3lxTFBNRDVFQXgyM00xcmRfQTQxaHJVc1M2dWZhRlJCS3Z2ZHNCN3BqVjdCcDRLZ2hfSzBFajktUkk3aGp5bTBEVHRid2VGVkZDaFlQajQ5NF9qdzEzdzA5T2dxZG93VDEwUXlmWm5KMnpkcTBmTmJibm9sVElIdjZYZVBfSGhMZlRUWFQwU19VY1Ztd19tM1RHbTdHdWFDS1p2N2hrYTFLOFg0TVpkNnNJSEtUOFlqcXFNVFpnZkF0WkM1SXZ1NWVmcWNRZkY2M1VBQlBPMWZsMWxoNA?oc=5",
@@ -6946,6 +7276,151 @@
       "noise": 3,
       "archive_only": 2,
       "ai_enriched_daily": 1
+    },
+    {
+      "date": "2026-12-29",
+      "time": "2026-12-29T15:23:04.138132+05:30",
+      "successful": 16,
+      "total": 18,
+      "sources": [
+        {
+          "id": "ai-finance",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 5
+        },
+        {
+          "id": "ai-official",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "reporting",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 2
+        },
+        {
+          "id": "audit",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 4
+        },
+        {
+          "id": "reg-icai",
+          "ok": false,
+          "tier": "discovery",
+          "error": "HTTP 429"
+        },
+        {
+          "id": "reg-india",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "reg-global",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "technology",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "corporate",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "economy",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 2
+        },
+        {
+          "id": "career",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "ms-powerbi",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "rbi-direct",
+          "ok": false,
+          "tier": "publisher",
+          "error": "Invalid RSS/XML",
+          "fallback": {
+            "id": "rbi-direct-fallback",
+            "ok": true,
+            "tier": "discovery",
+            "eligible": 0
+          }
+        },
+        {
+          "id": "sebi-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "sec-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "fed-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "ifrs-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "audit-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        }
+      ],
+      "fallback_reached": 1,
+      "new": 10,
+      "new_this_run": 10,
+      "ai": "used",
+      "lookback_days": 3,
+      "daily_ids": [
+        "5ebcff36893fa570b149",
+        "e9ce5d4266a97a117d7f",
+        "3da9dfc14f11fa5ca740"
+      ],
+      "selection_version": 3,
+      "evidence": {
+        "attempted": 0,
+        "article": 0,
+        "snippet": 0,
+        "headline": 11
+      },
+      "candidates": 11,
+      "shortlisted": 11,
+      "ai_assessed": 11,
+      "noise": 1,
+      "archive_only": 7,
+      "ai_enriched_daily": 3
     }
   ],
   "rejected": [
@@ -7424,6 +7899,10 @@
     {
       "id": "1948de5afbe23d2b70ef",
       "date": "2026-12-28"
+    },
+    {
+      "id": "35c48d7da2d12dadb6e1",
+      "date": "2026-12-29"
     }
   ],
   "reports": {
