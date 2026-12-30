@@ -1,6 +1,172 @@
 {
   "entries": [
     {
+      "id": "069c42fb421685076411",
+      "title": "RBI puts cybersecurity, third-party risks in supervisory spotlight for FY27",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQOVZQdlY4QXllTHBHSGF0bjlMWEUwRDM5aDc2Z3RnT1lhbVc3dkhWZGo5YXR3NEdvakJ2UFdFN0NRZlpxNDRnSlBSeGx4Sk5PVmV3ZlVvd2M1cW11dkhxdmxyRzVyQ0xnV0g5dVVSZ3YzR1M2NWFsWDZhc1JSQ21jTVpac3gzdTFvT05jeDBsMng2N1g3YUJJLVhpSXZXeTlNWlE0a2R6SGdvQ3lGekNTMjl3MDYzZmhuWmFtNTZ1M1drY05NSUZMQmVvV2tYQ1l1OW5VY2VmNnQtTUlXNk5kd0FfQm8yR3VDV0tGNWlpc1FHUdIB9wFBVV95cUxNZlEtMW9uVzVaR2NCVlQ4X1dHdXN2WkthX3NGWHNzaUtaMEVJN0Q0S3VNY3pES0N5ZXhteUt4aWJHTnR2X1IzMXRPU2xoZjV0ekFQa05nS0kzMC01ZTJhYzctRDdGeE1MSjYyMFh2QzA1NWtUZDh0Sm1UVUNIWFllel9yeUwtNVNGdUdpbGE0elUzVVVjQkJ0Rzd4eVVKZXdzTDdISi1IUkpPZDRmQlVEZXJCeThBWmFDcVkxc01JZXdqU1BfckNfRjdVNmstR2N1ZjhiUTBkX1JaS2RmbDdybm00MEt4SXlBaEFzMEgteFVBNWg1RGtJ?oc=5",
+      "publisher": "Business Standard",
+      "published": "2026-12-30T14:01:13+05:30",
+      "category": "Audit & Risk",
+      "tier": "discovery",
+      "score": 71,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 52,
+      "original_category": "Audit & Risk",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        7,
+        7,
+        7,
+        5
+      ],
+      "selection_reason": "Regulatory focus on cybersecurity and third-party risk; essential awareness for bank auditors and risk professionals.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-30"
+    },
+    {
+      "id": "cdd664f028a585aa7351",
+      "title": "Par panel suggests impact assessment on 30% tax, 1% TDS on virtual digital assets",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcUMtZEVidU5UODlTN0g5NlZvellKWTlhRGZjUEE5TXBYUWxuZlh5R19QRFJ1MkJNeC0zNUVfenhYeVJibVJpR1pnblIyb1UzTGhkNmhzWDVQaGhTUUJKYTVlUHFja3d5b3haX3RMVUxmTGpBa0pGMV9peGgxUlV5R3JSbUZCQkdlTFMzbF9YQ0MzMGFJVGVoWDlTQkJOdkI2bWtsUDZCaldPREwwNnNoRVRvOG10dEVRdUQxSlEtUUZhYVRRUzVXZzM3WDVDbkl3Uk9PTUtoVmxLblZEZEFGUHFLamRGTzBYaklDSmNYckpRbW_SAfgBQVVfeXFMTnRUUkpOTVN6Nk5yZHdNZzlOOERFWGZ0Mzh3MnVUNFpBNHVYTjZaN29TZWZoU0xfbTAwNUN5WWdOUU1wYXRLbUhRVGk0QllZRVd1LV9PdnR4T2xJdmVUWUZOWGNzdVE0VWZEaWxxcFktZUpFWmMyRzY0MXVKS080czdlY1ozNlBGb083YUdsazZYZ296UnlpajdfYnFhWGNnM3R2UFN0QnlfMFBNWXFha2YtdzdReTltQ25KZkFta1NBRnp6bGZyNlNlV1NIdlBvWU9LSXhhU0poYXNyNXBSbjJVbUNfZFJPOHFoR0ItVEl6YWRZSEUzLXk?oc=5",
+      "publisher": "cfo.economictimes.indiatimes.com",
+      "published": "2026-12-30T11:30:00+05:30",
+      "category": "Finance & Accounting",
+      "tier": "discovery",
+      "score": 62,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reporting",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 52,
+      "original_category": "Finance & Accounting",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        7,
+        6,
+        6,
+        6,
+        5
+      ],
+      "selection_reason": "Parliamentary panel recommendation on VDA taxation; relevant for tax professionals monitoring policy evolution.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-30"
+    },
+    {
+      "id": "e4819c75bcda5972328b",
+      "title": "RBI Updates Digital Banking Norms With Four Risk Management Frameworks",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55aFlCZ2drOWU5OFZMSGN1WVl5OUhYVnhIcVliM0U4NDE2ZHRoTk9SZ3B2ZWRoUGM3NFM2RTBjUHBiSkpXaV96b01RRFlQNUt6aUFWZWYwS2hkUG1mR043NXZhcWpwdU16Y3c?oc=5",
+      "publisher": "The 420.in",
+      "published": "2026-12-30T10:21:04+05:30",
+      "category": "Audit & Risk",
+      "tier": "discovery",
+      "score": 61,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 60,
+      "original_category": "Audit & Risk",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        7,
+        6,
+        6,
+        6,
+        4
+      ],
+      "selection_reason": "Discovery headline regarding RBI digital banking risk frameworks; requires direct circular verification.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-30"
+    },
+    {
+      "id": "e2c38d06875ded9fc128",
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "publisher": "Federal Reserve",
+      "published": "2026-12-30T00:30:00+05:30",
+      "category": "Economy & Markets",
+      "tier": "publisher",
+      "score": 28,
+      "priority": "Moderate",
+      "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "fed-direct",
+      "source_basis": "Direct publisher",
+      "evidence_status": "Publisher RSS excerpt",
+      "keyword_score": 70,
+      "original_category": "Economy & Markets",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        3,
+        3,
+        2,
+        3,
+        3
+      ],
+      "selection_reason": "Federal Reserve released annual asset-size thresholds under Community Reinvestment Act regulations.",
+      "source_safeguard": true,
+      "reported_update": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "archived_on": "2026-12-30"
+    },
+    {
+      "id": "b68fe2cd28753e14b285",
+      "title": "The Consolidation Conundrum: Real-World Battles with Ind AS 110 That Every CA Must Win",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRjMxcVZ3Tk9FTUdoQjFxLWx3LUhGQVlZbVBNNEVnTU84NmlIVnBMbk8xcF9xM3dqczJ2TTZIOTl1STdPMk5FUWZWSFhaUlQ3TFViUnFZN0oxSVpOSjZORjhOZXZJYWpCT2R4Q0tVR2JuS2Y5Q3liaFgxY3p1bUlJSk5JOHdjT2lvaDY0ZVRPd0EyYmh2bXVqRWViR3diRTV5d0JFYkE2Nlo2eE1VR1RLZTNxa05HYkt5SUNIMXZjQnB2clZqLU1F?oc=5",
+      "publisher": "ICAI",
+      "published": "2026-12-29T18:05:23+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 70,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-icai",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "keyword_score": 52,
+      "original_category": "Regulatory Watch",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        7,
+        7,
+        7,
+        4
+      ],
+      "selection_reason": "ICAI technical commentary on Ind AS 110 consolidation challenges; useful practical reference for statutory auditors.",
+      "source_safeguard": false,
+      "archived_on": "2026-12-30"
+    },
+    {
       "id": "5ebcff36893fa570b149",
       "title": "RBI's Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector, 2026",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR1NfVkZraGQ1NllwNFFfY0tNOWFLRjZMdldGMzR5T1R1Ml9jUEdaRW5YZ2FmeVc1azNlV3hpako5LUNoeGtLWVd5YTlEdU04MDJSQkRHc3VBXzAxVjRGZGl4Z01ZLWxZSEM4UHRGck84SmM3RVl0NXdHd1lWd0UtWUNzVk5CZXF3dGhuSmFWM2ROYVdYZzNfbVBkU1R2RDgtTXEwWmxQczY2ODM4NElhdXhrQUJEbmlVZ1BxVWhIRXk?oc=5",
@@ -7421,6 +7587,147 @@
       "noise": 1,
       "archive_only": 7,
       "ai_enriched_daily": 3
+    },
+    {
+      "date": "2026-12-30",
+      "time": "2026-12-30T15:13:04.219191+05:30",
+      "successful": 17,
+      "total": 18,
+      "sources": [
+        {
+          "id": "ai-finance",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 7
+        },
+        {
+          "id": "ai-official",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "reporting",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 4
+        },
+        {
+          "id": "audit",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 8
+        },
+        {
+          "id": "reg-icai",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 6
+        },
+        {
+          "id": "reg-india",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 3
+        },
+        {
+          "id": "reg-global",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "technology",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 2
+        },
+        {
+          "id": "corporate",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 3
+        },
+        {
+          "id": "economy",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 2
+        },
+        {
+          "id": "career",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "ms-powerbi",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "rbi-direct",
+          "ok": false,
+          "tier": "publisher",
+          "error": "Invalid RSS/XML",
+          "fallback": {
+            "id": "rbi-direct-fallback",
+            "ok": true,
+            "tier": "discovery",
+            "eligible": 0
+          }
+        },
+        {
+          "id": "sebi-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "sec-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "fed-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 1
+        },
+        {
+          "id": "ifrs-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "audit-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        }
+      ],
+      "fallback_reached": 1,
+      "new": 5,
+      "new_this_run": 5,
+      "ai": "used",
+      "lookback_days": 4,
+      "daily_ids": [],
+      "selection_version": 3,
+      "evidence": {
+        "attempted": 1,
+        "article": 0,
+        "snippet": 1,
+        "headline": 14
+      },
+      "candidates": 15,
+      "shortlisted": 15,
+      "ai_assessed": 15,
+      "noise": 10,
+      "archive_only": 5,
+      "ai_enriched_daily": 0
     }
   ],
   "rejected": [
@@ -7903,6 +8210,46 @@
     {
       "id": "35c48d7da2d12dadb6e1",
       "date": "2026-12-29"
+    },
+    {
+      "id": "8ca17c7c8da6431455b9",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "06d87419b86bf7a6f804",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "49f007e510c31a92372c",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "f17be6ad7ae65b3f89a4",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "ecfa5ae1e26e62fbe0d8",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "8e3d763b55c5c74e3cda",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "b33ed8dcd2c709562b86",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "51d7d62347356a6af0f9",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "d552bcfac2582785a3aa",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "bce02ba1fd3eea9ca6a7",
+      "date": "2026-12-30"
     }
   ],
   "reports": {
