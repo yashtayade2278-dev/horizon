@@ -1,6 +1,270 @@
 {
   "entries": [
     {
+      "id": "9a3d330d4dc568ce2dcf",
+      "title": "Draft Reserve Bank of India (Small Finance Banks - Securitisation Transactions) Amendment Directions, 2026",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jV3BBdGRydy00QU00VUptV2FoNmU5alhhWl81MlNSNjdkbzB2bkxNZF81N2s1czA2S2owVzZ1ZS1BdXBQTEtlRlRSVF9ZOElHeHRzWXBvUDN3aG9VT0FYdlZBWnQ4OFRmRlRBMmtITVowOFVodG9UZQ?oc=5",
+      "publisher": "Reserve Bank of India",
+      "published": "2027-01-01T11:38:11+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 74,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Relevant for compliance and audit professionals working with small finance banks or securitisation structures.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-india",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "keyword_score": 64,
+      "original_category": "Regulatory Watch",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        7,
+        7,
+        8,
+        7
+      ],
+      "selection_reason": "Official draft directions on securitisation transactions for small finance banks by the RBI.",
+      "source_safeguard": true,
+      "archived_on": "2027-01-01"
+    },
+    {
+      "id": "aef0abf41049dd3bca54",
+      "title": "Coupa Launches Autonomous AI Agents to Transform Enterprise Spend Management",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM004OFZMeXlCa2NDaXpvdjdnbkxNNGdRYzMyS3NjQ1ktcDJ3b0ZOcjlnODNCb2t4N1Q3dzdpTGMwOEJHTW5ndWVVbzZtbk5hT081R2FCMUhfU2J0elBDMTQ1ZDY0VllNWWhQOENFc2RaNzRab2RnR2RwUUFDNThlTmpxMWJfbmN6Z0ZkbFFuZC0zNHRPNHdoZGRoZkdlUzk5a2lHby1pRm1DZEdDZDlDMVAzUQ?oc=5",
+      "publisher": "FF News",
+      "published": "2027-01-01T05:34:21+05:30",
+      "category": "AI & Automation",
+      "tier": "discovery",
+      "score": 68,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ai-finance",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 64,
+      "original_category": "AI & Automation",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        7,
+        6,
+        7,
+        7,
+        7
+      ],
+      "selection_reason": "Commercial launch of autonomous AI agents for enterprise spend management.",
+      "source_safeguard": false,
+      "archived_on": "2027-01-01"
+    },
+    {
+      "id": "b2cda0b083cc33e30dd5",
+      "title": "Insurance industry braces for regulatory reset, foreign capital, AI-led transformation in 2027",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdGcxN043SnBsTHlPeF84SXhaOXBCYTdJZVE4eXRpeUtOZkNUcmtlRUJTV1Q4bHNLSGpmVVdHc243TTNMdnJJWGd5ak9mR21vSnlKaDBlRmFJUG5hUkt1b0pkcU8tcjJGRFFlbU96MjRxMExVR09oTnFBSE1oNk45bWNqX2FEQUR6Y0ZHVXhxWVl0RXV2Y2ZlcTZ1Nzk0TzVYOEMxNkJranFNQmQ3VlM0RkJJV3hRV3FfblFGUkEtRkc0bDg4enhaLVQxamVSZXNLbjZKTk9oNnhVQXpQQ1BTUnc4M1VCT1Nv0gHuAUFVX3lxTE1yVWNHdVNfR0k2dDVrS2k5WDNSMFlRVHJXRWpyaFl1N0xEZmZZTXhHcWJTYkROUlp2aEZVWnpybXNhUFJ4RUxoWVZwT2NodDRKR0dpejNZOThBX3hscHFWekl3bnFyY0xaclFMajIzUWs5bE1rUFIwTkYzQTZRSXczY0lUd2dESk9NS2ZyUER4SXVLeldtcExsRm1CUnNIZkoxWGhKTFRBaVgxd282Y191TXRqcmYzVmt4M1VvMDRIZnRvN25ZTXVpNXJzYy1hUjNfSGs4NElWbl9jdmZnaVNWOUJDYU5iR1JzQnJGX2c?oc=5",
+      "publisher": "bfsi.economictimes.indiatimes.com",
+      "published": "2026-12-31T20:58:00+05:30",
+      "category": "Economy & Markets",
+      "tier": "discovery",
+      "score": 55,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "economy",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 58,
+      "original_category": "Economy & Markets",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        6,
+        6,
+        4,
+        6,
+        5
+      ],
+      "selection_reason": "Forward-looking industry commentary on insurance sector regulatory and tech shifts.",
+      "source_safeguard": false,
+      "archived_on": "2027-01-01"
+    },
+    {
+      "id": "a27891137ea52b159848",
+      "title": "RBI Notifies Digital Banking Channels Authorisation Amendments for Commercial Banks",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmNuRGR1VFFGdFVFV0hOZ1dHQWFTR2dvNTJubEVUOE11VndydXhtbWxENUNJVHdPci04dkJDM3VmTDJBdTM1WmVSeWE2SENTYmptdnNaY3VUS3duSkNFMmpUMkxWOW9ydTFwNmhoRmRLZzlxVWUxMGEtbmRjZHdNeUZjMkIyUE56MWlSaFJfeUFYVTg?oc=5",
+      "publisher": "Legal Wires",
+      "published": "2026-12-31T17:31:14+05:30",
+      "category": "Audit & Risk",
+      "tier": "discovery",
+      "score": 64,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "audit",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 52,
+      "original_category": "Audit & Risk",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        7,
+        6,
+        6,
+        7,
+        6
+      ],
+      "selection_reason": "RBI notification regarding digital banking channels authorisation amendments for commercial banks.",
+      "source_safeguard": false,
+      "archived_on": "2027-01-01"
+    },
+    {
+      "id": "adcd2a38d38a00d09929",
+      "title": "Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZzFoSGRfb2xCNlF3WDR6QVBGLUtSOVRWRnJhYUFkR2VYWUhFeTM2djRRa1Y2dnNTNmxVTl9nNVJPOFhibmtScWp3bk82Vk93SGQtWFJ2RHBUMWttcGcyZ1JwNVhXeUY2dVFNTEt0V2NNRFluRlZtb3JIUy1yemFGQWtSVjBFU2NLbXBmcFJSbjg1N0pMOHdDM01udjVSX1hqREtuWUtCSThzcjAtWUtnU1BpZ3EwMWc1bzR2Tml1YTVLRW45N0MtY2daZHNoMjVvazFBLTl6VldMRWJZ?oc=5",
+      "publisher": "Reserve Bank of India",
+      "published": "2026-12-31T11:00:00+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 63,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-india",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "keyword_score": 52,
+      "original_category": "Regulatory Watch",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        7,
+        6,
+        6,
+        6,
+        6
+      ],
+      "selection_reason": "New structured customer service interface mechanism for cross-border and FX services with RBI.",
+      "source_safeguard": false,
+      "archived_on": "2027-01-01"
+    },
+    {
+      "id": "1a6383b39a2ba4aee7ca",
+      "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 31, 2026",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV3ZtUnR4eXZGNW9KVTdaN1lxUmtCOHVEVGRCTk1ZbGFFOE1mQTBFemM0dHVpT1lvT0xySFdkZ1prSEZyZGZjZGkxZU5FbUtpQ2RCVWZGcXRzQWQ5ZE4ybV9MUllUaUFPbkRfQ0NobU9FdjQzbldSQ1J0NkE1Nks0WnlFdzFNT2FURmlJeWU3RVFmTzJrSGptdmZPWjB1cVc0RTlVbzMtbXJyUmU1ckxEZFVjLUhNazlHaXpfSFVKREpRdw?oc=5",
+      "publisher": "Reserve Bank of India",
+      "published": "2026-12-31T11:00:00+05:30",
+      "category": "Economy & Markets",
+      "tier": "discovery",
+      "score": 60,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-india",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "keyword_score": 52,
+      "original_category": "Regulatory Watch",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        7,
+        5,
+        6,
+        6,
+        6
+      ],
+      "selection_reason": "Operational liquidity announcement regarding overnight Variable Rate Repo auction by RBI.",
+      "source_safeguard": false,
+      "archived_on": "2027-01-01"
+    },
+    {
+      "id": "55ff128b5cd3caad4055",
+      "title": "RBI to Issue ₹10 and ₹20 Denomination Banknotes with Enhanced Security Features",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU0RZRTJmQWR3YmxKLVZSUGx6Yjg1RU5FX2VUQ3JlZUFUWTRiVmZfQXRGVFdRZXVzSV81SG9ZS2E0OHBMVVNMcmdBaGcyUS1NR2g0VWJQZTlWUllTRjl6elJiV0RBR1ZPVVQ1bm5YUE9lYlRkeW1CVkVUSHlHMDc1aXJlQ2VmR2RrUzJsSTJrcEhFSV9JYUZHU1IxRW1sWTI5RVNCcTM2aWlQTXpiZGx6R1JWN0Y?oc=5",
+      "publisher": "Reserve Bank of India (RBI)",
+      "published": "2026-12-31T11:00:00+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 52,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-india",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 52,
+      "original_category": "Regulatory Watch",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        6,
+        5,
+        4,
+        5,
+        6
+      ],
+      "selection_reason": "RBI announcement on issuing new banknotes with enhanced security features.",
+      "source_safeguard": false,
+      "archived_on": "2027-01-01"
+    },
+    {
+      "id": "7bf423ac5d2ff19abb57",
+      "title": "RBI to Issue ₹ 100 Denomination Banknote with Over-print Varnish",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb2IwM2xzSWlka0E3ODJENzRmcC15NlRVSTEyZkFyV3BFZG1SWExUYnhnX3ZvU0s3ZS1ib3ZxbWZ3dVQ1RjEzSUVFNWhkclZreFh0LUNVa25ZdmFTaW5Hd2FBRUV6OGlYcDh1RGpFMWptLTV5TW0xbEhxZXZUUEVrN1loel9nM3ozTnVFcU1SWmpWUnl0cGJlN2FNZ3JCVVU?oc=5",
+      "publisher": "Reserve Bank of India (RBI)",
+      "published": "2026-12-31T11:00:00+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 52,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-india",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 52,
+      "original_category": "Regulatory Watch",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        6,
+        5,
+        4,
+        5,
+        6
+      ],
+      "selection_reason": "RBI notification on issuing 100 denomination banknotes with over-print varnish.",
+      "source_safeguard": false,
+      "archived_on": "2027-01-01"
+    },
+    {
       "id": "da309b0b3bf294ff138c",
       "title": "Schedule III to The Companies Act, 2013 - resource.cdn.icai.org",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYQkplcWlLUVplR1hIV0FOTURwclJsRUM1Mjh4Vmh6ZU5mSC0ydXZacGRsMjQzb3VnNm9LY0Vra0MxY1U2Q18zSjB3amYzZEI2LVhpY2JoWDRHbWtpZUtJaEt6U2ZmUQ?oc=5",
@@ -98,6 +362,39 @@
       "selection_reason": "RBI Financial Stability Report flags macroeconomic risks and external spillovers relevant to finance professionals.",
       "source_safeguard": false,
       "archived_on": "2026-12-31"
+    },
+    {
+      "id": "5f30d27a64353ca0c23c",
+      "title": "How Can Agentic AI Help Financial Institutions Scale Without Increasing Operational Costs?",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMktlVktwelExcjVVU2ZuX2VCcGtKQzRoV0JZVmNIQ0JzT0ZBRlkzbVRYaldBdGZqS0VRSFhuQTBEWGwteDJmdEwyLXFZOTZ0NmdiRUFCNXczQ0xmU0hxTnVoRlpDTy15SnBQS1E0cGlZTm16VEs5M1R2TUhXaXd4YWdLMGhGNWs4blNWTGpLVE1uWFFiaFJfcE5CcGFNYmFtWkE2VmFrRXoweExJYXpRMC1GV0gzZVZndDRnRks1dmFMWldhYnc?oc=5",
+      "publisher": "Nasscom",
+      "published": "2026-12-30T19:00:22+05:30",
+      "category": "AI & Automation",
+      "tier": "discovery",
+      "score": 57,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "ai-finance",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 72,
+      "original_category": "AI & Automation",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        6,
+        6,
+        5,
+        6,
+        5
+      ],
+      "selection_reason": "General overview of agentic AI potential for financial institutions.",
+      "source_safeguard": false,
+      "archived_on": "2027-01-01"
     },
     {
       "id": "3fe78aa82dfdc9a8b234",
@@ -8034,6 +8331,149 @@
       "noise": 2,
       "archive_only": 5,
       "ai_enriched_daily": 0
+    },
+    {
+      "date": "2027-01-01",
+      "time": "2027-01-01T15:32:54.318207+05:30",
+      "successful": 17,
+      "total": 18,
+      "sources": [
+        {
+          "id": "ai-finance",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 5
+        },
+        {
+          "id": "ai-official",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "reporting",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 4
+        },
+        {
+          "id": "audit",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 5
+        },
+        {
+          "id": "reg-icai",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 8
+        },
+        {
+          "id": "reg-india",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 13
+        },
+        {
+          "id": "reg-global",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "technology",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "corporate",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "economy",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 5
+        },
+        {
+          "id": "career",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "ms-powerbi",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "rbi-direct",
+          "ok": false,
+          "tier": "publisher",
+          "error": "Invalid RSS/XML",
+          "fallback": {
+            "id": "rbi-direct-fallback",
+            "ok": true,
+            "tier": "discovery",
+            "eligible": 0
+          }
+        },
+        {
+          "id": "sebi-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "sec-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "fed-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 1
+        },
+        {
+          "id": "ifrs-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "audit-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        }
+      ],
+      "fallback_reached": 1,
+      "new": 9,
+      "new_this_run": 9,
+      "ai": "used",
+      "lookback_days": 3,
+      "daily_ids": [
+        "9a3d330d4dc568ce2dcf"
+      ],
+      "selection_version": 3,
+      "evidence": {
+        "attempted": 0,
+        "article": 0,
+        "snippet": 0,
+        "headline": 22
+      },
+      "candidates": 22,
+      "shortlisted": 22,
+      "ai_assessed": 22,
+      "noise": 13,
+      "archive_only": 8,
+      "ai_enriched_daily": 1
     }
   ],
   "rejected": [
@@ -8564,6 +9004,58 @@
     {
       "id": "1d521ade67829972e6cb",
       "date": "2026-12-31"
+    },
+    {
+      "id": "9f4a5827e75bf4299e63",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "c36ab088d182981f5c22",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "274378e2f4358819d22a",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "1c5575af9f6704406d09",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "7d127c43ea3dc81181b1",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "43e2f7329fdd6e9147e9",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "9f0d0f741404892cb719",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "bdc9e7adc29af742d3b3",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "5e651a4872c53b1bff57",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "12ce62624f518da20215",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "a3197aa5fff75cce2e43",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "e1701507846b07e37b85",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "d8bbbc22ec3459500227",
+      "date": "2027-01-01"
     }
   ],
   "reports": {
@@ -8656,38 +9148,41 @@
       "key": "monthly:2026-12",
       "kind": "monthly",
       "start": "2026-12-01",
-      "end": "2026-12-27",
-      "complete": false,
+      "end": "2026-12-31",
+      "complete": true,
       "coverage": {
-        "days_logged": 14,
-        "days_in_period": 27,
-        "partial_days": 14,
-        "fallback_days": 14
+        "days_logged": 18,
+        "days_in_period": 31,
+        "partial_days": 18,
+        "fallback_days": 18
       },
-      "archive_count": 108,
+      "archive_count": 138,
       "domains": {
-        "Audit & Risk": 41,
-        "Regulatory Watch": 24,
-        "Finance & Accounting": 17,
+        "Economy & Markets": 11,
+        "Audit & Risk": 48,
+        "Regulatory Watch": 29,
+        "Finance & Accounting": 21,
+        "AI & Automation": 20,
         "Technology & Analytics": 8,
-        "Economy & Markets": 3,
-        "AI & Automation": 14,
         "Corporate Intelligence": 1
       },
-      "generated_on": "2026-12-27",
+      "generated_on": "2027-01-01",
       "sample_ids": [
         "08d9572bcca34be1547d",
-        "6c2360405dcfb665cabd",
+        "5ebcff36893fa570b149",
         "0940f53d9d71106e2ae2",
         "2ee059bb5c71a80321ee",
         "c994b8d692fe979d1b6e",
         "0fd4280965422a608b2f",
         "eac49986e6733552cd0c",
         "08c0dced497c342f3049",
+        "6c2360405dcfb665cabd",
         "bcb191cf8d5a2bc698d7",
         "6f1696bda5c79230e1d9",
         "9e4443285242d1761026",
+        "3da9dfc14f11fa5ca740",
         "9e293ac8ae47c2eeed02",
+        "e9ce5d4266a97a117d7f",
         "840cfe1b1c865c85f2a2",
         "5f87c1493c2ca0e6d402",
         "196bb1b63f6711442816",
@@ -8700,71 +9195,59 @@
         "b5a51ddd25e708bec8df",
         "5419d7f859f10ac70032",
         "53a18480a9d318040fe7",
-        "7415e9c1b841cbdfab1f",
-        "504a86bb237bb082e63d",
-        "3be98410a8813a3cecff",
-        "cbd4048c1cccd24e73d8"
+        "7415e9c1b841cbdfab1f"
       ],
       "mode": "AI",
       "insights": [
         {
           "kind": "Theme",
-          "title": "Convergence of Corporate Governance and Regulatory Oversight in Financial Reporting",
-          "text": "Developments across the archive highlight stricter enforcement of corporate governance, reporting compliance, and independent control frameworks. Regulatory actions by the SEC regarding beneficial ownership disclosures run parallel to domestic banking mandates requiring independent risk and compliance functions (08d9572bcca34be1547d, 9a5216b3d223556deee7). Furthermore, updates in data analytics capabilities via Power BI feature releases and the ongoing evolution of accounting standards indicate that finance functions must adapt to both tighter regulatory scrutiny and advanced digital tooling (",
-          "ids": [
-            "08d9572bcca34be1547d",
-            "9a5216b3d223556deee7",
-            "2ee059bb5c71a80321ee",
-            "9e293ac8ae47c2eeed02"
-          ]
-        },
-        {
-          "kind": "Deep dive",
-          "title": "Implications of Direct Board Reporting for Control Function Officers",
-          "text": "The consolidation of control functions and the mandate for direct reporting lines to the board significantly alter organizational hierarchies in regulated institutions. By legally insulating risk and compliance officers from profitability-linked compensation and enforcing independent structures, firms must overhaul internal governance frameworks, altering how control deficits are escalated and resolved.",
+          "title": "Institutional Independence and Direct Board Reporting for Control Functions",
+          "text": "The Reserve Bank of India issued directives strengthening control functions across commercial banks and non-banking financial companies, mandating direct reporting lines for chief risk and compliance officers to the board and prohibiting the linkage of risk staff remuneration to commercial profitability. These measures collectively enforce organizational independence and elevate governance standards for regulated entities.",
           "ids": [
             "840cfe1b1c865c85f2a2",
             "5f87c1493c2ca0e6d402",
+            "9a5216b3d223556deee7",
             "5419d7f859f10ac70032"
           ]
         },
         {
-          "kind": "Career signal",
-          "title": "Governance and Compliance Skill Requirements in NBFCs and Banks",
-          "text": "Regulatory actions tightening governance norms for NBFCs and commercial banks necessitate specialized professional skill sets in independent risk management, compliance auditing, and regulatory reporting.",
+          "kind": "Deep dive",
+          "title": "Overhaul of Corporate Financial Reporting Standards Effective FY28",
+          "text": "Regulatory bodies including the Ministry of Corporate Affairs notified significant changes to accounting standards and profit-and-loss statement structures taking effect from FY28, alongside the transition to Ind AS 118 for revenue recognition starting April 2027. These framework shifts demand early review of accounting policies, presentation templates, and automated reporting systems by corporate accountants and statutory auditors.",
           "ids": [
-            "6c2360405dcfb665cabd",
-            "bcb191cf8d5a2bc698d7",
-            "9a5216b3d223556deee7",
-            "576d518daad3611effd9"
+            "0940f53d9d71106e2ae2",
+            "6f1696bda5c79230e1d9",
+            "9e4443285242d1761026",
+            "c507d1a6714866e00615"
           ]
         },
         {
           "kind": "Interview topic",
-          "title": "Assessing Corporate Transparency and Beneficial Ownership Compliance",
-          "text": "What specific internal control procedures can investment advisers and corporate entities implement to prevent repeated beneficial ownership reporting violations during contested proxy or director elections?",
+          "title": "Ensuring Independence of Risk and Compliance Functions Under New RBI Mandates",
+          "text": "How do recent RBI mandates prohibiting the linkage of risk and compliance staff pay to commercial profitability alter the design of internal performance management systems, and what governance mechanisms ensure their direct reporting lines to the board remain uncompromised?",
           "ids": [
-            "08d9572bcca34be1547d",
-            "eac49986e6733552cd0c"
+            "840cfe1b1c865c85f2a2",
+            "5419d7f859f10ac70032"
           ]
         },
         {
           "kind": "Watch next",
-          "title": "Transition to Microsoft Copilot in Power BI Service",
-          "text": "Track the retirement of standalone Power BI Copilot scheduled for January 15, 2027, and evaluate the organizational migration path to Microsoft Copilot in Power BI and Fabric.",
+          "title": "Operationalizing In-House Risk, Compliance, and Audit Units by 2027",
+          "text": "Banks and NBFCs face an unresolved operational challenge in establishing and staffing mandatory in-house risk, compliance, and audit units to meet the impending 2027 compliance timeline while adhering to stricter regulatory oversight and independence criteria.",
           "ids": [
-            "2ee059bb5c71a80321ee",
-            "9e293ac8ae47c2eeed02",
-            "3be98410a8813a3cecff"
+            "bcb191cf8d5a2bc698d7",
+            "3da9dfc14f11fa5ca740",
+            "9a5216b3d223556deee7"
           ]
         },
         {
           "kind": "Practical exploration",
-          "title": "Reviewing Power Query Enhancements in Power BI Desktop",
-          "text": "Spend 60 minutes reviewing the December 2026 Power BI feature summary to test new Power Query authoring improvements and formatting flexibility within an existing internal financial reporting model.",
+          "title": "Reviewing Power BI Semantic Models and App Generation Workflows",
+          "text": "Spend 60 minutes exploring Power BI Desktop for Apps and the December 2026 feature summary. Test building an analytical app draft using an existing trusted semantic model, reviewing how agent-assisted chat features and Power Query enhancements alter reporting deployment.",
           "ids": [
             "2ee059bb5c71a80321ee",
-            "9e293ac8ae47c2eeed02"
+            "9e293ac8ae47c2eeed02",
+            "a903cd9d07253b6d0a6a"
           ]
         }
       ],
@@ -8942,6 +9425,50 @@
             "0940f53d9d71106e2ae2",
             "9e4443285242d1761026",
             "c507d1a6714866e00615"
+          ]
+        }
+      ],
+      "status": ""
+    },
+    "monthly:2027-01": {
+      "key": "monthly:2027-01",
+      "kind": "monthly",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "complete": false,
+      "coverage": {
+        "days_logged": 1,
+        "days_in_period": 1,
+        "partial_days": 1,
+        "fallback_days": 1
+      },
+      "archive_count": 2,
+      "domains": {
+        "Regulatory Watch": 1,
+        "AI & Automation": 1
+      },
+      "generated_on": "2027-01-01",
+      "sample_ids": [
+        "9a3d330d4dc568ce2dcf",
+        "aef0abf41049dd3bca54"
+      ],
+      "mode": "AI",
+      "insights": [
+        {
+          "kind": "Theme",
+          "title": "Emerging Regulatory and Technological Frameworks in Early 2027",
+          "text": "Early January developments highlight targeted regulatory updates via draft securitisation directions for small finance banks alongside commercial deployments of autonomous AI agents for enterprise spend management. These items point toward ongoing sector-specific compliance refinements and technology integration.",
+          "ids": [
+            "9a3d330d4dc568ce2dcf",
+            "aef0abf41049dd3bca54"
+          ]
+        },
+        {
+          "kind": "Watch next",
+          "title": "Finalization of Small Finance Bank Securitisation Directions",
+          "text": "Monitor the Reserve Bank of India's progression on the draft Securitisation Transactions Amendment Directions for small finance banks to assess final compliance thresholds and operational adjustments required for audit and risk practices.",
+          "ids": [
+            "9a3d330d4dc568ce2dcf"
           ]
         }
       ],
