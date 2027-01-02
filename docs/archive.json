@@ -1,6 +1,336 @@
 {
   "entries": [
     {
+      "id": "02779f59b52f3178a2e6",
+      "title": "New Accounting Standard to Make Companies Show Operating Profit and Explain Custom Profit Measures from FY 2027–28",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORF9aN1Qtc0pTYW13U2VZUW9LMEU5OVNWTkNfanBxWk1VUE92UzNfUU5iSTVfa0g1OVBLbHYtX1ZHLWp0aERQWDNMeDd5SGVTUHNHeDRMNTFfdm9hVk8tTUpDQV9ZSG1INTVoWFJ3UGRYRUVaNDRDdkR0eUlrTUdzTWlWQ19Ocm5zZ1FxbWpTM1JfSUI3RGNsSzdmdmV1dmJxcEphMUIxeU5mdmJPQnZST21pRkdlanZ1NnpOcDFLVWFfTkZNY1plcmsxamt6ZUJFb1FSOXRVanU?oc=5",
+      "publisher": "The Policy Edge",
+      "published": "2027-01-01T22:55:13+05:30",
+      "category": "Finance & Accounting",
+      "tier": "discovery",
+      "score": 83,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Will fundamentally alter financial statement presentation and performance measurement practices.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reporting",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 72,
+      "original_category": "Finance & Accounting",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        9,
+        8,
+        8,
+        8,
+        8
+      ],
+      "selection_reason": "New accounting standard proposal requiring operating profit disclosure and custom profit reconciliation.",
+      "source_safeguard": false,
+      "archived_on": "2027-01-02"
+    },
+    {
+      "id": "f783f56fcf1edf962aac",
+      "title": "Draft Reserve Bank of India (All India Financial Institutions- Securitisation Transactions) Amendment Directions, 2026",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tRFV2b2I2WFpUd01JYllLbXBKSEIxNG5EbExkRXY4c0NUcWJqcWlneFZTdnNqRWh1VHpweGQyVFQ0V2tmcVlFTU5KUDk2RE0tSEx3Y05IU1lZOFJ0Tlp5cjFzUmNjQTVpdUNyTjJlX0ZMVGdlQV9BRQ?oc=5",
+      "publisher": "Reserve Bank of India",
+      "published": "2027-01-01T15:47:30+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 72,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Affects structured finance and securitisation accounting and compliance.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-india",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "keyword_score": 64,
+      "original_category": "Regulatory Watch",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        7,
+        7,
+        7,
+        6
+      ],
+      "selection_reason": "Draft RBI amendment directions on securitisation transactions for All India Financial Institutions.",
+      "source_safeguard": false,
+      "archived_on": "2027-01-02"
+    },
+    {
+      "id": "402b53ed868ffde8f73a",
+      "title": "Draft Reserve Bank of India (Urban Co-operative Banks – Undertaking of Financial Services) Amendment Directions, 2026 | Reserve Bank of India",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGTm01OWZ2OXBWS1dpSGlfZzU2eWlTcV9qZzJxcVh4eWpZMmRkV1Q0dkJFVXBuaXNRWmc1cFhVS1ZZNENwRDdRbkNYZlV1UDRxcmlYTkpOSHFfVkVIQnAydlRPTER5dTFwc0wwLUNHV3JkaDlUd0cydE1aNm8tZ0E?oc=5",
+      "publisher": "Reserve Bank of India",
+      "published": "2027-01-01T14:15:41+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 72,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Modifies regulatory boundaries for Urban Co-operative Banks.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-india",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "keyword_score": 64,
+      "original_category": "Regulatory Watch",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        7,
+        7,
+        7,
+        6
+      ],
+      "selection_reason": "Draft RBI amendment directions regarding financial services undertakings for UCBs.",
+      "source_safeguard": false,
+      "archived_on": "2027-01-02"
+    },
+    {
+      "id": "c9c773bf6543ab179f1f",
+      "title": "Reserve Bank of India (Non-Banking Financial Companies - Governance) Amendment Directions, 2026",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb0dDdjJvUUpMbDJfU3ZZR2FzOG5pampHLVE3T2hVUVRyV3ZmWUJsbkROLVAtbEtRRTM2VW4wbTV3S1VocjR6eGgyd1FFR0MyWDlCQ2NRN0dLSlgzWnNwczhFUW1HOFBnRlNPbTZJNEk0TUR6MHl4WEVsbGZDcEZLXw?oc=5",
+      "publisher": "Reserve Bank of India",
+      "published": "2027-01-01T14:13:23+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 72,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Enhances board oversight requirements and corporate governance frameworks for NBFCs.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-india",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "keyword_score": 72,
+      "original_category": "Regulatory Watch",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        7,
+        7,
+        7,
+        6
+      ],
+      "selection_reason": "RBI governance amendment directions for Non-Banking Financial Companies.",
+      "source_safeguard": false,
+      "archived_on": "2027-01-02"
+    },
+    {
+      "id": "9e62871b1ca4401d8ce9",
+      "title": "Discussion paper on Regulation of Off-Balance Sheet Activities of Banks",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1UjI0RGxreVpHcTljWjdSYncwLWJra2tyZnRvNUstbnJmbXhyWlM1cFlqZHVjMm5KLXlnVnlMdHpUaGhWYjNNaURvRVJpMWJLbjdyLWdLc0lZaDFGVW8zdXhHT21iUTJxWGwxSW96dFZ4dw?oc=5",
+      "publisher": "Reserve Bank of India",
+      "published": "2027-01-01T13:53:28+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 77,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Signals upcoming prudential norms adjustments and stricter risk monitoring for contingent liabilities.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-india",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "keyword_score": 64,
+      "original_category": "Regulatory Watch",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        8,
+        7,
+        8,
+        7
+      ],
+      "selection_reason": "RBI discussion paper published on regulating off-balance sheet activities of banks.",
+      "source_safeguard": false,
+      "archived_on": "2027-01-02"
+    },
+    {
+      "id": "50dc17a6a66dabe48b37",
+      "title": "Draft Reserve Bank of India (Housing Finance Companies) Fourth Amendment Directions, 2026",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc0FJTV9QZmNkWFBqMzRHWk45UUV1bEFTcUdpNUExLTg0VEJfSmZtbVNDNVhwcmV4QUJxaXNkdlFiZXhPZWZoRm56blN0ZzVNQnBTNkF1b1NSM2RBcm9ORVRxSXhqZ2Q4MHlRVVg5QnUyU2NELTdmd2xidHB0YW41WTZ1YkUxMTBnQ0RMNjBkQy14VmpyVWpOTkVpRGJEV3ZNN1dyS3NVTVZWUQ?oc=5",
+      "publisher": "Reserve Bank of India",
+      "published": "2027-01-01T12:08:49+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 72,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Directly impacts statutory compliance and operational guidelines for housing finance institutions.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-india",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "keyword_score": 64,
+      "original_category": "Regulatory Watch",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        7,
+        7,
+        7,
+        6
+      ],
+      "selection_reason": "Draft fourth amendment directions for Housing Finance Companies by RBI.",
+      "source_safeguard": true,
+      "archived_on": "2027-01-02"
+    },
+    {
+      "id": "98c600898c1c1a3dfec6",
+      "title": "Draft Reserve Bank of India (Non-Banking Financial Companies – Undertaking of Financial Services) Amendment Directions, 2026",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aaEJoMG0wUDdvOVJkOWR5Q2FYSTlTcDZQUTM3am5vZF8ySmlIMWowaXpJb3N6aW9VV0JPOW5maGx4SUNxYm9nVUE2RlFPYWIwcWVpNW9hc1d2ekZFd3lobWtPQUJIVUloOERmQTMwRVRGMWZabjFEWE1ZZw?oc=5",
+      "publisher": "Reserve Bank of India",
+      "published": "2027-01-01T12:07:32+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 72,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Defines allowable commercial scope and auxiliary services for NBFC entities.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-india",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "keyword_score": 64,
+      "original_category": "Regulatory Watch",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        7,
+        7,
+        7,
+        6
+      ],
+      "selection_reason": "Draft RBI amendment directions on financial services undertakings by NBFCs.",
+      "source_safeguard": false,
+      "archived_on": "2027-01-02"
+    },
+    {
+      "id": "b84e6de365183774a5e3",
+      "title": "Draft Reserve Bank of India (Small Finance Banks – Undertaking of Financial Services) Amendment Directions, 2026",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hdzljOWtPOEJZNzh3RF9HMjY1WVVvMVo0U0pYN3VtaTBfSmJuSWRjREpqdTgwYnNLdFhlUW82SVZoMlpKSFlUQmluWnk2R0JFTkNBQnByQ2pkUzFxV0dpZWFUcXBIaDBqV2FxRTBmV09WWkg3STZucQ?oc=5",
+      "publisher": "Reserve Bank of India",
+      "published": "2027-01-01T12:06:29+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 72,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Modifies permissible scope and compliance structures for SFB operations.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-india",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "keyword_score": 72,
+      "original_category": "Regulatory Watch",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        7,
+        7,
+        7,
+        6
+      ],
+      "selection_reason": "Draft RBI amendment directions concerning financial services undertakings by Small Finance Banks.",
+      "source_safeguard": true,
+      "archived_on": "2027-01-02"
+    },
+    {
+      "id": "3b660f841cf25c1adede",
+      "title": "The Finance Bill 2025 - GST Amendments",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMVhqYi1mOVlmVmpWVUNZbW5mMFpJZUpuNDdOZ2xNQURwcUYydG1tQ21SSXoyN0cxR0ZQamh4T1RheHcza1lNZTFkczJvXzdzem01RF85dHJtSW9sdW0zTnhOVWV4a1pEMURQR2NsU2JBLS15NDFuWHlSeFpDR2p0NGJ6RW1lZw?oc=5",
+      "publisher": "The Institute of Chartered Accountants of India",
+      "published": "2027-01-01T11:57:47+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 72,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Essential reading for indirect tax practitioners and compliance professionals.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-icai",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 52,
+      "original_category": "Regulatory Watch",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        7,
+        7,
+        7,
+        6
+      ],
+      "selection_reason": "ICAI technical release regarding GST amendments in the Finance Bill.",
+      "source_safeguard": false,
+      "archived_on": "2027-01-02"
+    },
+    {
+      "id": "ee8ae53f1d721e3a6848",
+      "title": "Draft Reserve Bank of India (Non-Banking Financial Companies- Securitisation Transactions) Amendment Directions, 2026",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oUWZlMFF5c2RmU3dVUFBlcjVkNmZDRGZjcGJQWlUyYWNMMU03VHBIeUZ3RmJVOUg3RW1BaEQwQXFfN3Ryblo3NUs0aU5MdjNlQnZTNjkteWJ0WFZWYXdaNzhTcE5XTWtLQUo0elNsXzU1YTNaOGVHWDk0Yw?oc=5",
+      "publisher": "Reserve Bank of India",
+      "published": "2027-01-01T11:46:24+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 72,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Impacts risk retention and asset transfer accounting for NBFC lenders.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-india",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "keyword_score": 64,
+      "original_category": "Regulatory Watch",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        7,
+        7,
+        7,
+        6
+      ],
+      "selection_reason": "Draft RBI amendment directions on securitisation transactions for NBFCs.",
+      "source_safeguard": false,
+      "archived_on": "2027-01-02"
+    },
+    {
       "id": "9a3d330d4dc568ce2dcf",
       "title": "Draft Reserve Bank of India (Small Finance Banks - Securitisation Transactions) Amendment Directions, 2026",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jV3BBdGRydy00QU00VUptV2FoNmU5alhhWl81MlNSNjdkbzB2bkxNZF81N2s1czA2S2owVzZ1ZS1BdXBQTEtlRlRSVF9ZOElHeHRzWXBvUDN3aG9VT0FYdlZBWnQ4OFRmRlRBMmtITVowOFVodG9UZQ?oc=5",
@@ -34,6 +364,72 @@
       "archived_on": "2027-01-01"
     },
     {
+      "id": "36f4e1375f3106c45a2e",
+      "title": "Prepare for 2027: MCR, Companies House reforms and sustainability reporting",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYjlad2ZkNm9SSF9yV2thcVJQTk9tWENSSWk0OWxEU3p4ZjhwaXJOYVJhY0RJZHpUdVYycDdNUmhINWNYZkFSMkt1X2w4Q205YTFoVnBpSC11NXNFckZoeDFJcXFod055U0FDenJXSVRsaDBvdWpYb2hOVWFsak03dXRLLXRLY2JnYmpPNzdNN1hiYkkySjY1bXY5UHdnUE5xQ1A4OVdKQ3liLXBWdzllcy1ITExDZlVweC00TXFFek9FZk5QLWNIcUR2cEZibEZYbkd0dENncDc?oc=5",
+      "publisher": "ICAEW.com",
+      "published": "2027-01-01T06:50:04+05:30",
+      "category": "Finance & Accounting",
+      "tier": "discovery",
+      "score": 66,
+      "priority": "Moderate",
+      "summary": "Headline only; open the source for details.",
+      "why": "Prepares accountants for multi-jurisdictional reporting standard shifts.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reporting",
+      "source_basis": "Discovery feed",
+      "evidence_status": "Headline only",
+      "keyword_score": 52,
+      "original_category": "Finance & Accounting",
+      "classification": "Worth Preserving",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        7,
+        7,
+        6,
+        6,
+        6
+      ],
+      "selection_reason": "Guidance on upcoming reporting changes including Companies House and sustainability mandates.",
+      "source_safeguard": false,
+      "archived_on": "2027-01-02"
+    },
+    {
+      "id": "edfd662978e857c42814",
+      "title": "Draft Reserve Bank of India (Non-Banking Financial Companies – Credit Facilities) Amendment Directions, 2026",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VNENDbXBQZ1VRMC1tNlpmaWM0cFdaXzRkdm5lSTJKZ2xVck0wOFduS2psNFgxRGdsMHNEN2dFWklxUVBrNGJWUlU4Y2JfYkozdnJudWxwSmxEYVFjSmRJNnBwd1c5SkZiUm1aUjg2c2RGVF90TDlQaVF5NA?oc=5",
+      "publisher": "Reserve Bank of India",
+      "published": "2027-01-01T06:39:15+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 72,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Changes credit underwriting and concentration norm frameworks.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-india",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "keyword_score": 64,
+      "original_category": "Regulatory Watch",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        7,
+        7,
+        7,
+        6
+      ],
+      "selection_reason": "Draft RBI credit facilities amendment directions for NBFCs.",
+      "source_safeguard": false,
+      "archived_on": "2027-01-02"
+    },
+    {
       "id": "aef0abf41049dd3bca54",
       "title": "Coupa Launches Autonomous AI Agents to Transform Enterprise Spend Management",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM004OFZMeXlCa2NDaXpvdjdnbkxNNGdRYzMyS3NjQ1ktcDJ3b0ZOcjlnODNCb2t4N1Q3dzdpTGMwOEJHTW5ndWVVbzZtbk5hT081R2FCMUhfU2J0elBDMTQ1ZDY0VllNWWhQOENFc2RaNzRab2RnR2RwUUFDNThlTmpxMWJfbmN6Z0ZkbFFuZC0zNHRPNHdoZGRoZkdlUzk5a2lHby1pRm1DZEdDZDlDMVAzUQ?oc=5",
@@ -65,6 +461,39 @@
       "selection_reason": "Commercial launch of autonomous AI agents for enterprise spend management.",
       "source_safeguard": false,
       "archived_on": "2027-01-01"
+    },
+    {
+      "id": "54e49c47205f7abb6048",
+      "title": "Non-Banking Financial Companies- RBI invites public comments on the draft Amendment Directions on ‘Internal Grievance Redress Mechanism’ | Connect to Regulate",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pS3ZNeUl6NlctMUt0MWtsdExORktFX29EajlOeVRNc1FMZG04WkdSYmVGdjZhRmJvbldHZzJSWXYxU1RBelpQY2hGQlViN3A1cHEtMzA0bmJCUEpRN0tqZ3NITFJXNVhBTzZ1aXQ1U1M?oc=5",
+      "publisher": "Reserve Bank of India",
+      "published": "2027-01-01T04:50:47+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 72,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Impacts compliance frameworks and customer service audits for non-banking finance companies regulated by RBI.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-india",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "keyword_score": 80,
+      "original_category": "Regulatory Watch",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        7,
+        7,
+        7,
+        6
+      ],
+      "selection_reason": "RBI draft amendment on internal grievance redress mechanisms for NBFCs.",
+      "source_safeguard": true,
+      "archived_on": "2027-01-02"
     },
     {
       "id": "b2cda0b083cc33e30dd5",
@@ -131,6 +560,39 @@
       "selection_reason": "RBI notification regarding digital banking channels authorisation amendments for commercial banks.",
       "source_safeguard": false,
       "archived_on": "2027-01-01"
+    },
+    {
+      "id": "165aadbd4b0e8aab4b75",
+      "title": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQYkdLTUtLYUdlLXd2SFlCbS1iajFKUldQRDl1TFhXU24wNnBGUkdORkJLTFp1SnNhY29CT05JSXR6aHZGQ3kyV2pwNkw2Q0FfTjBlY2tSYnkxR25mb0VwelJoa0pxRFdaUXMxdURpdmI3UzRMWlNTTnF4MzlZWnlPeE9oMnhSRThDVkFmb3BpU01mRUhRRzFSb2doUWEtRXI0S0VmMHFTdWtIOG1TRzN2TWh4Q29QVzQwT2pja05YdW96WGU0M3BaY21PMUNxT3R3QkNmTGkxaTdUNGlyTm9SSFlYeUswM0h1UFBBcHhJMWZRelp2VG04OUg2T1N5N3otRWNoMHNtd2R2R1cx?oc=5",
+      "publisher": "SEBI",
+      "published": "2026-12-31T11:20:18+05:30",
+      "category": "Regulatory Watch",
+      "tier": "discovery",
+      "score": 77,
+      "priority": "High",
+      "summary": "Headline only; open the source for details.",
+      "why": "Crucial for merchant bankers, corporate legal advisors, and companies planning public offerings in India.",
+      "action": "",
+      "analysis": "AI inference (unverified)",
+      "source_id": "reg-india",
+      "source_basis": "Reported official publisher (discovery)",
+      "evidence_status": "Headline only",
+      "keyword_score": 64,
+      "original_category": "Regulatory Watch",
+      "classification": "Must Know",
+      "evaluation_version": 3,
+      "evaluation_audience": "professional",
+      "score_breakdown": [
+        8,
+        8,
+        7,
+        8,
+        7
+      ],
+      "selection_reason": "SEBI ICDR second amendment regulations for 2026 affecting capital issues and disclosures.",
+      "source_safeguard": true,
+      "archived_on": "2027-01-02"
     },
     {
       "id": "adcd2a38d38a00d09929",
@@ -8474,6 +8936,153 @@
       "noise": 13,
       "archive_only": 8,
       "ai_enriched_daily": 1
+    },
+    {
+      "date": "2027-01-02",
+      "time": "2027-01-02T14:58:58.789517+05:30",
+      "successful": 17,
+      "total": 18,
+      "sources": [
+        {
+          "id": "ai-finance",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 5
+        },
+        {
+          "id": "ai-official",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "reporting",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 7
+        },
+        {
+          "id": "audit",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "reg-icai",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 5
+        },
+        {
+          "id": "reg-india",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 34
+        },
+        {
+          "id": "reg-global",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "technology",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "corporate",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 1
+        },
+        {
+          "id": "economy",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 4
+        },
+        {
+          "id": "career",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "ms-powerbi",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "rbi-direct",
+          "ok": false,
+          "tier": "publisher",
+          "error": "Invalid RSS/XML",
+          "fallback": {
+            "id": "rbi-direct-fallback",
+            "ok": true,
+            "tier": "discovery",
+            "eligible": 0
+          }
+        },
+        {
+          "id": "sebi-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "sec-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 0
+        },
+        {
+          "id": "fed-direct",
+          "ok": true,
+          "tier": "publisher",
+          "eligible": 1
+        },
+        {
+          "id": "ifrs-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        },
+        {
+          "id": "audit-direct-discovery",
+          "ok": true,
+          "tier": "discovery",
+          "eligible": 0
+        }
+      ],
+      "fallback_reached": 1,
+      "new": 14,
+      "new_this_run": 14,
+      "ai": "used",
+      "lookback_days": 3,
+      "daily_ids": [
+        "02779f59b52f3178a2e6",
+        "9e62871b1ca4401d8ce9",
+        "165aadbd4b0e8aab4b75",
+        "f783f56fcf1edf962aac",
+        "402b53ed868ffde8f73a"
+      ],
+      "selection_version": 3,
+      "evidence": {
+        "attempted": 0,
+        "article": 0,
+        "snippet": 0,
+        "headline": 29
+      },
+      "candidates": 29,
+      "shortlisted": 29,
+      "ai_assessed": 29,
+      "noise": 15,
+      "archive_only": 1,
+      "ai_enriched_daily": 5
     }
   ],
   "rejected": [
@@ -9056,6 +9665,66 @@
     {
       "id": "d8bbbc22ec3459500227",
       "date": "2027-01-01"
+    },
+    {
+      "id": "f8a236faec3b3b96013d",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "c04d046ac611008879e6",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "248af96d0aed222c44ce",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "df325a8c4207c7a1d048",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "525659004cdcdc165a7f",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "efab4298495c3c75bf15",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "cf9ce828be1aec366e61",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "41c27eeb4ef20534dd7e",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "3584044c7986a4a428e6",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "d945ae91df5eca8e0374",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "23d405c3e77d1532632a",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "d0301f6317036a74b6fb",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "8485c4f3d8e556e83156",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "75898c2dba8297bb6176",
+      "date": "2027-01-02"
+    },
+    {
+      "id": "e01aa25fdad2ab58bf55",
+      "date": "2027-01-02"
     }
   ],
   "reports": {
